@@ -1,0 +1,66 @@
+{
+    "valid_decision_type": {
+        "passed": 63,
+        "total": 63
+    },
+    "valid_status": {
+        "passed": 63,
+        "total": 63
+    },
+    "action_consistency": {
+        "passed": 63,
+        "total": 63
+    },
+    "normal_gate_consistency": {
+        "passed": 63,
+        "total": 63
+    },
+    "safety_handling_consistency": {
+        "passed": 63,
+        "total": 63
+    },
+    "deterministic": {
+        "passed": 63,
+        "total": 63
+    },
+    "input_preserved": {
+        "passed": 63,
+        "total": 63
+    },
+    "metadata_independence": {
+        "passed": 63,
+        "total": 63
+    },
+    "signal_order_status_independence": {
+        "passed": 63,
+        "total": 63
+    },
+    "signal_inventory_preserved": {
+        "passed": 63,
+        "total": 63
+    },
+    "normal_not_uncertain": {
+        "passed": 63,
+        "total": 63
+    },
+    "reason_present": {
+        "passed": 63,
+        "total": 63
+    },
+    "version_correct": {
+        "passed": 63,
+        "total": 63
+    },
+    "research_only": {
+        "passed": 63,
+        "total": 63
+    },
+    "clinical_validation_false": {
+        "passed": 63,
+        "total": 63
+    },
+    "serializable": {
+        "passed": 63,
+        "total": 63
+    }
+}

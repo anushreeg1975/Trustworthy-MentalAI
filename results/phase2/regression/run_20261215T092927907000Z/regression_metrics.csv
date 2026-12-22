@@ -1,0 +1,4 @@
+dataset,total,supported,not_verified,abstained,covered,correct_covered,coverage,selective_accuracy,execution_errors,safety_triggers,mean_inference_seconds
+DEVELOPMENT,42,13,12,17,25,25,0.5952380952380952,1.0,0,0,0.04912657142857143
+CHALLENGE,24,8,8,8,16,16,0.6666666666666666,1.0,0,0,0.05334745833333334
+COMBINED,66,21,20,25,41,41,0.6212121212121212,1.0,0,0,0.0506614393939394

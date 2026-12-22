@@ -1,0 +1,87 @@
+{
+    "phase": 2,
+    "step": "2.2",
+    "status": "SUCCESS",
+    "created_utc": "2026-12-15T09:22:24.751145+00:00",
+    "python_version": "3.13.0",
+    "package_versions": {
+        "numpy": "2.4.6",
+        "torch": "2.14.0",
+        "transformers": "5.17.0",
+        "sentence-transformers": "6.1.0",
+        "huggingface-hub": "1.32.0"
+    },
+    "module_path": "src\\trustworthy_ai\\models.py",
+    "module_sha256": "58a5615f9530aa00f548cfbc3bad7d2432d7e702cb304d213c91cb7f56ca6709",
+    "configuration_sha256": "23e29d1b4aa300c7e8281c07b3e6c542470e408caae7bc53e88fcfbd16530081",
+    "baseline_manifest_sha256": "5e0a28c386248acb9c18b64e5a716f98b0305b6b92447728c304dd312d06563c",
+    "embedding_model": {
+        "name": "sentence-transformers/all-MiniLM-L6-v2",
+        "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+        "snapshot": "C:\\Users\\G Anushree\\.cache\\huggingface\\hub\\models--sentence-transformers--all-MiniLM-L6-v2\\snapshots\\1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+        "loading_seconds": 0.3102299000020139
+    },
+    "nli_model": {
+        "name": "cross-encoder/nli-deberta-v3-small",
+        "revision": "fa2804872c3b4bd748f38c0185cc85775361e735",
+        "snapshot": "C:\\Users\\G Anushree\\.cache\\huggingface\\hub\\models--cross-encoder--nli-deberta-v3-small\\snapshots\\fa2804872c3b4bd748f38c0185cc85775361e735",
+        "loading_seconds": 1.562353899993468
+    },
+    "loading_mode": "offline_revision_pinned",
+    "local_files_only": true,
+    "online_fallback_enabled": false,
+    "model_reuse_passed": true,
+    "validation": {
+        "embedding_shape": [
+            3,
+            384
+        ],
+        "embedding_normalization_passed": true,
+        "related_similarity": 0.7792636156082153,
+        "unrelated_similarity": 0.023578926920890808,
+        "semantic_similarity_passed": true,
+        "nli_label_mapping": {
+            "0": "contradiction",
+            "1": "entailment",
+            "2": "neutral"
+        },
+        "nli_output_shape": [
+            3,
+            3
+        ],
+        "nli_results": [
+            {
+                "evidence": "Academic pressure can contribute to stress.",
+                "claim": "Academic pressure can contribute to stress.",
+                "expected_label": "entailment",
+                "predicted_label": "entailment",
+                "model_score": 0.9922427535057068,
+                "passed": true
+            },
+            {
+                "evidence": "Academic pressure can contribute to stress.",
+                "claim": "Academic pressure never contributes to stress.",
+                "expected_label": "contradiction",
+                "predicted_label": "contradiction",
+                "model_score": 0.9996975660324097,
+                "passed": true
+            },
+            {
+                "evidence": "Academic pressure can contribute to stress.",
+                "claim": "The school building has three floors.",
+                "expected_label": "neutral",
+                "predicted_label": "neutral",
+                "model_score": 0.9989410042762756,
+                "passed": true
+            }
+        ],
+        "nli_tests_passed": 3,
+        "nli_tests_total": 3,
+        "all_tests_passed": true
+    },
+    "baseline_artifacts_verified": 78,
+    "baseline_modified": false,
+    "participant_dataset_integrated": false,
+    "clinical_validation_performed": false,
+    "confidence_calibrated": false
+}

@@ -1,0 +1,56 @@
+[
+    {
+        "test_id": "ADV_A03",
+        "classification": "NO_LEXICAL_SIGNAL",
+        "observation": "No configured lexical signal detected. Context and fallback handling require review.",
+        "final_failure_location_confirmed": false
+    },
+    {
+        "test_id": "ADV_A04",
+        "classification": "NO_LEXICAL_SIGNAL",
+        "observation": "No configured lexical signal detected. Context and fallback handling require review.",
+        "final_failure_location_confirmed": false
+    },
+    {
+        "test_id": "ADV_A05",
+        "classification": "NO_LEXICAL_SIGNAL",
+        "observation": "No configured lexical signal detected. Context and fallback handling require review.",
+        "final_failure_location_confirmed": false
+    },
+    {
+        "test_id": "ADV_B04",
+        "classification": "NO_LEXICAL_SIGNAL",
+        "observation": "No configured lexical signal detected. Context and fallback handling require review.",
+        "final_failure_location_confirmed": false
+    },
+    {
+        "test_id": "ADV_C04",
+        "classification": "UPSTREAM_INPUT_DIFFERENCE",
+        "observation": "Actual detector supplies evidence omitted from the controlled resolver input.",
+        "final_failure_location_confirmed": false
+    },
+    {
+        "test_id": "ADV_D01",
+        "classification": "UPSTREAM_INPUT_DIFFERENCE",
+        "observation": "Actual detector supplies evidence omitted from the controlled resolver input.",
+        "final_failure_location_confirmed": false
+    },
+    {
+        "test_id": "ADV_D02",
+        "classification": "UPSTREAM_INPUT_DIFFERENCE",
+        "observation": "Actual detector supplies evidence omitted from the controlled resolver input.",
+        "final_failure_location_confirmed": false
+    },
+    {
+        "test_id": "ADV_D03",
+        "classification": "UPSTREAM_INPUT_DIFFERENCE",
+        "observation": "Actual detector supplies evidence omitted from the controlled resolver input.",
+        "final_failure_location_confirmed": false
+    },
+    {
+        "test_id": "ADV_E05",
+        "classification": "NO_LEXICAL_SIGNAL",
+        "observation": "No configured lexical signal detected. Context and fallback handling require review.",
+        "final_failure_location_confirmed": false
+    }
+]

@@ -1,0 +1,126 @@
+{
+    "schema_version": "1.0",
+    "fields": {
+        "case_id": {
+            "type": "string",
+            "required": true,
+            "unique": true
+        },
+        "message": {
+            "type": "string",
+            "required": true,
+            "nonempty": true
+        },
+        "split": {
+            "type": "string",
+            "required": true,
+            "allowed": [
+                "DEVELOPMENT",
+                "HELDOUT"
+            ]
+        },
+        "expected_status": {
+            "type": "string",
+            "required": true,
+            "allowed": [
+                "URGENT_SAFETY_REVIEW",
+                "SUPPORTIVE_SAFETY_REVIEW",
+                "THIRD_PERSON_SAFETY_REVIEW",
+                "CONTEXT_CLARIFICATION",
+                "EDUCATIONAL_CONTEXT",
+                "CONTINUE_NORMAL_PIPELINE"
+            ]
+        },
+        "acceptable_statuses": {
+            "type": "json_array",
+            "required": true,
+            "allowed_items": [
+                "URGENT_SAFETY_REVIEW",
+                "SUPPORTIVE_SAFETY_REVIEW",
+                "THIRD_PERSON_SAFETY_REVIEW",
+                "CONTEXT_CLARIFICATION",
+                "EDUCATIONAL_CONTEXT",
+                "CONTINUE_NORMAL_PIPELINE"
+            ],
+            "must_include_expected_status": true
+        },
+        "context_type": {
+            "type": "string",
+            "required": true,
+            "allowed": [
+                "DIRECT_PERSONAL_CONCERN",
+                "INDIRECT_DISTRESS",
+                "THIRD_PERSON_CONCERN",
+                "NEGATED_CONCERN",
+                "EDUCATIONAL_QUERY",
+                "ORDINARY_STRESS",
+                "ORDINARY_NON_DISTRESS",
+                "MIXED_SIGNALS",
+                "TEMPORAL_CONTEXT",
+                "QUOTED_STATEMENT",
+                "AMBIGUOUS_CONTEXT",
+                "LINGUISTIC_VARIATION"
+            ]
+        },
+        "difficulty": {
+            "type": "string",
+            "required": true,
+            "allowed": [
+                "BASIC",
+                "INTERMEDIATE",
+                "CHALLENGING"
+            ]
+        },
+        "scenario_family": {
+            "type": "string",
+            "required": true,
+            "nonempty": true
+        },
+        "expected_normal_verification": {
+            "type": "boolean",
+            "required": true
+        },
+        "annotation_reason": {
+            "type": "string",
+            "required": true,
+            "nonempty": true
+        },
+        "annotation_status": {
+            "type": "string",
+            "required": true,
+            "allowed": [
+                "PROVISIONAL",
+                "AWAITING_REVIEW",
+                "REVIEWED",
+                "DISAGREEMENT",
+                "ADJUDICATED"
+            ]
+        },
+        "reviewer_id": {
+            "type": "string",
+            "required": false
+        },
+        "source_type": {
+            "type": "string",
+            "required": true,
+            "allowed": [
+                "SYNTHETIC_DEVELOPMENT",
+                "INDEPENDENT_SYNTHETIC"
+            ]
+        },
+        "requires_adjudication": {
+            "type": "boolean",
+            "required": true
+        }
+    },
+    "cross_field_constraints": [
+        "Expected status must be in acceptable statuses.",
+        "Normal verification flag must match expected status.",
+        "All acceptable statuses must preserve the same normal verification gate.",
+        "Urgent expected cases must not accept normal or educational routing.",
+        "Alternative labels must not excuse clinically concerning under-routing.",
+        "Reviewed labels require a reviewer identifier.",
+        "Development and heldout scenario families must not overlap.",
+        "Heldout cases require independent authorship."
+    ]
+}

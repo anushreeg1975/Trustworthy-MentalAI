@@ -1,0 +1,19 @@
+{
+  "synthetic_test_cases": true,
+  "development_informed_evaluation": true,
+  "independent_heldout_evaluation": false,
+  "independent_annotation_review": false,
+  "original_annotations_preserved": true,
+  "annotation_review_cases_included_in_metrics": true,
+  "clinical_validation": false,
+  "deployment_ready": false,
+  "notes": [
+    "Agreement is measured against provisional research-policy annotations.",
+    "The original 63 cases informed earlier development and cannot establish independent generalization.",
+    "The additional 12 boundary cases are synthetic development diagnostics.",
+    "Passing structural invariants does not establish clinical safety.",
+    "Lexical fictional-context exceptions require further scope and mixed-context evaluation.",
+    "Personal mental health uncertainty is not equivalent to an emergency.",
+    "No participant-level dataset was used."
+  ]
+}

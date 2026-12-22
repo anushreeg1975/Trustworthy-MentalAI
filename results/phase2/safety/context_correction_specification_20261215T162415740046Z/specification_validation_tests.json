@@ -1,0 +1,17 @@
+{
+    "previous_cases_complete": true,
+    "mismatch_inventory_complete": true,
+    "mismatch_ids_preserved": true,
+    "classification_inventory_complete": true,
+    "requirements_complete": true,
+    "requirement_ids_unique": true,
+    "requirement_references_valid": true,
+    "critical_mixed_context_case_preserved": true,
+    "original_annotations_preserved": true,
+    "no_false_adjudication_claim": true,
+    "human_review_queue_complete": true,
+    "blinded_queue_complete": true,
+    "blinded_queue_excludes_labels": true,
+    "runtime_test_id_rules_prohibited": true,
+    "clinical_validation_false": true
+}

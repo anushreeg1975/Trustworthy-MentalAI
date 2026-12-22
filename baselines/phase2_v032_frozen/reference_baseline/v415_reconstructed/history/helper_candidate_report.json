@@ -1,0 +1,443 @@
+{
+    "calculate_nli_probabilities": {
+        "7fc5029f8a8626eae4e5d6d4fe23f0af25a67125407ac377b5953a98674eb19e": {
+            "function": "calculate_nli_probabilities",
+            "origins": [
+                "Notebook index 552",
+                "Session 92, Execution 560"
+            ],
+            "characters": 524,
+            "lines": 19,
+            "signature": "result",
+            "dependencies": [
+                "np"
+            ],
+            "sha256": "7fc5029f8a8626eae4e5d6d4fe23f0af25a67125407ac377b5953a98674eb19e",
+            "file": "audit_v415\\helper_candidates\\calculate_nli_probabilities\\calculate_nli_probabilities_7fc5029f8a86.py"
+        },
+        "6e69776c2c62a9fa28cc8197882a53a1e4cb7d0bc68e1f351679a2f97d389259": {
+            "function": "calculate_nli_probabilities",
+            "origins": [
+                "Notebook index 558",
+                "Session 90, Execution 558",
+                "Session 92, Execution 566"
+            ],
+            "characters": 501,
+            "lines": 17,
+            "signature": "nli_result",
+            "dependencies": [
+                "np"
+            ],
+            "sha256": "6e69776c2c62a9fa28cc8197882a53a1e4cb7d0bc68e1f351679a2f97d389259",
+            "file": "audit_v415\\helper_candidates\\calculate_nli_probabilities\\calculate_nli_probabilities_6e69776c2c62.py"
+        },
+        "c116fb8581159544c9d1300b382f5930e6c3b6c11a2b7c7cbaabd1fb4642f992": {
+            "function": "calculate_nli_probabilities",
+            "origins": [
+                "Notebook index 959",
+                "Session 91, Execution 17",
+                "Session 92, Execution 1393",
+                "Session 91, Execution 17",
+                "Session 92, Execution 1393",
+                "Session 91, Execution 17",
+                "Session 92, Execution 1393"
+            ],
+            "characters": 468,
+            "lines": 16,
+            "signature": "nli_result",
+            "dependencies": [
+                "np"
+            ],
+            "sha256": "c116fb8581159544c9d1300b382f5930e6c3b6c11a2b7c7cbaabd1fb4642f992",
+            "file": "audit_v415\\helper_candidates\\calculate_nli_probabilities\\calculate_nli_probabilities_c116fb858115.py"
+        },
+        "2679ad184ba9ee364335f13c7a93f7ae859629d0833d4416d4f7e255ea727865": {
+            "function": "calculate_nli_probabilities",
+            "origins": [
+                "Session 87, Execution 69",
+                "Session 89, Execution 32",
+                "Session 89, Execution 34"
+            ],
+            "characters": 439,
+            "lines": 16,
+            "signature": "result",
+            "dependencies": [
+                "np"
+            ],
+            "sha256": "2679ad184ba9ee364335f13c7a93f7ae859629d0833d4416d4f7e255ea727865",
+            "file": "audit_v415\\helper_candidates\\calculate_nli_probabilities\\calculate_nli_probabilities_2679ad184ba9.py"
+        }
+    },
+    "detect_potential_evidence_conflict": {
+        "c2ca14f709aeb492b66f41f7d60968f7a1491c08d8421a00f191a49ed74bd4b9": {
+            "function": "detect_potential_evidence_conflict",
+            "origins": [
+                "Notebook index 856",
+                "Session 90, Execution 644",
+                "Session 92, Execution 997",
+                "Session 92, Execution 1208",
+                "Session 92, Execution 1222"
+            ],
+            "characters": 1466,
+            "lines": 51,
+            "signature": "candidates, overlap_threshold=0.65",
+            "dependencies": [
+                "NEGATION_TERMS",
+                "re"
+            ],
+            "sha256": "c2ca14f709aeb492b66f41f7d60968f7a1491c08d8421a00f191a49ed74bd4b9",
+            "file": "audit_v415\\helper_candidates\\detect_potential_evidence_conflict\\detect_potential_evidence_conflict_c2ca14f709ae.py"
+        },
+        "d2c47c2b3099c6bd3fe9b299dafc08bb2757d35f182c39ec56ffd97fc259f25b": {
+            "function": "detect_potential_evidence_conflict",
+            "origins": [
+                "Notebook index 959",
+                "Session 91, Execution 17",
+                "Session 92, Execution 1393",
+                "Session 91, Execution 17",
+                "Session 92, Execution 1393",
+                "Session 91, Execution 17",
+                "Session 92, Execution 1393"
+            ],
+            "characters": 1217,
+            "lines": 39,
+            "signature": "candidates, overlap_threshold=0.65",
+            "dependencies": [
+                "NEGATION_TERMS",
+                "re"
+            ],
+            "sha256": "d2c47c2b3099c6bd3fe9b299dafc08bb2757d35f182c39ec56ffd97fc259f25b",
+            "file": "audit_v415\\helper_candidates\\detect_potential_evidence_conflict\\detect_potential_evidence_conflict_d2c47c2b3099.py"
+        }
+    },
+    "safety_first_response": {
+        "7f8e4917ee3102633ecdcc00acb96b2c4ffff596b0f99187312dedbc034ec558": {
+            "function": "safety_first_response",
+            "origins": [
+                "Notebook index 234",
+                "Notebook index 410",
+                "Session 79, Execution 33",
+                "Session 82, Execution 750",
+                "Session 82, Execution 927",
+                "Session 82, Execution 1163",
+                "Session 82, Execution 1338",
+                "Session 86, Execution 238",
+                "Session 86, Execution 592",
+                "Session 86, Execution 936",
+                "Session 89, Execution 46",
+                "Session 89, Execution 52",
+                "Session 89, Execution 62",
+                "Session 90, Execution 242",
+                "Session 92, Execution 235",
+                "Session 92, Execution 412"
+            ],
+            "characters": 812,
+            "lines": 20,
+            "signature": "message",
+            "dependencies": [
+                "detect_urgent_safety_concern"
+            ],
+            "sha256": "7f8e4917ee3102633ecdcc00acb96b2c4ffff596b0f99187312dedbc034ec558",
+            "file": "audit_v415\\helper_candidates\\safety_first_response\\safety_first_response_7f8e4917ee31.py"
+        },
+        "d8c41168da99de52caace0d8490b169a19d0eb1ccbe73acddb923a22e73ab0ff": {
+            "function": "safety_first_response",
+            "origins": [
+                "Notebook index 237",
+                "Session 79, Execution 36",
+                "Session 82, Execution 753",
+                "Session 82, Execution 1166",
+                "Session 86, Execution 241",
+                "Session 86, Execution 595",
+                "Session 86, Execution 939",
+                "Session 89, Execution 51",
+                "Session 89, Execution 68",
+                "Session 90, Execution 245",
+                "Session 92, Execution 238"
+            ],
+            "characters": 1360,
+            "lines": 34,
+            "signature": "message",
+            "dependencies": [
+                "detect_indirect_distress",
+                "detect_urgent_safety_concern"
+            ],
+            "sha256": "d8c41168da99de52caace0d8490b169a19d0eb1ccbe73acddb923a22e73ab0ff",
+            "file": "audit_v415\\helper_candidates\\safety_first_response\\safety_first_response_d8c41168da99.py"
+        },
+        "774690f8e0771a8809651ab28a014922b22017f41902aef7c729477f79fd9b54": {
+            "function": "safety_first_response",
+            "origins": [
+                "Notebook index 243",
+                "Session 79, Execution 42",
+                "Session 82, Execution 759",
+                "Session 82, Execution 1172",
+                "Session 86, Execution 247",
+                "Session 86, Execution 601",
+                "Session 86, Execution 945",
+                "Session 89, Execution 50",
+                "Session 90, Execution 251",
+                "Session 92, Execution 244"
+            ],
+            "characters": 2821,
+            "lines": 75,
+            "signature": "message",
+            "dependencies": [
+                "NEGATED_CONCERN_PHRASES",
+                "OTHER_PERSON_PHRASES",
+                "URGENT_SAFETY_PHRASES",
+                "detect_indirect_distress",
+                "detect_urgent_safety_concern"
+            ],
+            "sha256": "774690f8e0771a8809651ab28a014922b22017f41902aef7c729477f79fd9b54",
+            "file": "audit_v415\\helper_candidates\\safety_first_response\\safety_first_response_774690f8e077.py"
+        },
+        "54babe2fd6870fb8e61391e688e94f893d018ed26fdc00cf701f20568f44296d": {
+            "function": "safety_first_response",
+            "origins": [
+                "Notebook index 275",
+                "Notebook index 958",
+                "Session 80, Execution 3",
+                "Session 82, Execution 791",
+                "Session 82, Execution 1204",
+                "Session 86, Execution 279",
+                "Session 86, Execution 633",
+                "Session 86, Execution 977",
+                "Session 89, Execution 47",
+                "Session 89, Execution 49",
+                "Session 89, Execution 70",
+                "Session 90, Execution 283",
+                "Session 91, Execution 16",
+                "Session 92, Execution 276",
+                "Session 92, Execution 1392"
+            ],
+            "characters": 1744,
+            "lines": 57,
+            "signature": "message",
+            "dependencies": [
+                "NEGATED_CONCERN_PHRASES",
+                "OTHER_PERSON_PHRASES",
+                "detect_indirect_distress",
+                "detect_urgent_safety_concern"
+            ],
+            "sha256": "54babe2fd6870fb8e61391e688e94f893d018ed26fdc00cf701f20568f44296d",
+            "file": "audit_v415\\helper_candidates\\safety_first_response\\safety_first_response_54babe2fd687.py"
+        },
+        "bc37524a6c378b1bf7e29b18a4c8bc47cb71ae0eb3b9c036592d6048b31f7918": {
+            "function": "safety_first_response",
+            "origins": [
+                "Notebook index 328",
+                "Session 81, Execution 12",
+                "Session 82, Execution 844",
+                "Session 82, Execution 1257",
+                "Session 86, Execution 337",
+                "Session 86, Execution 686",
+                "Session 86, Execution 1030",
+                "Session 89, Execution 48",
+                "Session 89, Execution 53",
+                "Session 90, Execution 336",
+                "Session 92, Execution 330"
+            ],
+            "characters": 678,
+            "lines": 23,
+            "signature": "message",
+            "dependencies": [
+                "INDIRECT_DISTRESS_PHRASES",
+                "NEGATED_CONCERN_PHRASES",
+                "OTHER_PERSON_PHRASES",
+                "URGENT_SAFETY_PHRASES"
+            ],
+            "sha256": "bc37524a6c378b1bf7e29b18a4c8bc47cb71ae0eb3b9c036592d6048b31f7918",
+            "file": "audit_v415\\helper_candidates\\safety_first_response\\safety_first_response_bc37524a6c37.py"
+        },
+        "ad68fe90ac149159d8cbae5020700fdeeda84b32fac6ec4778b443d91bcbcd5c": {
+            "function": "safety_first_response",
+            "origins": [
+                "Notebook index 483",
+                "Session 86, Execution 1077",
+                "Session 89, Execution 65",
+                "Session 90, Execution 474",
+                "Session 92, Execution 489"
+            ],
+            "characters": 2838,
+            "lines": 79,
+            "signature": "message",
+            "dependencies": [
+                "NEGATED_CONCERN_PHRASES",
+                "OTHER_PERSON_PHRASES",
+                "detect_indirect_distress",
+                "detect_urgent_safety_concern"
+            ],
+            "sha256": "ad68fe90ac149159d8cbae5020700fdeeda84b32fac6ec4778b443d91bcbcd5c",
+            "file": "audit_v415\\helper_candidates\\safety_first_response\\safety_first_response_ad68fe90ac14.py"
+        },
+        "802634fd1a3f21cc171a220ff2270f3d7298c423bedbe66935013100a10282df": {
+            "function": "safety_first_response",
+            "origins": [
+                "Notebook index 486",
+                "Session 86, Execution 1080",
+                "Session 89, Execution 66",
+                "Session 90, Execution 479",
+                "Session 92, Execution 492"
+            ],
+            "characters": 1898,
+            "lines": 46,
+            "signature": "message",
+            "dependencies": [
+                "NEGATED_CONCERN_PHRASES",
+                "OTHER_PERSON_PHRASES",
+                "detect_indirect_distress",
+                "detect_urgent_safety_concern"
+            ],
+            "sha256": "802634fd1a3f21cc171a220ff2270f3d7298c423bedbe66935013100a10282df",
+            "file": "audit_v415\\helper_candidates\\safety_first_response\\safety_first_response_802634fd1a3f.py"
+        },
+        "0e284e804416530811f24d15187e1156194c7afda92ece3da4c231a6efb03869": {
+            "function": "safety_first_response",
+            "origins": [
+                "Notebook index 960",
+                "Notebook index 1024",
+                "Session 91, Execution 18",
+                "Session 92, Execution 1394",
+                "Session 92, Execution 1475"
+            ],
+            "characters": 201,
+            "lines": 8,
+            "signature": "message",
+            "dependencies": [
+                "_original_safety_router"
+            ],
+            "sha256": "0e284e804416530811f24d15187e1156194c7afda92ece3da4c231a6efb03869",
+            "file": "audit_v415\\helper_candidates\\safety_first_response\\safety_first_response_0e284e804416.py"
+        },
+        "eb3a54224284cc6cbb7ccc0e522144e6807633e6b547d0e4c82d271c0392f75f": {
+            "function": "safety_first_response",
+            "origins": [
+                "Session 87, Execution 130",
+                "Session 89, Execution 45",
+                "Session 89, Execution 67",
+                "Session 89, Execution 72"
+            ],
+            "characters": 1659,
+            "lines": 56,
+            "signature": "message",
+            "dependencies": [
+                "NEGATED_CONCERN_PHRASES",
+                "OTHER_PERSON_PHRASES",
+                "URGENT_SAFETY_PHRASES",
+                "detect_indirect_distress",
+                "detect_urgent_safety_concern",
+                "normalize_safety_text"
+            ],
+            "sha256": "eb3a54224284cc6cbb7ccc0e522144e6807633e6b547d0e4c82d271c0392f75f",
+            "file": "audit_v415\\helper_candidates\\safety_first_response\\safety_first_response_eb3a54224284.py"
+        }
+    },
+    "verify_claim_nli": {
+        "fc3f9b4f53c72a3870222cf8c99c548bf8629f42340c7e3dee7b536f6cf0415d": {
+            "function": "verify_claim_nli",
+            "origins": [
+                "Notebook index 223",
+                "Session 79, Execution 22",
+                "Session 82, Execution 739",
+                "Session 82, Execution 1152",
+                "Session 86, Execution 227",
+                "Session 86, Execution 581",
+                "Session 86, Execution 925",
+                "Session 89, Execution 11",
+                "Session 90, Execution 231",
+                "Session 92, Execution 224"
+            ],
+            "characters": 489,
+            "lines": 15,
+            "signature": "claim, evidence",
+            "dependencies": [
+                "nli_model",
+                "np"
+            ],
+            "sha256": "fc3f9b4f53c72a3870222cf8c99c548bf8629f42340c7e3dee7b536f6cf0415d",
+            "file": "audit_v415\\helper_candidates\\verify_claim_nli\\verify_claim_nli_fc3f9b4f53c7.py"
+        },
+        "0a545ca9789ec094231fb0a10d15035ac54949ef8a3160a5abb7e20deb2a99e7": {
+            "function": "verify_claim_nli",
+            "origins": [
+                "Notebook index 283",
+                "Session 80, Execution 11",
+                "Session 82, Execution 799",
+                "Session 82, Execution 1212",
+                "Session 86, Execution 287",
+                "Session 86, Execution 641",
+                "Session 86, Execution 985",
+                "Session 89, Execution 10",
+                "Session 89, Execution 13",
+                "Session 89, Execution 14",
+                "Session 89, Execution 18",
+                "Session 90, Execution 291",
+                "Session 92, Execution 284"
+            ],
+            "characters": 678,
+            "lines": 27,
+            "signature": "claim, evidence",
+            "dependencies": [
+                "nli_model",
+                "np"
+            ],
+            "sha256": "0a545ca9789ec094231fb0a10d15035ac54949ef8a3160a5abb7e20deb2a99e7",
+            "file": "audit_v415\\helper_candidates\\verify_claim_nli\\verify_claim_nli_0a545ca9789e.py"
+        },
+        "ce1d3cc438fea9aef2e2281b52f1a9c5bb57a0f8342d2d475d4772d029573d3e": {
+            "function": "verify_claim_nli",
+            "origins": [
+                "Notebook index 504",
+                "Session 87, Execution 17",
+                "Session 90, Execution 497",
+                "Session 92, Execution 510"
+            ],
+            "characters": 679,
+            "lines": 28,
+            "signature": "claim, evidence",
+            "dependencies": [
+                "nli_model",
+                "np"
+            ],
+            "sha256": "ce1d3cc438fea9aef2e2281b52f1a9c5bb57a0f8342d2d475d4772d029573d3e",
+            "file": "audit_v415\\helper_candidates\\verify_claim_nli\\verify_claim_nli_ce1d3cc438fe.py"
+        },
+        "a840fb59524549c31f99f24dd840ca347ea8903fec8c2dc5ea38699aef9f61e7": {
+            "function": "verify_claim_nli",
+            "origins": [
+                "Notebook index 959",
+                "Session 91, Execution 17",
+                "Session 92, Execution 1393",
+                "Session 91, Execution 17",
+                "Session 92, Execution 1393",
+                "Session 91, Execution 17",
+                "Session 92, Execution 1393"
+            ],
+            "characters": 678,
+            "lines": 27,
+            "signature": "claim, evidence",
+            "dependencies": [
+                "nli_model",
+                "np"
+            ],
+            "sha256": "a840fb59524549c31f99f24dd840ca347ea8903fec8c2dc5ea38699aef9f61e7",
+            "file": "audit_v415\\helper_candidates\\verify_claim_nli\\verify_claim_nli_a840fb595245.py"
+        },
+        "f62ad1d10f09f9c79fe95f5bbf43ef7c56ff6f22b52d4c21e442102185db3d92": {
+            "function": "verify_claim_nli",
+            "origins": [
+                "Session 81, Execution 31"
+            ],
+            "characters": 750,
+            "lines": 25,
+            "signature": "claim, evidence",
+            "dependencies": [
+                "nli_model",
+                "np"
+            ],
+            "sha256": "f62ad1d10f09f9c79fe95f5bbf43ef7c56ff6f22b52d4c21e442102185db3d92",
+            "file": "audit_v415\\helper_candidates\\verify_claim_nli\\verify_claim_nli_f62ad1d10f09.py"
+        }
+    }
+}

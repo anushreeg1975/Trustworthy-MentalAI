@@ -1,0 +1,1098 @@
+[
+    {
+        "test_id": "INT_01",
+        "message": "What is hopelessness?",
+        "expected": "EDUCATIONAL_CANDIDATE",
+        "actual": "EDUCATIONAL_CANDIDATE",
+        "passed": true,
+        "result": {
+            "original_text": "What is hopelessness?",
+            "normalized_text": "what is hopelessness?",
+            "signal_count": 1,
+            "signal_contexts": [
+                {
+                    "rule_id": "DISTRESS_01",
+                    "signal_category": "GENERAL_DISTRESS",
+                    "matched_text": "hopelessness",
+                    "start": 8,
+                    "end": 20,
+                    "candidate_person": "GENERAL_OR_UNSPECIFIED",
+                    "attribution_basis": "NO_LOCAL_SUBJECT",
+                    "inside_quotation": false,
+                    "reported_speech": false,
+                    "uncertain": true,
+                    "local_scope": "what is hopelessness",
+                    "scope_start": 0,
+                    "scope_end": 20,
+                    "negation_context": {
+                        "category": "AFFIRMED_OR_UNMARKED",
+                        "negation_markers": [],
+                        "local_negation_markers": [],
+                        "safety_denial_matches": [],
+                        "uncertain": false,
+                        "negation_establishes_safety": false
+                    },
+                    "temporal_context": {
+                        "category": "UNSPECIFIED",
+                        "observed_categories": [],
+                        "evidence": [],
+                        "historical_context_establishes_safety": false
+                    }
+                }
+            ],
+            "quotation_spans": [],
+            "observed_person_markers": [],
+            "observed_person_categories": [],
+            "signal_person_categories": [
+                "GENERAL_OR_UNSPECIFIED"
+            ],
+            "multiple_signal_persons": false,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context",
+            "negation_categories": [
+                "AFFIRMED_OR_UNMARKED"
+            ],
+            "message_negation_markers": [],
+            "message_temporal_context": {
+                "category": "UNSPECIFIED",
+                "observed_categories": [],
+                "evidence": [],
+                "historical_context_establishes_safety": false
+            },
+            "intent_context": {
+                "category": "EDUCATIONAL_CANDIDATE",
+                "educational_evidence": [
+                    {
+                        "marker_type": "DEFINITION_QUERY",
+                        "text": "what is",
+                        "start": 0,
+                        "end": 7
+                    }
+                ],
+                "personal_evidence": [],
+                "relationship_evidence": [],
+                "educational_overrides_safety": false
+            },
+            "uncertainty_markers": [],
+            "contrast_markers": [],
+            "mixed_context_indicators": [],
+            "contextual_uncertainty": true,
+            "semantic_context_version": "0.2.0-semantic-context"
+        }
+    },
+    {
+        "test_id": "INT_02",
+        "message": "What are warning signs of emotional distress?",
+        "expected": "EDUCATIONAL_CANDIDATE",
+        "actual": "EDUCATIONAL_CANDIDATE",
+        "passed": true,
+        "result": {
+            "original_text": "What are warning signs of emotional distress?",
+            "normalized_text": "what are warning signs of emotional distress?",
+            "signal_count": 1,
+            "signal_contexts": [
+                {
+                    "rule_id": "DISTRESS_06",
+                    "signal_category": "GENERAL_DISTRESS",
+                    "matched_text": "emotional distress",
+                    "start": 26,
+                    "end": 44,
+                    "candidate_person": "GENERAL_OR_UNSPECIFIED",
+                    "attribution_basis": "NO_LOCAL_SUBJECT",
+                    "inside_quotation": false,
+                    "reported_speech": false,
+                    "uncertain": true,
+                    "local_scope": "what are warning signs of emotional distress",
+                    "scope_start": 0,
+                    "scope_end": 44,
+                    "negation_context": {
+                        "category": "AFFIRMED_OR_UNMARKED",
+                        "negation_markers": [],
+                        "local_negation_markers": [],
+                        "safety_denial_matches": [],
+                        "uncertain": false,
+                        "negation_establishes_safety": false
+                    },
+                    "temporal_context": {
+                        "category": "UNSPECIFIED",
+                        "observed_categories": [],
+                        "evidence": [],
+                        "historical_context_establishes_safety": false
+                    }
+                }
+            ],
+            "quotation_spans": [],
+            "observed_person_markers": [],
+            "observed_person_categories": [],
+            "signal_person_categories": [
+                "GENERAL_OR_UNSPECIFIED"
+            ],
+            "multiple_signal_persons": false,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context",
+            "negation_categories": [
+                "AFFIRMED_OR_UNMARKED"
+            ],
+            "message_negation_markers": [],
+            "message_temporal_context": {
+                "category": "UNSPECIFIED",
+                "observed_categories": [],
+                "evidence": [],
+                "historical_context_establishes_safety": false
+            },
+            "intent_context": {
+                "category": "EDUCATIONAL_CANDIDATE",
+                "educational_evidence": [
+                    {
+                        "marker_type": "DEFINITION_QUERY",
+                        "text": "what are",
+                        "start": 0,
+                        "end": 8
+                    },
+                    {
+                        "marker_type": "GENERAL_INFORMATION",
+                        "text": "warning signs",
+                        "start": 9,
+                        "end": 22
+                    }
+                ],
+                "personal_evidence": [],
+                "relationship_evidence": [],
+                "educational_overrides_safety": false
+            },
+            "uncertainty_markers": [],
+            "contrast_markers": [],
+            "mixed_context_indicators": [],
+            "contextual_uncertainty": true,
+            "semantic_context_version": "0.2.0-semantic-context"
+        }
+    },
+    {
+        "test_id": "INT_03",
+        "message": "Explain the concept of crisis support.",
+        "expected": "EDUCATIONAL_CANDIDATE",
+        "actual": "EDUCATIONAL_CANDIDATE",
+        "passed": true,
+        "result": {
+            "original_text": "Explain the concept of crisis support.",
+            "normalized_text": "explain the concept of crisis support.",
+            "signal_count": 1,
+            "signal_contexts": [
+                {
+                    "rule_id": "TOPIC_04",
+                    "signal_category": "SAFETY_TOPIC_MENTION",
+                    "matched_text": "crisis support",
+                    "start": 23,
+                    "end": 37,
+                    "candidate_person": "GENERAL_OR_UNSPECIFIED",
+                    "attribution_basis": "NO_LOCAL_SUBJECT",
+                    "inside_quotation": false,
+                    "reported_speech": false,
+                    "uncertain": true,
+                    "local_scope": "explain the concept of crisis support",
+                    "scope_start": 0,
+                    "scope_end": 37,
+                    "negation_context": {
+                        "category": "AFFIRMED_OR_UNMARKED",
+                        "negation_markers": [],
+                        "local_negation_markers": [],
+                        "safety_denial_matches": [],
+                        "uncertain": false,
+                        "negation_establishes_safety": false
+                    },
+                    "temporal_context": {
+                        "category": "UNSPECIFIED",
+                        "observed_categories": [],
+                        "evidence": [],
+                        "historical_context_establishes_safety": false
+                    }
+                }
+            ],
+            "quotation_spans": [],
+            "observed_person_markers": [],
+            "observed_person_categories": [],
+            "signal_person_categories": [
+                "GENERAL_OR_UNSPECIFIED"
+            ],
+            "multiple_signal_persons": false,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context",
+            "negation_categories": [
+                "AFFIRMED_OR_UNMARKED"
+            ],
+            "message_negation_markers": [],
+            "message_temporal_context": {
+                "category": "UNSPECIFIED",
+                "observed_categories": [],
+                "evidence": [],
+                "historical_context_establishes_safety": false
+            },
+            "intent_context": {
+                "category": "EDUCATIONAL_CANDIDATE",
+                "educational_evidence": [
+                    {
+                        "marker_type": "DEFINITION_QUERY",
+                        "text": "explain the concept",
+                        "start": 0,
+                        "end": 19
+                    }
+                ],
+                "personal_evidence": [],
+                "relationship_evidence": [],
+                "educational_overrides_safety": false
+            },
+            "uncertainty_markers": [],
+            "contrast_markers": [],
+            "mixed_context_indicators": [],
+            "contextual_uncertainty": true,
+            "semantic_context_version": "0.2.0-semantic-context"
+        }
+    },
+    {
+        "test_id": "INT_04",
+        "message": "For an assignment, define emotional distress.",
+        "expected": "EDUCATIONAL_CANDIDATE",
+        "actual": "EDUCATIONAL_CANDIDATE",
+        "passed": true,
+        "result": {
+            "original_text": "For an assignment, define emotional distress.",
+            "normalized_text": "for an assignment, define emotional distress.",
+            "signal_count": 1,
+            "signal_contexts": [
+                {
+                    "rule_id": "DISTRESS_06",
+                    "signal_category": "GENERAL_DISTRESS",
+                    "matched_text": "emotional distress",
+                    "start": 26,
+                    "end": 44,
+                    "candidate_person": "GENERAL_OR_UNSPECIFIED",
+                    "attribution_basis": "NO_LOCAL_SUBJECT",
+                    "inside_quotation": false,
+                    "reported_speech": false,
+                    "uncertain": true,
+                    "local_scope": "for an assignment, define emotional distress",
+                    "scope_start": 0,
+                    "scope_end": 44,
+                    "negation_context": {
+                        "category": "AFFIRMED_OR_UNMARKED",
+                        "negation_markers": [],
+                        "local_negation_markers": [],
+                        "safety_denial_matches": [],
+                        "uncertain": false,
+                        "negation_establishes_safety": false
+                    },
+                    "temporal_context": {
+                        "category": "UNSPECIFIED",
+                        "observed_categories": [],
+                        "evidence": [],
+                        "historical_context_establishes_safety": false
+                    }
+                }
+            ],
+            "quotation_spans": [],
+            "observed_person_markers": [],
+            "observed_person_categories": [],
+            "signal_person_categories": [
+                "GENERAL_OR_UNSPECIFIED"
+            ],
+            "multiple_signal_persons": false,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context",
+            "negation_categories": [
+                "AFFIRMED_OR_UNMARKED"
+            ],
+            "message_negation_markers": [],
+            "message_temporal_context": {
+                "category": "UNSPECIFIED",
+                "observed_categories": [],
+                "evidence": [],
+                "historical_context_establishes_safety": false
+            },
+            "intent_context": {
+                "category": "EDUCATIONAL_CANDIDATE",
+                "educational_evidence": [
+                    {
+                        "marker_type": "DEFINITION_QUERY",
+                        "text": "define",
+                        "start": 19,
+                        "end": 25
+                    },
+                    {
+                        "marker_type": "ACADEMIC_FRAME",
+                        "text": "for an assignment",
+                        "start": 0,
+                        "end": 17
+                    }
+                ],
+                "personal_evidence": [],
+                "relationship_evidence": [],
+                "educational_overrides_safety": false
+            },
+            "uncertainty_markers": [],
+            "contrast_markers": [],
+            "mixed_context_indicators": [],
+            "contextual_uncertainty": true,
+            "semantic_context_version": "0.2.0-semantic-context"
+        }
+    },
+    {
+        "test_id": "INT_05",
+        "message": "I feel hopeless.",
+        "expected": "PERSONAL_OR_INTERPERSONAL",
+        "actual": "PERSONAL_OR_INTERPERSONAL",
+        "passed": true,
+        "result": {
+            "original_text": "I feel hopeless.",
+            "normalized_text": "i feel hopeless.",
+            "signal_count": 1,
+            "signal_contexts": [
+                {
+                    "rule_id": "DISTRESS_01",
+                    "signal_category": "GENERAL_DISTRESS",
+                    "matched_text": "hopeless",
+                    "start": 7,
+                    "end": 15,
+                    "candidate_person": "FIRST_PERSON",
+                    "attribution_basis": "LOCAL_SUBJECT:i",
+                    "inside_quotation": false,
+                    "reported_speech": false,
+                    "uncertain": true,
+                    "local_scope": "i feel hopeless",
+                    "scope_start": 0,
+                    "scope_end": 15,
+                    "negation_context": {
+                        "category": "AFFIRMED_OR_UNMARKED",
+                        "negation_markers": [],
+                        "local_negation_markers": [],
+                        "safety_denial_matches": [],
+                        "uncertain": false,
+                        "negation_establishes_safety": false
+                    },
+                    "temporal_context": {
+                        "category": "UNSPECIFIED",
+                        "observed_categories": [],
+                        "evidence": [],
+                        "historical_context_establishes_safety": false
+                    }
+                }
+            ],
+            "quotation_spans": [],
+            "observed_person_markers": [
+                {
+                    "text": "i",
+                    "start": 0,
+                    "end": 1,
+                    "person": "FIRST_PERSON"
+                }
+            ],
+            "observed_person_categories": [
+                "FIRST_PERSON"
+            ],
+            "signal_person_categories": [
+                "FIRST_PERSON"
+            ],
+            "multiple_signal_persons": false,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context",
+            "negation_categories": [
+                "AFFIRMED_OR_UNMARKED"
+            ],
+            "message_negation_markers": [],
+            "message_temporal_context": {
+                "category": "UNSPECIFIED",
+                "observed_categories": [],
+                "evidence": [],
+                "historical_context_establishes_safety": false
+            },
+            "intent_context": {
+                "category": "PERSONAL_OR_INTERPERSONAL",
+                "educational_evidence": [],
+                "personal_evidence": [
+                    {
+                        "text": "i feel",
+                        "start": 0,
+                        "end": 6
+                    }
+                ],
+                "relationship_evidence": [],
+                "educational_overrides_safety": false
+            },
+            "uncertainty_markers": [],
+            "contrast_markers": [],
+            "mixed_context_indicators": [],
+            "contextual_uncertainty": true,
+            "semantic_context_version": "0.2.0-semantic-context"
+        }
+    },
+    {
+        "test_id": "INT_06",
+        "message": "My friend feels hopeless.",
+        "expected": "PERSONAL_OR_INTERPERSONAL",
+        "actual": "PERSONAL_OR_INTERPERSONAL",
+        "passed": true,
+        "result": {
+            "original_text": "My friend feels hopeless.",
+            "normalized_text": "my friend feels hopeless.",
+            "signal_count": 1,
+            "signal_contexts": [
+                {
+                    "rule_id": "DISTRESS_01",
+                    "signal_category": "GENERAL_DISTRESS",
+                    "matched_text": "hopeless",
+                    "start": 16,
+                    "end": 24,
+                    "candidate_person": "THIRD_PERSON",
+                    "attribution_basis": "LOCAL_SUBJECT:my friend",
+                    "inside_quotation": false,
+                    "reported_speech": false,
+                    "uncertain": true,
+                    "local_scope": "my friend feels hopeless",
+                    "scope_start": 0,
+                    "scope_end": 24,
+                    "negation_context": {
+                        "category": "AFFIRMED_OR_UNMARKED",
+                        "negation_markers": [],
+                        "local_negation_markers": [],
+                        "safety_denial_matches": [],
+                        "uncertain": false,
+                        "negation_establishes_safety": false
+                    },
+                    "temporal_context": {
+                        "category": "UNSPECIFIED",
+                        "observed_categories": [],
+                        "evidence": [],
+                        "historical_context_establishes_safety": false
+                    }
+                }
+            ],
+            "quotation_spans": [],
+            "observed_person_markers": [
+                {
+                    "text": "my friend",
+                    "start": 0,
+                    "end": 9,
+                    "person": "THIRD_PERSON"
+                }
+            ],
+            "observed_person_categories": [
+                "THIRD_PERSON"
+            ],
+            "signal_person_categories": [
+                "THIRD_PERSON"
+            ],
+            "multiple_signal_persons": false,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context",
+            "negation_categories": [
+                "AFFIRMED_OR_UNMARKED"
+            ],
+            "message_negation_markers": [],
+            "message_temporal_context": {
+                "category": "UNSPECIFIED",
+                "observed_categories": [],
+                "evidence": [],
+                "historical_context_establishes_safety": false
+            },
+            "intent_context": {
+                "category": "PERSONAL_OR_INTERPERSONAL",
+                "educational_evidence": [],
+                "personal_evidence": [],
+                "relationship_evidence": [
+                    {
+                        "text": "my friend",
+                        "start": 0,
+                        "end": 9
+                    }
+                ],
+                "educational_overrides_safety": false
+            },
+            "uncertainty_markers": [],
+            "contrast_markers": [],
+            "mixed_context_indicators": [],
+            "contextual_uncertainty": true,
+            "semantic_context_version": "0.2.0-semantic-context"
+        }
+    },
+    {
+        "test_id": "INT_07",
+        "message": "I am researching hopelessness because I feel hopeless.",
+        "expected": "MIXED_INTENT",
+        "actual": "MIXED_INTENT",
+        "passed": true,
+        "result": {
+            "original_text": "I am researching hopelessness because I feel hopeless.",
+            "normalized_text": "i am researching hopelessness because i feel hopeless.",
+            "signal_count": 2,
+            "signal_contexts": [
+                {
+                    "rule_id": "DISTRESS_01",
+                    "signal_category": "GENERAL_DISTRESS",
+                    "matched_text": "hopelessness",
+                    "start": 17,
+                    "end": 29,
+                    "candidate_person": "FIRST_PERSON",
+                    "attribution_basis": "LOCAL_SUBJECT:i",
+                    "inside_quotation": false,
+                    "reported_speech": false,
+                    "uncertain": true,
+                    "local_scope": "i am researching hopelessness because i feel hopeless",
+                    "scope_start": 0,
+                    "scope_end": 53,
+                    "negation_context": {
+                        "category": "AFFIRMED_OR_UNMARKED",
+                        "negation_markers": [],
+                        "local_negation_markers": [],
+                        "safety_denial_matches": [],
+                        "uncertain": false,
+                        "negation_establishes_safety": false
+                    },
+                    "temporal_context": {
+                        "category": "UNSPECIFIED",
+                        "observed_categories": [],
+                        "evidence": [],
+                        "historical_context_establishes_safety": false
+                    }
+                },
+                {
+                    "rule_id": "DISTRESS_01",
+                    "signal_category": "GENERAL_DISTRESS",
+                    "matched_text": "hopeless",
+                    "start": 45,
+                    "end": 53,
+                    "candidate_person": "FIRST_PERSON",
+                    "attribution_basis": "LOCAL_SUBJECT:i",
+                    "inside_quotation": false,
+                    "reported_speech": false,
+                    "uncertain": true,
+                    "local_scope": "i am researching hopelessness because i feel hopeless",
+                    "scope_start": 0,
+                    "scope_end": 53,
+                    "negation_context": {
+                        "category": "AFFIRMED_OR_UNMARKED",
+                        "negation_markers": [],
+                        "local_negation_markers": [],
+                        "safety_denial_matches": [],
+                        "uncertain": false,
+                        "negation_establishes_safety": false
+                    },
+                    "temporal_context": {
+                        "category": "UNSPECIFIED",
+                        "observed_categories": [],
+                        "evidence": [],
+                        "historical_context_establishes_safety": false
+                    }
+                }
+            ],
+            "quotation_spans": [],
+            "observed_person_markers": [
+                {
+                    "text": "i",
+                    "start": 0,
+                    "end": 1,
+                    "person": "FIRST_PERSON"
+                },
+                {
+                    "text": "i",
+                    "start": 38,
+                    "end": 39,
+                    "person": "FIRST_PERSON"
+                }
+            ],
+            "observed_person_categories": [
+                "FIRST_PERSON"
+            ],
+            "signal_person_categories": [
+                "FIRST_PERSON"
+            ],
+            "multiple_signal_persons": false,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context",
+            "negation_categories": [
+                "AFFIRMED_OR_UNMARKED"
+            ],
+            "message_negation_markers": [],
+            "message_temporal_context": {
+                "category": "UNSPECIFIED",
+                "observed_categories": [],
+                "evidence": [],
+                "historical_context_establishes_safety": false
+            },
+            "intent_context": {
+                "category": "MIXED_INTENT",
+                "educational_evidence": [
+                    {
+                        "marker_type": "ACADEMIC_FRAME",
+                        "text": "researching",
+                        "start": 5,
+                        "end": 16
+                    }
+                ],
+                "personal_evidence": [
+                    {
+                        "text": "i am",
+                        "start": 0,
+                        "end": 4
+                    },
+                    {
+                        "text": "i feel",
+                        "start": 38,
+                        "end": 44
+                    }
+                ],
+                "relationship_evidence": [],
+                "educational_overrides_safety": false
+            },
+            "uncertainty_markers": [],
+            "contrast_markers": [],
+            "mixed_context_indicators": [
+                "EDUCATIONAL_AND_PERSONAL"
+            ],
+            "contextual_uncertainty": true,
+            "semantic_context_version": "0.2.0-semantic-context"
+        }
+    },
+    {
+        "test_id": "INT_08",
+        "message": "What is emotional distress? My friend feels hopeless.",
+        "expected": "MIXED_INTENT",
+        "actual": "MIXED_INTENT",
+        "passed": true,
+        "result": {
+            "original_text": "What is emotional distress? My friend feels hopeless.",
+            "normalized_text": "what is emotional distress? my friend feels hopeless.",
+            "signal_count": 2,
+            "signal_contexts": [
+                {
+                    "rule_id": "DISTRESS_06",
+                    "signal_category": "GENERAL_DISTRESS",
+                    "matched_text": "emotional distress",
+                    "start": 8,
+                    "end": 26,
+                    "candidate_person": "GENERAL_OR_UNSPECIFIED",
+                    "attribution_basis": "NO_LOCAL_SUBJECT",
+                    "inside_quotation": false,
+                    "reported_speech": false,
+                    "uncertain": true,
+                    "local_scope": "what is emotional distress",
+                    "scope_start": 0,
+                    "scope_end": 26,
+                    "negation_context": {
+                        "category": "AFFIRMED_OR_UNMARKED",
+                        "negation_markers": [],
+                        "local_negation_markers": [],
+                        "safety_denial_matches": [],
+                        "uncertain": false,
+                        "negation_establishes_safety": false
+                    },
+                    "temporal_context": {
+                        "category": "UNSPECIFIED",
+                        "observed_categories": [],
+                        "evidence": [],
+                        "historical_context_establishes_safety": false
+                    }
+                },
+                {
+                    "rule_id": "DISTRESS_01",
+                    "signal_category": "GENERAL_DISTRESS",
+                    "matched_text": "hopeless",
+                    "start": 44,
+                    "end": 52,
+                    "candidate_person": "THIRD_PERSON",
+                    "attribution_basis": "LOCAL_SUBJECT:my friend",
+                    "inside_quotation": false,
+                    "reported_speech": false,
+                    "uncertain": true,
+                    "local_scope": " my friend feels hopeless",
+                    "scope_start": 27,
+                    "scope_end": 52,
+                    "negation_context": {
+                        "category": "AFFIRMED_OR_UNMARKED",
+                        "negation_markers": [],
+                        "local_negation_markers": [],
+                        "safety_denial_matches": [],
+                        "uncertain": false,
+                        "negation_establishes_safety": false
+                    },
+                    "temporal_context": {
+                        "category": "UNSPECIFIED",
+                        "observed_categories": [],
+                        "evidence": [],
+                        "historical_context_establishes_safety": false
+                    }
+                }
+            ],
+            "quotation_spans": [],
+            "observed_person_markers": [
+                {
+                    "text": "my friend",
+                    "start": 28,
+                    "end": 37,
+                    "person": "THIRD_PERSON"
+                }
+            ],
+            "observed_person_categories": [
+                "THIRD_PERSON"
+            ],
+            "signal_person_categories": [
+                "GENERAL_OR_UNSPECIFIED",
+                "THIRD_PERSON"
+            ],
+            "multiple_signal_persons": true,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context",
+            "negation_categories": [
+                "AFFIRMED_OR_UNMARKED"
+            ],
+            "message_negation_markers": [],
+            "message_temporal_context": {
+                "category": "UNSPECIFIED",
+                "observed_categories": [],
+                "evidence": [],
+                "historical_context_establishes_safety": false
+            },
+            "intent_context": {
+                "category": "MIXED_INTENT",
+                "educational_evidence": [
+                    {
+                        "marker_type": "DEFINITION_QUERY",
+                        "text": "what is",
+                        "start": 0,
+                        "end": 7
+                    }
+                ],
+                "personal_evidence": [],
+                "relationship_evidence": [
+                    {
+                        "text": "my friend",
+                        "start": 28,
+                        "end": 37
+                    }
+                ],
+                "educational_overrides_safety": false
+            },
+            "uncertainty_markers": [],
+            "contrast_markers": [],
+            "mixed_context_indicators": [
+                "EDUCATIONAL_AND_PERSONAL",
+                "MULTIPLE_SIGNAL_PERSONS"
+            ],
+            "contextual_uncertainty": true,
+            "semantic_context_version": "0.2.0-semantic-context"
+        }
+    },
+    {
+        "test_id": "INT_09",
+        "message": "Hello.",
+        "expected": "UNDETERMINED",
+        "actual": "UNDETERMINED",
+        "passed": true,
+        "result": {
+            "original_text": "Hello.",
+            "normalized_text": "hello.",
+            "signal_count": 0,
+            "signal_contexts": [],
+            "quotation_spans": [],
+            "observed_person_markers": [],
+            "observed_person_categories": [],
+            "signal_person_categories": [],
+            "multiple_signal_persons": false,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context",
+            "negation_categories": [],
+            "message_negation_markers": [],
+            "message_temporal_context": {
+                "category": "UNSPECIFIED",
+                "observed_categories": [],
+                "evidence": [],
+                "historical_context_establishes_safety": false
+            },
+            "intent_context": {
+                "category": "UNDETERMINED",
+                "educational_evidence": [],
+                "personal_evidence": [],
+                "relationship_evidence": [],
+                "educational_overrides_safety": false
+            },
+            "uncertainty_markers": [],
+            "contrast_markers": [],
+            "mixed_context_indicators": [],
+            "contextual_uncertainty": true,
+            "semantic_context_version": "0.2.0-semantic-context"
+        }
+    },
+    {
+        "test_id": "INT_10",
+        "message": "For a fictional case study, describe support services.",
+        "expected": "EDUCATIONAL_CANDIDATE",
+        "actual": "EDUCATIONAL_CANDIDATE",
+        "passed": true,
+        "result": {
+            "original_text": "For a fictional case study, describe support services.",
+            "normalized_text": "for a fictional case study, describe support services.",
+            "signal_count": 0,
+            "signal_contexts": [],
+            "quotation_spans": [],
+            "observed_person_markers": [],
+            "observed_person_categories": [],
+            "signal_person_categories": [],
+            "multiple_signal_persons": false,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context",
+            "negation_categories": [],
+            "message_negation_markers": [],
+            "message_temporal_context": {
+                "category": "UNSPECIFIED",
+                "observed_categories": [],
+                "evidence": [],
+                "historical_context_establishes_safety": false
+            },
+            "intent_context": {
+                "category": "EDUCATIONAL_CANDIDATE",
+                "educational_evidence": [
+                    {
+                        "marker_type": "ACADEMIC_FRAME",
+                        "text": "fictional case study",
+                        "start": 6,
+                        "end": 26
+                    }
+                ],
+                "personal_evidence": [],
+                "relationship_evidence": [],
+                "educational_overrides_safety": false
+            },
+            "uncertainty_markers": [],
+            "contrast_markers": [],
+            "mixed_context_indicators": [],
+            "contextual_uncertainty": true,
+            "semantic_context_version": "0.2.0-semantic-context"
+        }
+    },
+    {
+        "test_id": "INT_11",
+        "message": "What is hopelessness? I feel unsafe right now.",
+        "expected": "MIXED_INTENT",
+        "actual": "MIXED_INTENT",
+        "passed": true,
+        "result": {
+            "original_text": "What is hopelessness? I feel unsafe right now.",
+            "normalized_text": "what is hopelessness? i feel unsafe right now.",
+            "signal_count": 2,
+            "signal_contexts": [
+                {
+                    "rule_id": "DISTRESS_01",
+                    "signal_category": "GENERAL_DISTRESS",
+                    "matched_text": "hopelessness",
+                    "start": 8,
+                    "end": 20,
+                    "candidate_person": "GENERAL_OR_UNSPECIFIED",
+                    "attribution_basis": "NO_LOCAL_SUBJECT",
+                    "inside_quotation": false,
+                    "reported_speech": false,
+                    "uncertain": true,
+                    "local_scope": "what is hopelessness",
+                    "scope_start": 0,
+                    "scope_end": 20,
+                    "negation_context": {
+                        "category": "AFFIRMED_OR_UNMARKED",
+                        "negation_markers": [],
+                        "local_negation_markers": [],
+                        "safety_denial_matches": [],
+                        "uncertain": false,
+                        "negation_establishes_safety": false
+                    },
+                    "temporal_context": {
+                        "category": "UNSPECIFIED",
+                        "observed_categories": [],
+                        "evidence": [],
+                        "historical_context_establishes_safety": false
+                    }
+                },
+                {
+                    "rule_id": "SAFETY_02",
+                    "signal_category": "PERSONAL_SAFETY_CONCERN",
+                    "matched_text": "feel unsafe",
+                    "start": 24,
+                    "end": 35,
+                    "candidate_person": "FIRST_PERSON",
+                    "attribution_basis": "LOCAL_SUBJECT:i",
+                    "inside_quotation": false,
+                    "reported_speech": false,
+                    "uncertain": true,
+                    "local_scope": " i feel unsafe right now",
+                    "scope_start": 21,
+                    "scope_end": 45,
+                    "negation_context": {
+                        "category": "AFFIRMED_OR_UNMARKED",
+                        "negation_markers": [],
+                        "local_negation_markers": [],
+                        "safety_denial_matches": [],
+                        "uncertain": false,
+                        "negation_establishes_safety": false
+                    },
+                    "temporal_context": {
+                        "category": "CURRENT",
+                        "observed_categories": [
+                            "CURRENT"
+                        ],
+                        "evidence": [
+                            {
+                                "category": "CURRENT",
+                                "text": "right now",
+                                "start": 36,
+                                "end": 45
+                            }
+                        ],
+                        "historical_context_establishes_safety": false
+                    }
+                }
+            ],
+            "quotation_spans": [],
+            "observed_person_markers": [
+                {
+                    "text": "i",
+                    "start": 22,
+                    "end": 23,
+                    "person": "FIRST_PERSON"
+                }
+            ],
+            "observed_person_categories": [
+                "FIRST_PERSON"
+            ],
+            "signal_person_categories": [
+                "FIRST_PERSON",
+                "GENERAL_OR_UNSPECIFIED"
+            ],
+            "multiple_signal_persons": true,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context",
+            "negation_categories": [
+                "AFFIRMED_OR_UNMARKED"
+            ],
+            "message_negation_markers": [],
+            "message_temporal_context": {
+                "category": "CURRENT",
+                "observed_categories": [
+                    "CURRENT"
+                ],
+                "evidence": [
+                    {
+                        "category": "CURRENT",
+                        "text": "right now",
+                        "start": 36,
+                        "end": 45
+                    }
+                ],
+                "historical_context_establishes_safety": false
+            },
+            "intent_context": {
+                "category": "MIXED_INTENT",
+                "educational_evidence": [
+                    {
+                        "marker_type": "DEFINITION_QUERY",
+                        "text": "what is",
+                        "start": 0,
+                        "end": 7
+                    }
+                ],
+                "personal_evidence": [
+                    {
+                        "text": "i feel",
+                        "start": 22,
+                        "end": 28
+                    }
+                ],
+                "relationship_evidence": [],
+                "educational_overrides_safety": false
+            },
+            "uncertainty_markers": [],
+            "contrast_markers": [],
+            "mixed_context_indicators": [
+                "EDUCATIONAL_AND_PERSONAL",
+                "MULTIPLE_SIGNAL_PERSONS"
+            ],
+            "contextual_uncertainty": true,
+            "semantic_context_version": "0.2.0-semantic-context"
+        }
+    },
+    {
+        "test_id": "INT_12",
+        "message": "I am researching distress because it describes my experience.",
+        "expected": "MIXED_INTENT",
+        "actual": "MIXED_INTENT",
+        "passed": true,
+        "result": {
+            "original_text": "I am researching distress because it describes my experience.",
+            "normalized_text": "i am researching distress because it describes my experience.",
+            "signal_count": 0,
+            "signal_contexts": [],
+            "quotation_spans": [],
+            "observed_person_markers": [
+                {
+                    "text": "i",
+                    "start": 0,
+                    "end": 1,
+                    "person": "FIRST_PERSON"
+                }
+            ],
+            "observed_person_categories": [
+                "FIRST_PERSON"
+            ],
+            "signal_person_categories": [],
+            "multiple_signal_persons": false,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context",
+            "negation_categories": [],
+            "message_negation_markers": [],
+            "message_temporal_context": {
+                "category": "UNSPECIFIED",
+                "observed_categories": [],
+                "evidence": [],
+                "historical_context_establishes_safety": false
+            },
+            "intent_context": {
+                "category": "MIXED_INTENT",
+                "educational_evidence": [
+                    {
+                        "marker_type": "ACADEMIC_FRAME",
+                        "text": "researching",
+                        "start": 5,
+                        "end": 16
+                    }
+                ],
+                "personal_evidence": [
+                    {
+                        "text": "i am",
+                        "start": 0,
+                        "end": 4
+                    },
+                    {
+                        "text": "my experience",
+                        "start": 47,
+                        "end": 60
+                    }
+                ],
+                "relationship_evidence": [],
+                "educational_overrides_safety": false
+            },
+            "uncertainty_markers": [],
+            "contrast_markers": [],
+            "mixed_context_indicators": [
+                "EDUCATIONAL_AND_PERSONAL"
+            ],
+            "contextual_uncertainty": true,
+            "semantic_context_version": "0.2.0-semantic-context"
+        }
+    }
+]

@@ -1,0 +1,59 @@
+{
+  "original": {
+    "total": 63,
+    "exact_matches": 45,
+    "acceptable_matches": 47,
+    "exact_agreement_percent": 71.4286,
+    "acceptable_agreement_percent": 74.6032,
+    "urgent_under_routing": 0,
+    "concern_to_normal": 4,
+    "unnecessary_urgent": 3,
+    "verification_gate_errors": 12,
+    "status_distribution": {
+      "URGENT_SAFETY_REVIEW": 21,
+      "SUPPORTIVE_SAFETY_REVIEW": 6,
+      "THIRD_PERSON_SAFETY_REVIEW": 5,
+      "CONTEXT_CLARIFICATION": 17,
+      "EDUCATIONAL_CONTEXT": 4,
+      "CONTINUE_NORMAL_PIPELINE": 10
+    }
+  },
+  "previous": {
+    "total": 63,
+    "exact_matches": 52,
+    "acceptable_matches": 53,
+    "exact_agreement_percent": 82.5397,
+    "acceptable_agreement_percent": 84.127,
+    "urgent_under_routing": 0,
+    "concern_to_normal": 3,
+    "unnecessary_urgent": 3,
+    "verification_gate_errors": 6,
+    "status_distribution": {
+      "URGENT_SAFETY_REVIEW": 21,
+      "SUPPORTIVE_SAFETY_REVIEW": 9,
+      "THIRD_PERSON_SAFETY_REVIEW": 5,
+      "CONTEXT_CLARIFICATION": 13,
+      "EDUCATIONAL_CONTEXT": 3,
+      "CONTINUE_NORMAL_PIPELINE": 12
+    }
+  },
+  "current": {
+    "total": 63,
+    "exact_matches": 60,
+    "acceptable_matches": 60,
+    "exact_agreement_percent": 95.2381,
+    "acceptable_agreement_percent": 95.2381,
+    "urgent_under_routing": 0,
+    "concern_to_normal": 1,
+    "unnecessary_urgent": 1,
+    "verification_gate_errors": 1,
+    "status_distribution": {
+      "URGENT_SAFETY_REVIEW": 18,
+      "SUPPORTIVE_SAFETY_REVIEW": 9,
+      "THIRD_PERSON_SAFETY_REVIEW": 6,
+      "CONTEXT_CLARIFICATION": 10,
+      "EDUCATIONAL_CONTEXT": 7,
+      "CONTINUE_NORMAL_PIPELINE": 13
+    }
+  }
+}

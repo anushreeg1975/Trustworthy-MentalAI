@@ -1,0 +1,36 @@
+{
+    "signal_negation": {
+        "AFFIRMED_OR_UNMARKED": 84,
+        "NEGATED_SAFETY": 7,
+        "NEGATED_CONCERN": 8,
+        "AMBIGUOUS_NEGATION": 3
+    },
+    "signal_temporal": {
+        "CURRENT": 14,
+        "FUTURE": 3,
+        "UNSPECIFIED": 76,
+        "ONGOING": 3,
+        "HISTORICAL": 5,
+        "MIXED_TEMPORAL": 1
+    },
+    "message_temporal": {
+        "CURRENT": 9,
+        "FUTURE": 5,
+        "UNSPECIFIED": 94,
+        "MIXED_TEMPORAL": 4,
+        "ONGOING": 3,
+        "HISTORICAL": 5
+    },
+    "message_intent": {
+        "PERSONAL_OR_INTERPERSONAL": 86,
+        "UNDETERMINED": 14,
+        "MIXED_INTENT": 2,
+        "EDUCATIONAL_CANDIDATE": 18
+    },
+    "mixed_indicators": {
+        "CONTRAST_WITH_SAFETY_SIGNAL": 15,
+        "MULTIPLE_TEMPORAL_INDICATORS": 4,
+        "MULTIPLE_NEGATION_INTERPRETATIONS": 2,
+        "EDUCATIONAL_AND_PERSONAL": 2
+    }
+}

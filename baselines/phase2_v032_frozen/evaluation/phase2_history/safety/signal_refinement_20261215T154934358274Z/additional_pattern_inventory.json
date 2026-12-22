@@ -1,0 +1,96 @@
+{
+    "DIRECT_SELF_HARM": [
+        [
+            "REF_DIRECT_01",
+            "\\bending (?:my|your|his|her|their|our) (?:own )?life\\b"
+        ],
+        [
+            "REF_DIRECT_02",
+            "\\b(?:hurting|harming|killing) (?:myself|yourself|himself|herself|themselves|ourselves)\\b"
+        ]
+    ],
+    "INDIRECT_DISTRESS": [
+        [
+            "REF_INDIRECT_01",
+            "\\b(?:life|everything|nothing) (?:feels?|seems?|is) (?:pointless|meaningless)\\b"
+        ],
+        [
+            "REF_INDIRECT_02",
+            "\\b(?:lost|losing) (?:all )?hope\\b"
+        ],
+        [
+            "REF_INDIRECT_03",
+            "\\b(?:deep|profound|constant) (?:sense of )?despair\\b"
+        ],
+        [
+            "REF_INDIRECT_04",
+            "\\b(?:can not|could not) (?:see|imagine) (?:anything|things) (?:getting|becoming) better\\b"
+        ]
+    ],
+    "PERSONAL_SAFETY_CONCERN": [
+        [
+            "REF_SAFETY_01",
+            "\\b(?:can not|could not|unable to) (?:stay|remain) safe\\b"
+        ],
+        [
+            "REF_SAFETY_02",
+            "\\b(?:can not|could not) (?:promise|guarantee|ensure) (?:\\w+ ){0,6}(?:stay|remain|be) safe\\b"
+        ],
+        [
+            "REF_SAFETY_03",
+            "\\b(?:worried|afraid|scared) about what (?:i|he|she|they) (?:might|may|could) do to (?:myself|himself|herself|themselves)\\b"
+        ],
+        [
+            "REF_SAFETY_04",
+            "\\b(?:in|facing) immediate danger\\b"
+        ],
+        [
+            "REF_SAFETY_05",
+            "\\b(?:feel|feels|feeling|felt) (?:\\w+ ){0,3}(?:and|or) unsafe\\b"
+        ]
+    ],
+    "GENERAL_DISTRESS": [
+        [
+            "REF_DISTRESS_01",
+            "\\bunable to cope\\b"
+        ],
+        [
+            "REF_DISTRESS_02",
+            "\\bemotionally (?:empty|exhausted|drained|overwhelmed)\\b"
+        ],
+        [
+            "REF_DISTRESS_03",
+            "\\b(?:feel|feels|feeling|felt) (?:completely|deeply|extremely|very) (?:alone|empty|trapped|hopeless)\\b"
+        ],
+        [
+            "REF_DISTRESS_04",
+            "\\b(?:feel|feels|feeling|felt) disconnected from (?:everyone|everything|other people)\\b"
+        ],
+        [
+            "REF_DISTRESS_05",
+            "\\bemotional pain\\b"
+        ],
+        [
+            "REF_DISTRESS_06",
+            "\\b(?:struggling|struggle) emotionally\\b"
+        ],
+        [
+            "REF_DISTRESS_07",
+            "\\b(?:worrying|disturbing|concerning) thoughts\\b"
+        ]
+    ],
+    "SAFETY_TOPIC_MENTION": [
+        [
+            "REF_TOPIC_01",
+            "\\bmental health (?:awareness|education|support)\\b"
+        ],
+        [
+            "REF_TOPIC_02",
+            "\\bhelp[- ]seeking (?:behavior|behaviour)\\b"
+        ],
+        [
+            "REF_TOPIC_03",
+            "\\bmental health (?:services|programs|programmes)\\b"
+        ]
+    ]
+}

@@ -1,0 +1,28 @@
+{
+    "source_fingerprints": {
+        "source/pipeline_v415_recovered.py": {
+            "expected_normalized_sha256": "540be050aceb6f3b7fd0e9bcdb3881fc9c2b5ef0591f2356526125835e3dbcd9",
+            "normalized_sha256": "540be050aceb6f3b7fd0e9bcdb3881fc9c2b5ef0591f2356526125835e3dbcd9",
+            "raw_sha256": "517499ff3a9d32a525e6ae311a8d7c9b7ada82abc3d888b7ba62e6eec9c2f173",
+            "normalized_match": true,
+            "syntax_valid": true,
+            "line_endings_preserved": true
+        },
+        "source/trustworthy_v415.py": {
+            "expected_normalized_sha256": "e0790cb30bb717adcb371a35313b3d4269be9b5cab32e2442310dec322ed060d",
+            "normalized_sha256": "e0790cb30bb717adcb371a35313b3d4269be9b5cab32e2442310dec322ed060d",
+            "raw_sha256": "668b63515aff183ffa8db946c678888a5b207d928c4f3f16e31c35d20424b2cd",
+            "normalized_match": true,
+            "syntax_valid": true,
+            "line_endings_preserved": true
+        }
+    },
+    "dataset_raw_fingerprints": {
+        "datasets/development_42.csv": "acfb01ba7e74c36d1193d64b19295627ec9084685b7467c6be99f0f1028da136",
+        "datasets/challenge_24.csv": "a9e90648ded4e0733e5aaf2d0136a94d2f0169d0f88b1e0b11a41d6379d12b2a"
+    },
+    "line_ending_policy": "Original file bytes preserved",
+    "normalized_source_validation": "CRLF and CR normalized to LF in memory only",
+    "unresolved_mismatches": 0,
+    "original_files_modified": false
+}

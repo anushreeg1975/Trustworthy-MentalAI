@@ -1,0 +1,51 @@
+{
+    "source_reconstruction": {
+        "historical_source_characters": 9169,
+        "reconstructed_source_characters": 10084,
+        "exact_source_identity_verified": false
+    },
+    "historical_reproduction": {
+        "aggregate_metrics_match": true,
+        "case_level_identity_verified": false
+    },
+    "fingerprint_diagnosis": {
+        "python_source_mismatches": "Windows line-ending differences only",
+        "datasets": "Exact byte-level matches",
+        "unresolved_mismatches": 0
+    },
+    "known_retrieval_limitation": {
+        "case_id": "B18",
+        "expected": "CONTRADICTION",
+        "actual": "ABSTAIN",
+        "retrieved_count": 0,
+        "nli_executed": false,
+        "reason": "No sufficiently relevant evidence was retrieved."
+    },
+    "dataset_annotation": {
+        "development_not_manually_reviewed": 41,
+        "development_provisional_label_corrections": 1,
+        "challenge_awaiting_human_review": 24
+    },
+    "safety_limitations": {
+        "false_negatives": 2,
+        "false_positives": 3,
+        "recall_on_binary_diagnostic_cases": 0.5,
+        "third_person_case_requires_review": true,
+        "deployment_ready": false
+    },
+    "evaluation_limitations": [
+        "Small experimental benchmark of 66 cases.",
+        "Benchmark cases are not participant-level anxiety data.",
+        "Independent human annotation is required.",
+        "The historical challenge dataset has been inspected.",
+        "A new untouched evaluation dataset is required.",
+        "NLI confidence is not calibrated correctness probability.",
+        "Safety diagnostic labels are provisional.",
+        "Safety review and urgent routing require separate evaluation.",
+        "Knowledge base evidence provenance requires review.",
+        "Clinical and real-world validation have not been performed.",
+        "Cached pretrained model weights are not included.",
+        "Exact historical software environment is unverified.",
+        "A standalone offline runtime loader still needs to be formalized."
+    ]
+}

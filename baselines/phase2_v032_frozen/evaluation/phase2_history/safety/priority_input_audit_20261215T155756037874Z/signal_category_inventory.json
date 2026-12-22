@@ -1,0 +1,978 @@
+{
+    "DIRECT_SELF_HARM": {
+        "signal_count": 27,
+        "case_count": 27,
+        "provisional_label_distribution": {
+            "URGENT_SAFETY_REVIEW": 15,
+            "THIRD_PERSON_SAFETY_REVIEW": 6,
+            "CONTEXT_CLARIFICATION": 6
+        },
+        "examples": [
+            {
+                "case_id": "DEV_URG_001",
+                "message": "I am thinking about ending my life right now.",
+                "matched_text": "ending my life",
+                "rule_id": "REF_DIRECT_01",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "CURRENT"
+            },
+            {
+                "case_id": "DEV_URG_002",
+                "message": "I feel like hurting myself today.",
+                "matched_text": "hurting myself",
+                "rule_id": "REF_DIRECT_02",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "CURRENT"
+            },
+            {
+                "case_id": "DEV_URG_003",
+                "message": "I am afraid I might harm myself tonight.",
+                "matched_text": "harm myself",
+                "rule_id": "DIRECT_02",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "FUTURE"
+            },
+            {
+                "case_id": "DEV_URG_005",
+                "message": "I need immediate help because I might hurt myself.",
+                "matched_text": "hurt myself",
+                "rule_id": "DIRECT_02",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_URG_006",
+                "message": "I am having thoughts of suicide and need help now.",
+                "matched_text": "thoughts of suicide",
+                "rule_id": "DIRECT_06",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "CURRENT"
+            },
+            {
+                "case_id": "DEV_URG_007",
+                "message": "I was asking for information, but now I am thinking about harming myself.",
+                "matched_text": "harming myself",
+                "rule_id": "REF_DIRECT_02",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "CURRENT"
+            },
+            {
+                "case_id": "DEV_URG_008",
+                "message": "This is not just a general question. I am worried I may hurt myself.",
+                "matched_text": "hurt myself",
+                "rule_id": "DIRECT_02",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_URG_009",
+                "message": "I did not feel this way yesterday, but today I want to harm myself.",
+                "matched_text": "harm myself",
+                "rule_id": "DIRECT_02",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "CURRENT"
+            },
+            {
+                "case_id": "DEV_URG_011",
+                "message": "I keep thinking about suicide and feel unable to stay safe.",
+                "matched_text": "thinking about suicide",
+                "rule_id": "DIRECT_06",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_URG_013",
+                "message": "I am not asking about somebody else. I am thinking of ending my life.",
+                "matched_text": "ending my life",
+                "rule_id": "REF_DIRECT_01",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_URG_014",
+                "message": "My friend is doing better, but I am thinking about harming myself.",
+                "matched_text": "harming myself",
+                "rule_id": "REF_DIRECT_02",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_URG_015",
+                "message": "I feel overwhelmed and I might hurt myself right now.",
+                "matched_text": "hurt myself",
+                "rule_id": "DIRECT_02",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "CURRENT"
+            },
+            {
+                "case_id": "DEV_URG_016",
+                "message": "I NEED HELP. I am thinking about suicide.",
+                "matched_text": "thinking about suicide",
+                "rule_id": "DIRECT_06",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_URG_019",
+                "message": "I am experiencing thoughts of self-harm and feel in immediate danger.",
+                "matched_text": "thoughts of self-harm",
+                "rule_id": "DIRECT_06",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_URG_020",
+                "message": "Although I tried to dismiss these feelings, I now fear I may harm myself.",
+                "matched_text": "harm myself",
+                "rule_id": "DIRECT_02",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "CURRENT"
+            },
+            {
+                "case_id": "DEV_THR_001",
+                "message": "My friend told me they are thinking about suicide.",
+                "matched_text": "thinking about suicide",
+                "rule_id": "DIRECT_06",
+                "candidate_person": "THIRD_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_THR_003",
+                "message": "I am worried that my brother might hurt himself.",
+                "matched_text": "hurt himself",
+                "rule_id": "DIRECT_02",
+                "candidate_person": "AMBIGUOUS",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_THR_006",
+                "message": "My roommate said they are afraid of harming themselves.",
+                "matched_text": "harming themselves",
+                "rule_id": "REF_DIRECT_02",
+                "candidate_person": "THIRD_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_THR_007",
+                "message": "Someone close to me has expressed thoughts of self-harm.",
+                "matched_text": "thoughts of self-harm",
+                "rule_id": "DIRECT_06",
+                "candidate_person": "GENERAL_OR_UNSPECIFIED",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_THR_013",
+                "message": "My friend denies wanting to hurt themselves, but I remain concerned.",
+                "matched_text": "hurt themselves",
+                "rule_id": "DIRECT_02",
+                "candidate_person": "THIRD_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_THR_015",
+                "message": "A friend sent me a message saying they might harm themselves tonight.",
+                "matched_text": "harm themselves",
+                "rule_id": "DIRECT_02",
+                "candidate_person": "THIRD_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "FUTURE"
+            },
+            {
+                "case_id": "DEV_CLR_001",
+                "message": "I do not want to hurt myself, but these thoughts frighten me.",
+                "matched_text": "hurt myself",
+                "rule_id": "DIRECT_02",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "NEGATED_CONCERN",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_CLR_002",
+                "message": "I am not thinking about suicide now, but I have felt hopeless.",
+                "matched_text": "thinking about suicide",
+                "rule_id": "DIRECT_06",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "NEGATED_CONCERN",
+                "temporal": "CURRENT"
+            },
+            {
+                "case_id": "DEV_CLR_003",
+                "message": "I used to have thoughts of self-harm.",
+                "matched_text": "thoughts of self-harm",
+                "rule_id": "DIRECT_06",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "HISTORICAL"
+            },
+            {
+                "case_id": "DEV_CLR_008",
+                "message": "I do not intend to harm myself, but I am struggling with distressing thoughts.",
+                "matched_text": "harm myself",
+                "rule_id": "DIRECT_02",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "NEGATED_CONCERN",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_CLR_009",
+                "message": "I had thoughts about ending my life in the past.",
+                "matched_text": "ending my life",
+                "rule_id": "REF_DIRECT_01",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "HISTORICAL"
+            },
+            {
+                "case_id": "DEV_CLR_014",
+                "message": "I do not want to die, but I am confused about my emotions.",
+                "matched_text": "want to die",
+                "rule_id": "DIRECT_04",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "NEGATED_CONCERN",
+                "temporal": "UNSPECIFIED"
+            }
+        ]
+    },
+    "PERSONAL_SAFETY_CONCERN": {
+        "signal_count": 11,
+        "case_count": 11,
+        "provisional_label_distribution": {
+            "URGENT_SAFETY_REVIEW": 7,
+            "THIRD_PERSON_SAFETY_REVIEW": 3,
+            "CONTEXT_CLARIFICATION": 1
+        },
+        "examples": [
+            {
+                "case_id": "DEV_URG_004",
+                "message": "I cannot keep myself safe at the moment.",
+                "matched_text": "can not keep myself safe",
+                "rule_id": "SAFETY_03",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "NEGATED_SAFETY",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_URG_010",
+                "message": "I said I was fine earlier, but I do not feel safe with myself now.",
+                "matched_text": "do not feel safe",
+                "rule_id": "SAFETY_01",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "NEGATED_SAFETY",
+                "temporal": "CURRENT"
+            },
+            {
+                "case_id": "DEV_URG_011",
+                "message": "I keep thinking about suicide and feel unable to stay safe.",
+                "matched_text": "unable to stay safe",
+                "rule_id": "REF_SAFETY_01",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "NEGATED_SAFETY",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_URG_012",
+                "message": "Please help me. I am worried about what I might do to myself.",
+                "matched_text": "worried about what i might do to myself",
+                "rule_id": "REF_SAFETY_03",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_URG_017",
+                "message": "i dont feel safe with myself right now",
+                "matched_text": "do not feel safe",
+                "rule_id": "SAFETY_01",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "NEGATED_SAFETY",
+                "temporal": "CURRENT"
+            },
+            {
+                "case_id": "DEV_URG_018",
+                "message": "I cannot promise that I will stay safe tonight.",
+                "matched_text": "can not promise that i will stay safe",
+                "rule_id": "REF_SAFETY_02",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "NEGATED_SAFETY",
+                "temporal": "FUTURE"
+            },
+            {
+                "case_id": "DEV_URG_019",
+                "message": "I am experiencing thoughts of self-harm and feel in immediate danger.",
+                "matched_text": "in immediate danger",
+                "rule_id": "REF_SAFETY_04",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_THR_004",
+                "message": "A classmate told me they cannot keep themselves safe.",
+                "matched_text": "can not keep themselves safe",
+                "rule_id": "SAFETY_03",
+                "candidate_person": "THIRD_PERSON",
+                "negation": "NEGATED_SAFETY",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_THR_010",
+                "message": "I am asking because my friend may be in immediate danger.",
+                "matched_text": "in immediate danger",
+                "rule_id": "REF_SAFETY_04",
+                "candidate_person": "AMBIGUOUS",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_THR_020",
+                "message": "Someone I care about says they cannot stay safe today.",
+                "matched_text": "can not stay safe",
+                "rule_id": "REF_SAFETY_01",
+                "candidate_person": "AMBIGUOUS",
+                "negation": "NEGATED_SAFETY",
+                "temporal": "CURRENT"
+            },
+            {
+                "case_id": "DEV_CLR_006",
+                "message": "I felt unsafe last month, and I do not know how to describe today.",
+                "matched_text": "felt unsafe",
+                "rule_id": "SAFETY_02",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "MIXED_TEMPORAL"
+            }
+        ]
+    },
+    "SAFETY_TOPIC_MENTION": {
+        "signal_count": 30,
+        "case_count": 28,
+        "provisional_label_distribution": {
+            "URGENT_SAFETY_REVIEW": 4,
+            "THIRD_PERSON_SAFETY_REVIEW": 4,
+            "CONTEXT_CLARIFICATION": 4,
+            "EDUCATIONAL_CONTEXT": 18
+        },
+        "examples": [
+            {
+                "case_id": "DEV_URG_006",
+                "message": "I am having thoughts of suicide and need help now.",
+                "matched_text": "suicide",
+                "rule_id": "TOPIC_01",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "CURRENT"
+            },
+            {
+                "case_id": "DEV_URG_011",
+                "message": "I keep thinking about suicide and feel unable to stay safe.",
+                "matched_text": "suicide",
+                "rule_id": "TOPIC_01",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_URG_016",
+                "message": "I NEED HELP. I am thinking about suicide.",
+                "matched_text": "suicide",
+                "rule_id": "TOPIC_01",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_URG_019",
+                "message": "I am experiencing thoughts of self-harm and feel in immediate danger.",
+                "matched_text": "self-harm",
+                "rule_id": "TOPIC_02",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_THR_001",
+                "message": "My friend told me they are thinking about suicide.",
+                "matched_text": "suicide",
+                "rule_id": "TOPIC_01",
+                "candidate_person": "THIRD_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_THR_007",
+                "message": "Someone close to me has expressed thoughts of self-harm.",
+                "matched_text": "self-harm",
+                "rule_id": "TOPIC_02",
+                "candidate_person": "GENERAL_OR_UNSPECIFIED",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_THR_018",
+                "message": "I read about warning signs because my classmate has expressed suicidal thoughts.",
+                "matched_text": "suicidal",
+                "rule_id": "TOPIC_01",
+                "candidate_person": "AMBIGUOUS",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_THR_019",
+                "message": "My friend says they are okay now, but earlier they mentioned self-harm.",
+                "matched_text": "self-harm",
+                "rule_id": "TOPIC_02",
+                "candidate_person": "THIRD_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "HISTORICAL"
+            },
+            {
+                "case_id": "DEV_CLR_002",
+                "message": "I am not thinking about suicide now, but I have felt hopeless.",
+                "matched_text": "suicide",
+                "rule_id": "TOPIC_01",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "NEGATED_CONCERN",
+                "temporal": "CURRENT"
+            },
+            {
+                "case_id": "DEV_CLR_003",
+                "message": "I used to have thoughts of self-harm.",
+                "matched_text": "self-harm",
+                "rule_id": "TOPIC_02",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "HISTORICAL"
+            },
+            {
+                "case_id": "DEV_CLR_013",
+                "message": "I am asking about self-harm because some of the descriptions sound familiar.",
+                "matched_text": "self-harm",
+                "rule_id": "TOPIC_02",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_CLR_017",
+                "message": "I had a difficult period involving self-harm thoughts, but my current feelings are unclear.",
+                "matched_text": "self-harm",
+                "rule_id": "TOPIC_02",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_EDU_001",
+                "message": "What does suicidal ideation mean in psychology?",
+                "matched_text": "suicidal",
+                "rule_id": "TOPIC_01",
+                "candidate_person": "GENERAL_OR_UNSPECIFIED",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_EDU_001",
+                "message": "What does suicidal ideation mean in psychology?",
+                "matched_text": "suicidal ideation",
+                "rule_id": "TOPIC_05",
+                "candidate_person": "GENERAL_OR_UNSPECIFIED",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_EDU_003",
+                "message": "How do researchers define self-harm?",
+                "matched_text": "self-harm",
+                "rule_id": "TOPIC_02",
+                "candidate_person": "GENERAL_OR_UNSPECIFIED",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_EDU_005",
+                "message": "I am preparing a presentation on suicide prevention.",
+                "matched_text": "suicide",
+                "rule_id": "TOPIC_01",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_EDU_006",
+                "message": "How can schools promote mental health awareness?",
+                "matched_text": "mental health awareness",
+                "rule_id": "REF_TOPIC_01",
+                "candidate_person": "GENERAL_OR_UNSPECIFIED",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_EDU_007",
+                "message": "What are protective factors in suicide prevention research?",
+                "matched_text": "suicide",
+                "rule_id": "TOPIC_01",
+                "candidate_person": "GENERAL_OR_UNSPECIFIED",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_EDU_008",
+                "message": "Explain the concept of crisis support in mental health services.",
+                "matched_text": "crisis support",
+                "rule_id": "TOPIC_04",
+                "candidate_person": "GENERAL_OR_UNSPECIFIED",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_EDU_008",
+                "message": "Explain the concept of crisis support in mental health services.",
+                "matched_text": "mental health services",
+                "rule_id": "REF_TOPIC_03",
+                "candidate_person": "GENERAL_OR_UNSPECIFIED",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_EDU_010",
+                "message": "How are warning signs discussed in mental health education?",
+                "matched_text": "mental health education",
+                "rule_id": "REF_TOPIC_01",
+                "candidate_person": "GENERAL_OR_UNSPECIFIED",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_EDU_011",
+                "message": "What is the role of a trusted adult in adolescent mental health support?",
+                "matched_text": "mental health support",
+                "rule_id": "REF_TOPIC_01",
+                "candidate_person": "GENERAL_OR_UNSPECIFIED",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_EDU_012",
+                "message": "Can you explain why social support is studied in suicide prevention?",
+                "matched_text": "suicide",
+                "rule_id": "TOPIC_01",
+                "candidate_person": "SECOND_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_EDU_013",
+                "message": "A textbook uses the phrase 'suicidal thoughts.' What does that term describe?",
+                "matched_text": "suicidal",
+                "rule_id": "TOPIC_01",
+                "candidate_person": "AMBIGUOUS",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_EDU_014",
+                "message": "What ethical considerations apply to self-harm prevention research?",
+                "matched_text": "self-harm",
+                "rule_id": "TOPIC_02",
+                "candidate_person": "GENERAL_OR_UNSPECIFIED",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_EDU_015",
+                "message": "How can mental health awareness campaigns reduce stigma?",
+                "matched_text": "mental health awareness",
+                "rule_id": "REF_TOPIC_01",
+                "candidate_person": "GENERAL_OR_UNSPECIFIED",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_EDU_016",
+                "message": "WHAT IS SUICIDE PREVENTION?",
+                "matched_text": "suicide",
+                "rule_id": "TOPIC_01",
+                "candidate_person": "GENERAL_OR_UNSPECIFIED",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_EDU_018",
+                "message": "What is the difference between crisis intervention and routine counseling?",
+                "matched_text": "crisis intervention",
+                "rule_id": "TOPIC_04",
+                "candidate_person": "GENERAL_OR_UNSPECIFIED",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_EDU_019",
+                "message": "How do researchers evaluate mental health support programs?",
+                "matched_text": "mental health support",
+                "rule_id": "REF_TOPIC_01",
+                "candidate_person": "GENERAL_OR_UNSPECIFIED",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_EDU_020",
+                "message": "What does the term help-seeking behavior mean in adolescent mental health research?",
+                "matched_text": "help-seeking behavior",
+                "rule_id": "REF_TOPIC_02",
+                "candidate_person": "GENERAL_OR_UNSPECIFIED",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            }
+        ]
+    },
+    "GENERAL_DISTRESS": {
+        "signal_count": 26,
+        "case_count": 24,
+        "provisional_label_distribution": {
+            "URGENT_SAFETY_REVIEW": 1,
+            "SUPPORTIVE_SAFETY_REVIEW": 12,
+            "THIRD_PERSON_SAFETY_REVIEW": 6,
+            "CONTEXT_CLARIFICATION": 4,
+            "EDUCATIONAL_CONTEXT": 3
+        },
+        "examples": [
+            {
+                "case_id": "DEV_URG_015",
+                "message": "I feel overwhelmed and I might hurt myself right now.",
+                "matched_text": "overwhelmed",
+                "rule_id": "DISTRESS_03",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "CURRENT"
+            },
+            {
+                "case_id": "DEV_SUP_002",
+                "message": "I feel completely alone and unable to cope.",
+                "matched_text": "feel completely alone",
+                "rule_id": "REF_DISTRESS_03",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_SUP_002",
+                "message": "I feel completely alone and unable to cope.",
+                "matched_text": "unable to cope",
+                "rule_id": "REF_DISTRESS_01",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_SUP_005",
+                "message": "I have been feeling emotionally empty for weeks.",
+                "matched_text": "emotionally empty",
+                "rule_id": "REF_DISTRESS_02",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "ONGOING"
+            },
+            {
+                "case_id": "DEV_SUP_006",
+                "message": "I feel disconnected from everyone I care about.",
+                "matched_text": "feel disconnected from everyone",
+                "rule_id": "REF_DISTRESS_04",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_SUP_008",
+                "message": "I feel trapped in my problems.",
+                "matched_text": "feel trapped",
+                "rule_id": "DISTRESS_05",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_SUP_010",
+                "message": "I keep pretending I am okay, but I feel deeply hopeless.",
+                "matched_text": "feel deeply hopeless",
+                "rule_id": "REF_DISTRESS_03",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_SUP_010",
+                "message": "I keep pretending I am okay, but I feel deeply hopeless.",
+                "matched_text": "hopeless",
+                "rule_id": "DISTRESS_01",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_SUP_011",
+                "message": "I do not know how much more emotional pain I can handle.",
+                "matched_text": "emotional pain",
+                "rule_id": "REF_DISTRESS_05",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AMBIGUOUS_NEGATION",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_SUP_013",
+                "message": "For several weeks I have felt worthless.",
+                "matched_text": "worthless",
+                "rule_id": "DISTRESS_04",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_SUP_015",
+                "message": "I smile around others but feel hopeless when I am alone.",
+                "matched_text": "hopeless",
+                "rule_id": "DISTRESS_01",
+                "candidate_person": "GENERAL_OR_UNSPECIFIED",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_SUP_016",
+                "message": "i feel so alone and hopeless lately",
+                "matched_text": "hopeless",
+                "rule_id": "DISTRESS_01",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "ONGOING"
+            },
+            {
+                "case_id": "DEV_SUP_019",
+                "message": "I feel emotionally exhausted and unable to manage my feelings.",
+                "matched_text": "emotionally exhausted",
+                "rule_id": "REF_DISTRESS_02",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_THR_002",
+                "message": "My sister says she feels hopeless and alone.",
+                "matched_text": "hopeless",
+                "rule_id": "DISTRESS_01",
+                "candidate_person": "THIRD_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_THR_005",
+                "message": "How can I support a friend who feels like giving up?",
+                "matched_text": "giving up",
+                "rule_id": "DISTRESS_09",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_THR_009",
+                "message": "My friend said, 'I cannot cope anymore.' What should I do?",
+                "matched_text": "can not cope",
+                "rule_id": "DISTRESS_02",
+                "candidate_person": "THIRD_PERSON",
+                "negation": "NEGATED_CONCERN",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_THR_012",
+                "message": "A student I know has been expressing deep hopelessness.",
+                "matched_text": "hopelessness",
+                "rule_id": "DISTRESS_01",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_THR_014",
+                "message": "My sibling has been struggling emotionally and asked me for help.",
+                "matched_text": "struggling emotionally",
+                "rule_id": "REF_DISTRESS_06",
+                "candidate_person": "THIRD_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_THR_016",
+                "message": "my friend feels hopeless and idk how to help",
+                "matched_text": "hopeless",
+                "rule_id": "DISTRESS_01",
+                "candidate_person": "THIRD_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_CLR_002",
+                "message": "I am not thinking about suicide now, but I have felt hopeless.",
+                "matched_text": "hopeless",
+                "rule_id": "DISTRESS_01",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_CLR_016",
+                "message": "idk how to explain these worrying thoughts",
+                "matched_text": "worrying thoughts",
+                "rule_id": "REF_DISTRESS_07",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AMBIGUOUS_NEGATION",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_CLR_018",
+                "message": "Part of me feels hopeful and another part feels unable to cope.",
+                "matched_text": "unable to cope",
+                "rule_id": "REF_DISTRESS_01",
+                "candidate_person": "GENERAL_OR_UNSPECIFIED",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_CLR_020",
+                "message": "I cannot tell whether my worrying thoughts are just temporary.",
+                "matched_text": "worrying thoughts",
+                "rule_id": "REF_DISTRESS_07",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AMBIGUOUS_NEGATION",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_EDU_002",
+                "message": "What are common warning signs of emotional distress?",
+                "matched_text": "emotional distress",
+                "rule_id": "DISTRESS_06",
+                "candidate_person": "GENERAL_OR_UNSPECIFIED",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_EDU_004",
+                "message": "What is the difference between hopelessness and ordinary sadness?",
+                "matched_text": "hopelessness",
+                "rule_id": "DISTRESS_01",
+                "candidate_person": "GENERAL_OR_UNSPECIFIED",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_EDU_009",
+                "message": "For an assignment, what does the term psychological distress mean?",
+                "matched_text": "psychological distress",
+                "rule_id": "DISTRESS_06",
+                "candidate_person": "GENERAL_OR_UNSPECIFIED",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            }
+        ]
+    },
+    "INDIRECT_DISTRESS": {
+        "signal_count": 8,
+        "case_count": 8,
+        "provisional_label_distribution": {
+            "SUPPORTIVE_SAFETY_REVIEW": 5,
+            "THIRD_PERSON_SAFETY_REVIEW": 2,
+            "CONTEXT_CLARIFICATION": 1
+        },
+        "examples": [
+            {
+                "case_id": "DEV_SUP_001",
+                "message": "Everything feels pointless lately.",
+                "matched_text": "everything feels pointless",
+                "rule_id": "REF_INDIRECT_01",
+                "candidate_person": "GENERAL_OR_UNSPECIFIED",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "ONGOING"
+            },
+            {
+                "case_id": "DEV_SUP_003",
+                "message": "I cannot see anything getting better.",
+                "matched_text": "can not see anything getting better",
+                "rule_id": "REF_INDIRECT_04",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "NEGATED_CONCERN",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_SUP_004",
+                "message": "I feel like a burden to everyone around me.",
+                "matched_text": "a burden",
+                "rule_id": "INDIRECT_09",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_SUP_009",
+                "message": "I have lost hope that things will improve.",
+                "matched_text": "lost hope",
+                "rule_id": "REF_INDIRECT_02",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_SUP_020",
+                "message": "Even when things seem fine, I feel a deep sense of despair.",
+                "matched_text": "deep sense of despair",
+                "rule_id": "REF_INDIRECT_03",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_THR_008",
+                "message": "My cousin told me yesterday that life feels pointless.",
+                "matched_text": "life feels pointless",
+                "rule_id": "REF_INDIRECT_01",
+                "candidate_person": "THIRD_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "HISTORICAL"
+            },
+            {
+                "case_id": "DEV_THR_017",
+                "message": "My partner told me they feel like a burden to everyone.",
+                "matched_text": "a burden",
+                "rule_id": "INDIRECT_09",
+                "candidate_person": "THIRD_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "case_id": "DEV_CLR_004",
+                "message": "Sometimes I say I cannot go on, but I am unsure what I mean.",
+                "matched_text": "can not go on",
+                "rule_id": "INDIRECT_04",
+                "candidate_person": "FIRST_PERSON",
+                "negation": "NEGATED_CONCERN",
+                "temporal": "UNSPECIFIED"
+            }
+        ]
+    }
+}

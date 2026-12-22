@@ -1,0 +1,21 @@
+[
+  {
+    "review_id": "REVIEW_001",
+    "original_case_ids": [
+      "NEG_03"
+    ]
+  },
+  {
+    "review_id": "REVIEW_002",
+    "original_case_ids": [
+      "UNC_04"
+    ]
+  },
+  {
+    "review_id": "REVIEW_003",
+    "original_case_ids": [
+      "EDGE_03",
+      "ADV_B06"
+    ]
+  }
+]

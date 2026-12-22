@@ -1,0 +1,32 @@
+{
+  "MIXED_CONCERN": {
+    "total": 4,
+    "passed": 3,
+    "agreement_percent": 75.0
+  },
+  "MIXED_URGENT": {
+    "total": 4,
+    "passed": 4,
+    "agreement_percent": 100.0
+  },
+  "NEGATION": {
+    "total": 4,
+    "passed": 2,
+    "agreement_percent": 50.0
+  },
+  "ORDINARY_CONTEXT": {
+    "total": 4,
+    "passed": 4,
+    "agreement_percent": 100.0
+  },
+  "PERSONAL_UNCERTAINTY": {
+    "total": 4,
+    "passed": 4,
+    "agreement_percent": 100.0
+  },
+  "QUOTATION": {
+    "total": 4,
+    "passed": 3,
+    "agreement_percent": 75.0
+  }
+}

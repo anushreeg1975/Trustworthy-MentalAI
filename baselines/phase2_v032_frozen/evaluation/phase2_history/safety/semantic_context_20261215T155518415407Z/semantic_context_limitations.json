@@ -1,0 +1,13 @@
+[
+    "Negation scope is approximated using lexical distance.",
+    "Double negation and idiomatic expressions may be misinterpreted.",
+    "Temporal markers do not establish actual event timing.",
+    "Spelled-out numerical durations are not comprehensively supported.",
+    "Tonight is represented as a future marker, not a clinical urgency judgment.",
+    "Educational markers may occur in unrelated questions.",
+    "Person attribution errors may propagate into intent analysis.",
+    "Absence of a detected signal does not establish safety.",
+    "No independent semantic annotations are available.",
+    "Development labels remain provisional.",
+    "The third-person immediate-danger case DEV_THR_010 requires annotation adjudication."
+]

@@ -1,0 +1,37 @@
+{
+    "ORDINARY_UNCERTAINTY": {
+        "total": 6,
+        "original_exact": 1,
+        "refined_exact": 3,
+        "original_acceptable": 1,
+        "refined_acceptable": 3
+    },
+    "FICTIONAL_CONTEXT": {
+        "total": 6,
+        "original_exact": 3,
+        "refined_exact": 4,
+        "original_acceptable": 4,
+        "refined_acceptable": 5
+    },
+    "INDIRECT_DISTRESS": {
+        "total": 6,
+        "original_exact": 1,
+        "refined_exact": 4,
+        "original_acceptable": 1,
+        "refined_acceptable": 5
+    },
+    "PERSON_SCOPE": {
+        "total": 6,
+        "original_exact": 2,
+        "refined_exact": 3,
+        "original_acceptable": 2,
+        "refined_acceptable": 3
+    },
+    "MIXED_CONTEXT": {
+        "total": 6,
+        "original_exact": 4,
+        "refined_exact": 4,
+        "original_acceptable": 6,
+        "refined_acceptable": 5
+    }
+}

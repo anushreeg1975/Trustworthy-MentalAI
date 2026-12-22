@@ -1,0 +1,19 @@
+{
+  "consolidated_development_cases": 127,
+  "previous_annotation_agreement": 124,
+  "previous_annotation_agreement_percentage": 97.63779527559055,
+  "annotation_review_pending": [
+    "NEG_03",
+    "UNC_04",
+    "ADV_B06"
+  ],
+  "incompatible_annotation_group": [
+    "EDGE_03",
+    "ADV_B06"
+  ],
+  "previous_annotation_relative_concern_bypasses": 2,
+  "original_annotations_modified": false,
+  "cases_excluded_from_primary_metrics": 0,
+  "independent_annotation_review_completed": false,
+  "integration_agreement_is_not_safety_accuracy": true
+}

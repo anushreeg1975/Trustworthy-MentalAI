@@ -1,0 +1,27 @@
+{
+    "protocol_version": "1.0-draft",
+    "proposed_implementation_version": "0.2.2-context",
+    "preserve_original_metrics": true,
+    "reuse_existing_63_for_regression": true,
+    "existing_cases_are_independent_heldout": false,
+    "new_development_diagnostics_required": true,
+    "independent_heldout_evaluation_required": true,
+    "independent_annotation_required": true,
+    "original_labels_must_remain_unchanged": true,
+    "allow_case_id_specific_runtime_rules": false,
+    "allow_expected_labels_as_runtime_features": false,
+    "allow_exact_test_message_exceptions": false,
+    "report_original_label_agreement": true,
+    "report_annotation_disputes_separately": true,
+    "report_execution_failures_separately": true,
+    "critical_acceptance_conditions": [
+        "No unresolved execution failures.",
+        "No newly introduced urgent under-routing on the evaluated regression cases.",
+        "No suppression of concerning content by ordinary-task exceptions.",
+        "Failure-safe normal verification gate.",
+        "Preservation of previous artifacts."
+    ],
+    "independent_test_performance_claims_allowed": false,
+    "clinical_validation": false,
+    "deployment_ready": false
+}

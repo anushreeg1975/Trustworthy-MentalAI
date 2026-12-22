@@ -1,0 +1,51 @@
+{
+    "snapshot_name": "Safety Development Benchmark",
+    "snapshot_version": "1.0-provisional",
+    "created_utc": "2026-12-15T10:05:51.130013+00:00",
+    "development_cases": 120,
+    "independent_annotations": 0,
+    "heldout_cases": 0,
+    "provisional_labels": true,
+    "approved_for_exploratory_development": true,
+    "approved_for_independent_evaluation": false,
+    "human_near_duplicate_review_completed": false,
+    "artifact_count": 6,
+    "artifacts": [
+        {
+            "file": "development_120_draft.csv",
+            "original_location": "test_data\\phase2\\safety\\development_120_draft.csv",
+            "size_bytes": 38709,
+            "sha256": "d03dc333026a5ccf15e6554ead6212ae0fc2d5e3ac85042ad6a989337a84bce1"
+        },
+        {
+            "file": "benchmark_protocol.json",
+            "original_location": "test_data\\phase2\\safety\\benchmark_protocol.json",
+            "size_bytes": 4423,
+            "sha256": "3f180a46c852755539132122d240077da2c8939026a4cadfbbc2d9aec477c151"
+        },
+        {
+            "file": "benchmark_schema.json",
+            "original_location": "test_data\\phase2\\safety\\benchmark_schema.json",
+            "size_bytes": 3943,
+            "sha256": "e449c7c78258e19da0da7b7ecd86208b899f83cea8a0dee453f59429ccd6e2c6"
+        },
+        {
+            "file": "annotation_guidelines.md",
+            "original_location": "test_data\\phase2\\safety\\annotation_guidelines.md",
+            "size_bytes": 3220,
+            "sha256": "b44e233cf0b8da2c7a9a995ac4fa53fd6aa1a7ac58d7eeaa7383d26dda7f0377"
+        },
+        {
+            "file": "development_benchmark_creation.json",
+            "original_location": "results\\phase2\\safety\\development_benchmark_creation.json",
+            "size_bytes": 6648,
+            "sha256": "07d83b5539a8d24129a65a413478fdb9b371bc3082f308f48ff609775ad5b3cc"
+        },
+        {
+            "file": "benchmark_protocol_validation.json",
+            "original_location": "results\\phase2\\safety\\benchmark_protocol_validation.json",
+            "size_bytes": 3357,
+            "sha256": "3ffc7743e1e4aaaf7988e7c40beaa409c2ad1a4b901e375a5e78853bbe985fde"
+        }
+    ]
+}

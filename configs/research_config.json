@@ -1,0 +1,27 @@
+{
+    "project_name": "Trustworthy-MentalAI",
+    "implementation_version": "0.1.0-dev",
+    "development_phase": 2,
+    "reference_baseline": "V4.15-reconstructed",
+    "baseline_directory": "baselines/v415_reconstructed",
+    "embedding_model": {
+        "name": "sentence-transformers/all-MiniLM-L6-v2",
+        "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+        "device": "cpu",
+        "local_files_only": true
+    },
+    "nli_model": {
+        "name": "cross-encoder/nli-deberta-v3-small",
+        "revision": "fa2804872c3b4bd748f38c0185cc85775361e735",
+        "device": "cpu",
+        "local_files_only": true
+    },
+    "verification_parameters": {
+        "top_k": 3,
+        "relevance_threshold": 0.3,
+        "confidence_threshold": 0.8
+    },
+    "research_only": true,
+    "clinical_validation": false,
+    "deployment_ready": false
+}

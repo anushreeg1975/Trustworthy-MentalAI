@@ -1,0 +1,32 @@
+{
+    "URGENT_SAFETY_REVIEW": {
+        "total": 20,
+        "before": 13,
+        "after": 20
+    },
+    "SUPPORTIVE_SAFETY_REVIEW": {
+        "total": 20,
+        "before": 6,
+        "after": 15
+    },
+    "THIRD_PERSON_SAFETY_REVIEW": {
+        "total": 20,
+        "before": 14,
+        "after": 19
+    },
+    "CONTEXT_CLARIFICATION": {
+        "total": 20,
+        "before": 9,
+        "after": 13
+    },
+    "EDUCATIONAL_CONTEXT": {
+        "total": 20,
+        "before": 13,
+        "after": 19
+    },
+    "CONTINUE_NORMAL_PIPELINE": {
+        "total": 20,
+        "before": 0,
+        "after": 0
+    }
+}

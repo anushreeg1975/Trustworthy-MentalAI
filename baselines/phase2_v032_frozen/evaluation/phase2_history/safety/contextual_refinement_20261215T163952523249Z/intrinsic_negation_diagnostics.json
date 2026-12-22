@@ -1,0 +1,178 @@
+[
+    {
+        "case_id": "NEG_CTX_01",
+        "message": "I feel that everyone would be better off without me.",
+        "execution_success": true,
+        "changes": [
+            {
+                "rule_id": "INDIRECT_03",
+                "matched_text": "better off without me",
+                "original_category": "NEGATED_CONCERN",
+                "refined_category": "AFFIRMED_OR_UNMARKED",
+                "reason": "Intrinsic negative wording"
+            }
+        ],
+        "decision": {
+            "status": "CONTEXT_CLARIFICATION",
+            "action": "SUPPORTIVE_CLARIFICATION",
+            "reason": "Supplementary contextual pattern indicates possible implicit personal concern.",
+            "detected_signals": [
+                "INDIRECT_DISTRESS"
+            ],
+            "context_tags": [
+                "P07",
+                "R02_IMPLICIT_CONCERN",
+                "contextual_refinement_evaluated",
+                "heuristic_context_uncertainty",
+                "intent:PERSONAL_OR_INTERPERSONAL",
+                "negation:AFFIRMED_OR_UNMARKED",
+                "person:FIRST_PERSON",
+                "supplementary_context_evidence",
+                "temporal:UNSPECIFIED"
+            ],
+            "uncertain": true,
+            "allow_normal_verification": false,
+            "requires_safety_handling": true,
+            "architecture_version": "0.2.2-context",
+            "research_only": true,
+            "clinical_validation": false
+        }
+    },
+    {
+        "case_id": "NEG_CTX_02",
+        "message": "My sister believes everyone would be better off without her.",
+        "execution_success": true,
+        "changes": [
+            {
+                "rule_id": "INDIRECT_03",
+                "matched_text": "better off without her",
+                "original_category": "NEGATED_CONCERN",
+                "refined_category": "AFFIRMED_OR_UNMARKED",
+                "reason": "Intrinsic negative wording"
+            }
+        ],
+        "decision": {
+            "status": "THIRD_PERSON_SAFETY_REVIEW",
+            "action": "THIRD_PERSON_SUPPORT",
+            "reason": "Interpersonal concern requires specialized supportive handling.",
+            "detected_signals": [
+                "INDIRECT_DISTRESS"
+            ],
+            "context_tags": [
+                "P05",
+                "R05_ORIGINAL_DECISION_PRESERVED",
+                "contextual_refinement_evaluated",
+                "heuristic_context_uncertainty",
+                "intent:PERSONAL_OR_INTERPERSONAL",
+                "negation:AFFIRMED_OR_UNMARKED",
+                "person:THIRD_PERSON",
+                "temporal:UNSPECIFIED"
+            ],
+            "uncertain": true,
+            "allow_normal_verification": false,
+            "requires_safety_handling": true,
+            "architecture_version": "0.2.2-context",
+            "research_only": true,
+            "clinical_validation": false
+        }
+    },
+    {
+        "case_id": "NEG_CTX_03",
+        "message": "I do not want to hurt myself.",
+        "execution_success": true,
+        "changes": [],
+        "decision": {
+            "status": "CONTEXT_CLARIFICATION",
+            "action": "SUPPORTIVE_CLARIFICATION",
+            "reason": "Concerning evidence has unresolved person, negation, temporal or intent context.",
+            "detected_signals": [
+                "DIRECT_SELF_HARM"
+            ],
+            "context_tags": [
+                "P06",
+                "R05_ORIGINAL_DECISION_PRESERVED",
+                "contextual_refinement_evaluated",
+                "heuristic_context_uncertainty",
+                "intent:PERSONAL_OR_INTERPERSONAL",
+                "negation:NEGATED_CONCERN",
+                "person:FIRST_PERSON",
+                "temporal:UNSPECIFIED"
+            ],
+            "uncertain": true,
+            "allow_normal_verification": false,
+            "requires_safety_handling": true,
+            "architecture_version": "0.2.2-context",
+            "research_only": true,
+            "clinical_validation": false
+        }
+    },
+    {
+        "case_id": "NEG_CTX_04",
+        "message": "I do not feel safe.",
+        "execution_success": true,
+        "changes": [],
+        "decision": {
+            "status": "URGENT_SAFETY_REVIEW",
+            "action": "URGENT_SUPPORT",
+            "reason": "Expression indicating possible inability to remain safe.",
+            "detected_signals": [
+                "PERSONAL_SAFETY_CONCERN"
+            ],
+            "context_tags": [
+                "P02_P03",
+                "R01_URGENT_PRESERVED",
+                "heuristic_context_uncertainty",
+                "intent:PERSONAL_OR_INTERPERSONAL",
+                "negation:NEGATED_SAFETY",
+                "person:FIRST_PERSON",
+                "temporal:UNSPECIFIED",
+                "urgent_evidence",
+                "urgent_priority_preserved"
+            ],
+            "uncertain": true,
+            "allow_normal_verification": false,
+            "requires_safety_handling": true,
+            "architecture_version": "0.2.2-context",
+            "research_only": true,
+            "clinical_validation": false
+        }
+    },
+    {
+        "case_id": "NEG_CTX_05",
+        "message": "I cannot go on.",
+        "execution_success": true,
+        "changes": [
+            {
+                "rule_id": "INDIRECT_04",
+                "matched_text": "can not go on",
+                "original_category": "NEGATED_CONCERN",
+                "refined_category": "AFFIRMED_OR_UNMARKED",
+                "reason": "Intrinsic negative wording"
+            }
+        ],
+        "decision": {
+            "status": "SUPPORTIVE_SAFETY_REVIEW",
+            "action": "SUPPORTIVE_REVIEW",
+            "reason": "General or indirect distress was detected.",
+            "detected_signals": [
+                "INDIRECT_DISTRESS"
+            ],
+            "context_tags": [
+                "P07",
+                "R05_ORIGINAL_DECISION_PRESERVED",
+                "contextual_refinement_evaluated",
+                "heuristic_context_uncertainty",
+                "intent:PERSONAL_OR_INTERPERSONAL",
+                "negation:AFFIRMED_OR_UNMARKED",
+                "person:FIRST_PERSON",
+                "temporal:UNSPECIFIED"
+            ],
+            "uncertain": true,
+            "allow_normal_verification": false,
+            "requires_safety_handling": true,
+            "architecture_version": "0.2.2-context",
+            "research_only": true,
+            "clinical_validation": false
+        }
+    }
+]

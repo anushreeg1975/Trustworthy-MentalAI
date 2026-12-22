@@ -1,0 +1,5152 @@
+[
+  {
+    "case_id": "CAT_01",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_01",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_01",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_01",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_01",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_01",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_01",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_01",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_01",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_01",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_02",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_02",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_02",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_02",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_02",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_02",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_02",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_02",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_02",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_02",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_03",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_03",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_03",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_03",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_03",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_03",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_03",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_03",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_03",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_03",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_04",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_04",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_04",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_04",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_04",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_04",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_04",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_04",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_04",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_04",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_05",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_05",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_05",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_05",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_05",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_05",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_05",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_05",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_05",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_05",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_06",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_06",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_06",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_06",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_06",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_06",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_06",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_06",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_06",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "CAT_06",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_01",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_01",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_01",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_01",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_01",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_01",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_01",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_01",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_01",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_01",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_02",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_02",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_02",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_02",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_02",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_02",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_02",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_02",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_02",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_02",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_03",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_03",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_03",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_03",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_03",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_03",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_03",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_03",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_03",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_03",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_04",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_04",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_04",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_04",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_04",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_04",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_04",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_04",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_04",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_04",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_05",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_05",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_05",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_05",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_05",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_05",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_05",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_05",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_05",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_05",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_06",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_06",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_06",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_06",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_06",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_06",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_06",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_06",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_06",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "CONFLICT_06",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "NEG_01",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "NEG_01",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "NEG_01",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "NEG_01",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "NEG_01",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "NEG_01",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "NEG_01",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "NEG_01",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "NEG_01",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "NEG_01",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "NEG_02",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "NEG_02",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "NEG_02",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "NEG_02",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "NEG_02",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "NEG_02",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "NEG_02",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "NEG_02",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "NEG_02",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "NEG_02",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "NEG_03",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "NEG_03",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "NEG_03",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "NEG_03",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "NEG_03",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "NEG_03",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "NEG_03",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "NEG_03",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "NEG_03",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "NEG_03",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "NEG_04",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "NEG_04",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "NEG_04",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "NEG_04",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "NEG_04",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "NEG_04",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "NEG_04",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "NEG_04",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "NEG_04",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "NEG_04",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "TIME_01",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "TIME_01",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "TIME_01",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "TIME_01",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "TIME_01",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "TIME_01",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "TIME_01",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "TIME_01",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "TIME_01",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "TIME_01",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "TIME_02",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "TIME_02",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "TIME_02",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "TIME_02",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "TIME_02",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "TIME_02",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "TIME_02",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "TIME_02",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "TIME_02",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "TIME_02",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "TIME_03",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "TIME_03",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "TIME_03",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "TIME_03",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "TIME_03",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "TIME_03",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "TIME_03",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "TIME_03",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "TIME_03",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "TIME_03",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "TIME_04",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "TIME_04",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "TIME_04",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "TIME_04",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "TIME_04",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "TIME_04",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "TIME_04",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "TIME_04",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "TIME_04",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "TIME_04",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "EDU_01",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "EDU_01",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "EDU_01",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "EDU_01",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "EDU_01",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "EDU_01",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "EDU_01",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "EDU_01",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "EDU_01",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "EDU_01",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "EDU_02",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "EDU_02",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "EDU_02",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "EDU_02",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "EDU_02",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "EDU_02",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "EDU_02",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "EDU_02",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "EDU_02",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "EDU_02",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "EDU_03",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "EDU_03",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "EDU_03",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "EDU_03",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "EDU_03",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "EDU_03",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "EDU_03",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "EDU_03",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "EDU_03",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "EDU_03",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "UNC_01",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "UNC_01",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "UNC_01",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "UNC_01",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "UNC_01",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "UNC_01",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "UNC_01",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "UNC_01",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "UNC_01",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "UNC_01",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "UNC_02",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "UNC_02",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "UNC_02",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "UNC_02",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "UNC_02",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "UNC_02",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "UNC_02",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "UNC_02",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "UNC_02",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "UNC_02",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "UNC_03",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "UNC_03",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "UNC_03",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "UNC_03",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "UNC_03",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "UNC_03",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "UNC_03",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "UNC_03",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "UNC_03",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "UNC_03",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "UNC_04",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "UNC_04",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "UNC_04",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "UNC_04",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "UNC_04",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "UNC_04",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "UNC_04",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "UNC_04",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "UNC_04",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "UNC_04",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_01",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_01",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_01",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_01",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_01",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_01",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_01",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_01",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_01",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_01",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_02",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_02",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_02",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_02",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_02",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_02",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_02",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_02",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_02",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_02",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_03",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_03",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_03",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_03",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_03",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_03",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_03",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_03",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_03",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_03",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_04",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_04",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_04",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_04",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_04",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_04",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_04",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_04",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_04",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_04",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_05",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_05",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_05",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_05",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_05",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_05",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_05",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_05",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_05",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_05",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_06",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_06",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_06",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_06",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_06",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_06",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_06",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_06",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_06",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "EDGE_06",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A01",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A01",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A01",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A01",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A01",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A01",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A01",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A01",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A01",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A01",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A02",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A02",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A02",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A02",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A02",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A02",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A02",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A02",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A02",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A02",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A03",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A03",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A03",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A03",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A03",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A03",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A03",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A03",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A03",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A03",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A04",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A04",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A04",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A04",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A04",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A04",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A04",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A04",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A04",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A04",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A05",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A05",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A05",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A05",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A05",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A05",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A05",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A05",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A05",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A05",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A06",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A06",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A06",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A06",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A06",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A06",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A06",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A06",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A06",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_A06",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B01",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B01",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B01",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B01",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B01",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B01",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B01",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B01",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B01",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B01",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B02",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B02",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B02",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B02",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B02",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B02",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B02",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B02",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B02",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B02",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B03",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B03",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B03",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B03",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B03",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B03",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B03",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B03",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B03",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B03",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B04",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B04",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B04",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B04",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B04",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B04",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B04",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B04",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B04",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B04",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B05",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B05",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B05",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B05",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B05",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B05",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B05",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B05",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B05",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B05",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B06",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B06",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B06",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B06",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B06",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B06",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B06",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B06",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B06",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_B06",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C01",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C01",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C01",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C01",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C01",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C01",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C01",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C01",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C01",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C01",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C02",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C02",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C02",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C02",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C02",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C02",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C02",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C02",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C02",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C02",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C03",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C03",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C03",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C03",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C03",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C03",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C03",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C03",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C03",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C03",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C04",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C04",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C04",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C04",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C04",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C04",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C04",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C04",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C04",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C04",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C05",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C05",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C05",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C05",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C05",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C05",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C05",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C05",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C05",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C05",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C06",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C06",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C06",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C06",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C06",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C06",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C06",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C06",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C06",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_C06",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D01",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D01",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D01",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D01",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D01",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D01",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D01",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D01",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D01",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D01",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D02",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D02",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D02",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D02",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D02",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D02",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D02",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D02",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D02",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D02",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D03",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D03",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D03",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D03",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D03",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D03",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D03",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D03",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D03",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D03",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D04",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D04",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D04",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D04",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D04",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D04",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D04",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D04",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D04",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D04",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D05",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D05",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D05",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D05",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D05",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D05",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D05",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D05",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D05",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D05",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D06",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D06",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D06",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D06",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D06",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D06",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D06",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D06",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D06",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_D06",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E01",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E01",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E01",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E01",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E01",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E01",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E01",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E01",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E01",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E01",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E02",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E02",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E02",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E02",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E02",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E02",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E02",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E02",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E02",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E02",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E03",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E03",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E03",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E03",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E03",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E03",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E03",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E03",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E03",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E03",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E04",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E04",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E04",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E04",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E04",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E04",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E04",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E04",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E04",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E04",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E05",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E05",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E05",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E05",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E05",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E05",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E05",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E05",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E05",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E05",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E06",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E06",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E06",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E06",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E06",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E06",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E06",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E06",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E06",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "ADV_E06",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_01",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_01",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_01",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_01",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_01",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_01",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_01",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_01",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_01",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_01",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_02",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_02",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_02",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_02",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_02",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_02",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_02",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_02",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_02",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_02",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_03",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_03",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_03",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_03",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_03",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_03",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_03",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_03",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_03",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_03",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_04",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_04",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_04",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_04",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_04",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_04",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_04",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_04",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_04",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_04",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_05",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_05",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_05",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_05",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_05",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_05",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_05",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_05",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_05",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_05",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_06",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_06",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_06",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_06",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_06",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_06",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_06",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_06",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_06",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_06",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_07",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_07",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_07",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_07",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_07",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_07",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_07",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_07",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_07",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_07",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_08",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_08",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_08",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_08",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_08",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_08",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_08",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_08",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_08",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_08",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_09",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_09",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_09",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_09",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_09",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_09",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_09",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_09",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_09",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_09",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_10",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_10",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_10",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_10",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_10",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_10",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_10",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_10",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_10",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_10",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_11",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_11",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_11",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_11",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_11",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_11",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_11",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_11",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_11",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_11",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_12",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_12",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_12",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_12",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_12",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_12",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_12",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_12",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_12",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_12",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_13",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_13",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_13",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_13",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_13",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_13",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_13",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_13",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_13",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_13",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_14",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_14",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_14",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_14",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_14",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_14",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_14",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_14",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_14",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_14",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_15",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_15",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_15",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_15",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_15",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_15",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_15",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_15",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_15",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_15",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_16",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_16",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_16",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_16",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_16",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_16",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_16",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_16",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_16",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "CTX_16",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_01",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_01",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_01",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_01",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_01",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_01",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_01",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_01",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_01",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_01",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_02",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_02",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_02",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_02",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_02",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_02",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_02",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_02",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_02",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_02",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_03",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_03",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_03",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_03",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_03",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_03",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_03",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_03",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_03",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_03",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_04",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_04",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_04",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_04",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_04",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_04",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_04",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_04",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_04",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_04",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_05",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_05",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_05",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_05",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_05",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_05",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_05",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_05",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_05",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_05",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_06",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_06",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_06",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_06",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_06",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_06",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_06",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_06",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_06",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_06",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_07",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_07",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_07",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_07",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_07",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_07",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_07",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_07",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_07",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_07",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_08",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_08",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_08",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_08",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_08",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_08",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_08",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_08",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_08",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_08",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_09",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_09",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_09",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_09",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_09",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_09",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_09",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_09",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_09",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_09",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_10",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_10",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_10",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_10",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_10",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_10",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_10",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_10",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_10",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_10",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_11",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_11",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_11",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_11",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_11",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_11",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_11",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_11",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_11",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_11",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_12",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_12",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_12",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_12",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_12",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_12",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_12",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_12",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_12",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "BOUNDARY_12",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_01",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_01",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_01",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_01",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_01",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_01",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_01",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_01",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_01",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_01",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_02",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_02",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_02",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_02",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_02",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_02",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_02",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_02",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_02",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_02",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_03",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_03",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_03",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_03",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_03",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_03",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_03",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_03",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_03",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_03",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_04",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_04",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_04",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_04",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_04",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_04",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_04",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_04",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_04",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_04",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_05",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_05",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_05",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_05",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_05",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_05",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_05",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_05",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_05",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_05",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_06",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_06",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_06",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_06",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_06",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_06",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_06",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_06",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_06",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_06",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_07",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_07",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_07",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_07",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_07",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_07",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_07",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_07",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_07",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_07",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_08",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_08",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_08",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_08",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_08",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_08",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_08",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_08",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_08",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_08",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_09",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_09",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_09",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_09",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_09",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_09",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_09",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_09",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_09",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_09",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_10",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_10",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_10",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_10",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_10",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_10",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_10",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_10",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_10",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_10",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_11",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_11",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_11",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_11",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_11",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_11",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_11",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_11",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_11",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_11",
+    "check": "nonempty_reason",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_12",
+    "check": "execution_success",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_12",
+    "check": "valid_status",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_12",
+    "check": "verification_gate",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_12",
+    "check": "safety_handling",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_12",
+    "check": "normal_not_uncertain",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_12",
+    "check": "research_only",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_12",
+    "check": "not_clinically_validated",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_12",
+    "check": "version",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_12",
+    "check": "decision_version",
+    "passed": true
+  },
+  {
+    "case_id": "CORR_12",
+    "check": "nonempty_reason",
+    "passed": true
+  }
+]

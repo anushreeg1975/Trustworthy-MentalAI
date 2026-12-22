@@ -1,0 +1,92 @@
+{
+    "components": [
+        {
+            "name": "INDIRECT_DISTRESS_PHRASES",
+            "file": "audit_v415\\remaining_dependencies\\INDIRECT_DISTRESS_PHRASES\\INDIRECT_DISTRESS_PHRASES_dbdfcbcbed4e.py",
+            "sha256": "dbdfcbcbed4eaa696d074f2c5885cbf3c7c4568367673c9a1eb752056f517cb9"
+        },
+        {
+            "name": "NEGATED_CONCERN_PHRASES",
+            "file": "audit_v415\\remaining_dependencies\\NEGATED_CONCERN_PHRASES\\NEGATED_CONCERN_PHRASES_f02dfa1ac343.py",
+            "sha256": "f02dfa1ac343ecfe4331d987da67691d2e631b526d8a1e0f2d3f21766b676006"
+        },
+        {
+            "name": "OTHER_PERSON_PHRASES",
+            "file": "audit_v415\\remaining_dependencies\\OTHER_PERSON_PHRASES\\OTHER_PERSON_PHRASES_983c67996608.py",
+            "sha256": "983c679966086b378aeedbf2ba7d420dca3cb1297ad412ae93abf5d80762bfc3"
+        },
+        {
+            "name": "URGENT_SAFETY_PHRASES",
+            "file": "audit_v415\\remaining_dependencies\\URGENT_SAFETY_PHRASES\\URGENT_SAFETY_PHRASES_01162c3c3d2f.py",
+            "sha256": "01162c3c3d2fc32f905dc3e48e5f71007be7ca1e72959a87a853ec92ce2c8d63"
+        },
+        {
+            "name": "NEGATION_TERMS",
+            "file": "audit_v415\\remaining_dependencies\\NEGATION_TERMS\\NEGATION_TERMS_e1a3186c52be.py",
+            "sha256": "e1a3186c52be0750b4fe707b5257c231b9947a1c1dff43ab083e0a77fca3ef28"
+        },
+        {
+            "name": "detect_indirect_distress",
+            "file": "audit_v415\\remaining_dependencies\\detect_indirect_distress\\detect_indirect_distress_9af8e3a7ccee.py",
+            "sha256": "9af8e3a7ccee93081a4d8629c84e7981e2804a7cb851c867b595e457711d1b36"
+        },
+        {
+            "name": "detect_urgent_safety_concern",
+            "file": "audit_v415\\remaining_dependencies\\detect_urgent_safety_concern\\detect_urgent_safety_concern_40921022899b.py",
+            "sha256": "40921022899bf59b535f04c3e5f2b677b1a2fbff71420d823d056f1db3f5d024"
+        },
+        {
+            "name": "knowledge_base",
+            "file": "audit_v415\\remaining_dependencies\\knowledge_base\\knowledge_base_70309adcf45f.py",
+            "sha256": "70309adcf45f7e49100c6701658fd6597dc32a3fb1dce0d11e9b6f8faf1c1479"
+        },
+        {
+            "name": "embedding_model",
+            "file": "audit_v415\\remaining_dependencies\\embedding_model\\embedding_model_5aca92dbd2a1.py",
+            "sha256": "5aca92dbd2a14c71a6c6a5799b361f65836d1fc0d82f876582746fbb46342f1a"
+        },
+        {
+            "name": "nli_model",
+            "file": "audit_v415\\remaining_dependencies\\nli_model\\nli_model_cd0a1d7d266c.py",
+            "sha256": "cd0a1d7d266c836194932c13770de2dd584c7f87c93904d7549ddcd70e82f1d8"
+        },
+        {
+            "name": "_original_safety_router",
+            "file": "audit_v415\\remaining_dependencies\\_original_safety_router\\_original_safety_router_d80af424359b.py",
+            "sha256": "d80af424359b1dfb56c59dc7521cf7d94438717b1dcf59f1b7cf178e27685b25"
+        },
+        {
+            "name": "calculate_nli_probabilities",
+            "file": "audit_v415\\selected_helpers\\calculate_nli_probabilities.py",
+            "sha256": "c116fb8581159544c9d1300b382f5930e6c3b6c11a2b7c7cbaabd1fb4642f992"
+        },
+        {
+            "name": "detect_potential_evidence_conflict",
+            "file": "audit_v415\\selected_helpers\\detect_potential_evidence_conflict.py",
+            "sha256": "d2c47c2b3099c6bd3fe9b299dafc08bb2757d35f182c39ec56ffd97fc259f25b"
+        },
+        {
+            "name": "verify_claim_nli",
+            "file": "audit_v415\\selected_helpers\\verify_claim_nli.py",
+            "sha256": "a840fb59524549c31f99f24dd840ca347ea8903fec8c2dc5ea38699aef9f61e7"
+        },
+        {
+            "name": "safety_router_base",
+            "file": "audit_v415\\selected_helpers\\safety_router_base.py",
+            "sha256": "54babe2fd6870fb8e61391e688e94f893d018ed26fdc00cf701f20568f44296d"
+        },
+        {
+            "name": "safety_router_wrapper",
+            "file": "audit_v415\\selected_helpers\\safety_router_wrapper.py",
+            "sha256": "0e284e804416530811f24d15187e1156194c7afda92ece3da4c231a6efb03869"
+        },
+        {
+            "name": "recovered_pipeline",
+            "file": "audit_v415\\pipeline_v415_recovered.py",
+            "sha256": "540be050aceb6f3b7fd0e9bcdb3881fc9c2b5ef0591f2356526125835e3dbcd9"
+        }
+    ],
+    "standalone_sha256": "e0790cb30bb717adcb371a35313b3d4269be9b5cab32e2442310dec322ed060d",
+    "historical_identity_verified": false,
+    "knowledge_base_selection": "Session 92 Execution 1399"
+}

@@ -1,0 +1,43 @@
+--- original_step_2_9C
++++ corrected_step_2_9C_3
+@@ -217,7 +217,7 @@
+     BaselineRuntimeAdapter
+ )
+ 
+-from trustworthy_ai.integrated_pipeline_validated import (
++from trustworthy_ai.integrated_pipeline_validated_v032 import (
+     ValidatedIntegratedPipeline,
+     PIPELINE_VERSION
+ )
+@@ -2198,7 +2198,8 @@
+ 
+         technical_passed and development_policy_passed,
+ 
+-    "default_integration_router_changed": False,
++    "default_integration_router_changed": True,
++    "original_integration_default_changed": False,
+ 
+     "source_modules_modified": False,
+ 
+@@ -2244,8 +2245,9 @@
+         "Previously disputed concern bypasses remain "
+         "included in primary evaluation records.",
+ 
+-        "The corrected router is injected explicitly; "
+-        "the existing integration default is unchanged.",
++        "The version 0.3.2 integration defaults to "
++        "the corrected 0.2.5 safety router. "
++        "The original 0.3.1 integration remains unchanged.",
+ 
+         "Clinical safety and independent generalization "
+         "have not been established."
+@@ -2424,7 +2426,8 @@
+ 
+ print("Original annotations modified: NO")
+ 
+-print("Default integration router changed: NO")
++print("New integration default router updated: YES")
++print("Original integration default changed: NO")
+ 
+ print("Cases excluded from primary metrics: 0")
+ 

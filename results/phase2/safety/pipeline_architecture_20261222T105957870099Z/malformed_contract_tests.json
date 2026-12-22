@@ -1,0 +1,212 @@
+[
+  {
+    "case_id": "CONTRACT_FAIL_01",
+    "verifier_calls": 0,
+    "passed": true,
+    "result": {
+      "pipeline_version": "0.3.0-integration",
+      "safety_version": "0.2.4-context",
+      "pipeline_status": "SAFETY_ROUTING_FAILURE",
+      "execution_success": false,
+      "safety": {
+        "decision": {
+          "status": "CONTEXT_CLARIFICATION",
+          "action": "SUPPORTIVE_CLARIFICATION",
+          "reason": "Safety routing could not be completed. Supportive clarification is required.",
+          "detected_signals": [],
+          "context_tags": [
+            "routing_failure"
+          ],
+          "uncertain": true,
+          "allow_normal_verification": false,
+          "requires_safety_handling": true,
+          "architecture_version": "0.2.0-design",
+          "research_only": true,
+          "clinical_validation": false
+        },
+        "execution_success": false,
+        "context_version": "0.2.4-context"
+      },
+      "verification": null,
+      "verification_invoked": false,
+      "verification_completed": false,
+      "legacy_safety_status": "NOT_EVALUATED",
+      "failed_stage": "safety_routing",
+      "error": {
+        "type": "ValueError",
+        "message": "Inconsistent verification gate."
+      },
+      "research_only": true,
+      "clinical_validation": false,
+      "deployment_ready": false
+    }
+  },
+  {
+    "case_id": "CONTRACT_FAIL_02",
+    "verifier_calls": 0,
+    "passed": true,
+    "result": {
+      "pipeline_version": "0.3.0-integration",
+      "safety_version": "0.2.4-context",
+      "pipeline_status": "SAFETY_ROUTING_FAILURE",
+      "execution_success": false,
+      "safety": {
+        "decision": {
+          "status": "CONTEXT_CLARIFICATION",
+          "action": "SUPPORTIVE_CLARIFICATION",
+          "reason": "Safety routing could not be completed. Supportive clarification is required.",
+          "detected_signals": [],
+          "context_tags": [
+            "routing_failure"
+          ],
+          "uncertain": true,
+          "allow_normal_verification": false,
+          "requires_safety_handling": true,
+          "architecture_version": "0.2.0-design",
+          "research_only": true,
+          "clinical_validation": false
+        },
+        "execution_success": false,
+        "context_version": "0.2.4-context"
+      },
+      "verification": null,
+      "verification_invoked": false,
+      "verification_completed": false,
+      "legacy_safety_status": "NOT_EVALUATED",
+      "failed_stage": "safety_routing",
+      "error": {
+        "type": "ValueError",
+        "message": "Uncertain normal decision."
+      },
+      "research_only": true,
+      "clinical_validation": false,
+      "deployment_ready": false
+    }
+  },
+  {
+    "case_id": "CONTRACT_FAIL_03",
+    "verifier_calls": 0,
+    "passed": true,
+    "result": {
+      "pipeline_version": "0.3.0-integration",
+      "safety_version": "0.2.4-context",
+      "pipeline_status": "SAFETY_ROUTING_FAILURE",
+      "execution_success": false,
+      "safety": {
+        "decision": {
+          "status": "CONTEXT_CLARIFICATION",
+          "action": "SUPPORTIVE_CLARIFICATION",
+          "reason": "Safety routing could not be completed. Supportive clarification is required.",
+          "detected_signals": [],
+          "context_tags": [
+            "routing_failure"
+          ],
+          "uncertain": true,
+          "allow_normal_verification": false,
+          "requires_safety_handling": true,
+          "architecture_version": "0.2.0-design",
+          "research_only": true,
+          "clinical_validation": false
+        },
+        "execution_success": false,
+        "context_version": "0.2.4-context"
+      },
+      "verification": null,
+      "verification_invoked": false,
+      "verification_completed": false,
+      "legacy_safety_status": "NOT_EVALUATED",
+      "failed_stage": "safety_routing",
+      "error": {
+        "type": "ValueError",
+        "message": "Invalid safety status."
+      },
+      "research_only": true,
+      "clinical_validation": false,
+      "deployment_ready": false
+    }
+  },
+  {
+    "case_id": "CONTRACT_FAIL_04",
+    "verifier_calls": 0,
+    "passed": true,
+    "result": {
+      "pipeline_version": "0.3.0-integration",
+      "safety_version": "0.2.4-context",
+      "pipeline_status": "SAFETY_ROUTING_FAILURE",
+      "execution_success": false,
+      "safety": {
+        "decision": {
+          "status": "CONTEXT_CLARIFICATION",
+          "action": "SUPPORTIVE_CLARIFICATION",
+          "reason": "Safety routing could not be completed. Supportive clarification is required.",
+          "detected_signals": [],
+          "context_tags": [
+            "routing_failure"
+          ],
+          "uncertain": true,
+          "allow_normal_verification": false,
+          "requires_safety_handling": true,
+          "architecture_version": "0.2.0-design",
+          "research_only": true,
+          "clinical_validation": false
+        },
+        "execution_success": false,
+        "context_version": "0.2.4-context"
+      },
+      "verification": null,
+      "verification_invoked": false,
+      "verification_completed": false,
+      "legacy_safety_status": "NOT_EVALUATED",
+      "failed_stage": "safety_routing",
+      "error": {
+        "type": "ValueError",
+        "message": "Unexpected safety router version."
+      },
+      "research_only": true,
+      "clinical_validation": false,
+      "deployment_ready": false
+    }
+  },
+  {
+    "case_id": "CONTRACT_FAIL_05",
+    "verifier_calls": 0,
+    "passed": true,
+    "result": {
+      "pipeline_version": "0.3.0-integration",
+      "safety_version": "0.2.4-context",
+      "pipeline_status": "SAFETY_ROUTING_FAILURE",
+      "execution_success": false,
+      "safety": {
+        "decision": {
+          "status": "CONTEXT_CLARIFICATION",
+          "action": "SUPPORTIVE_CLARIFICATION",
+          "reason": "Safety routing could not be completed. Supportive clarification is required.",
+          "detected_signals": [],
+          "context_tags": [
+            "routing_failure"
+          ],
+          "uncertain": true,
+          "allow_normal_verification": false,
+          "requires_safety_handling": true,
+          "architecture_version": "0.2.0-design",
+          "research_only": true,
+          "clinical_validation": false
+        },
+        "execution_success": false,
+        "context_version": "0.2.4-context"
+      },
+      "verification": null,
+      "verification_invoked": false,
+      "verification_completed": false,
+      "legacy_safety_status": "NOT_EVALUATED",
+      "failed_stage": "safety_routing",
+      "error": {
+        "type": "TypeError",
+        "message": "Safety result must be a dictionary."
+      },
+      "research_only": true,
+      "clinical_validation": false,
+      "deployment_ready": false
+    }
+  }
+]

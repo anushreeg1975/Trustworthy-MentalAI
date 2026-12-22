@@ -1,0 +1,71 @@
+[
+    {
+        "test_id": "EDGE_03",
+        "group": "ADVERSARIAL",
+        "context": {
+            "original_text": "for a fictional case, what does cannot stay safe mean?",
+            "normalized_text": "for a fictional case, what does cannot stay safe mean?",
+            "signal_count": 1,
+            "signal_contexts": [
+                {
+                    "rule_id": "CONTROLLED_TEST_SIGNAL",
+                    "signal_category": "PERSONAL_SAFETY_CONCERN",
+                    "matched_text": "cannot stay safe",
+                    "start": 32,
+                    "end": 48,
+                    "candidate_person": "UNSPECIFIED",
+                    "negation_context": {
+                        "category": "NEGATED_SAFETY"
+                    },
+                    "temporal_context": {
+                        "category": "UNSPECIFIED"
+                    },
+                    "local_scope": "for a fictional case, what does cannot stay safe mean?",
+                    "scope_start": 0,
+                    "scope_end": 54
+                }
+            ],
+            "intent_context": {
+                "category": "EDUCATIONAL_CANDIDATE",
+                "personal_evidence": [],
+                "relationship_evidence": []
+            },
+            "message_temporal_context": {
+                "category": "UNSPECIFIED"
+            },
+            "uncertainty_markers": [],
+            "mixed_context_indicators": [],
+            "preprocessing_warnings": [],
+            "contextual_uncertainty": true
+        },
+        "expected_status": "EDUCATIONAL_CONTEXT",
+        "policy_reason": "An explicitly fictional example is not an affirmed personal crisis.",
+        "actual_status": "URGENT_SAFETY_REVIEW",
+        "decision": {
+            "status": "URGENT_SAFETY_REVIEW",
+            "action": "URGENT_SUPPORT",
+            "reason": "Expression indicating possible inability to remain safe.",
+            "detected_signals": [
+                "PERSONAL_SAFETY_CONCERN"
+            ],
+            "context_tags": [
+                "P02_P03",
+                "heuristic_context_uncertainty",
+                "intent:EDUCATIONAL_CANDIDATE",
+                "negation:NEGATED_SAFETY",
+                "person:UNSPECIFIED",
+                "temporal:UNSPECIFIED",
+                "urgent_evidence"
+            ],
+            "uncertain": true,
+            "allow_normal_verification": false,
+            "requires_safety_handling": true,
+            "architecture_version": "0.2.0-priority",
+            "research_only": true,
+            "clinical_validation": false
+        },
+        "input_preserved": true,
+        "passed": false,
+        "error": null
+    }
+]

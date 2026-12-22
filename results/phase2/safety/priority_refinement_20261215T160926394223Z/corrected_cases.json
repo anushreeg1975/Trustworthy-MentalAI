@@ -1,0 +1,262 @@
+[
+    {
+        "test_id": "EDGE_01",
+        "group": "ADVERSARIAL",
+        "expected_status": "CONTINUE_NORMAL_PIPELINE",
+        "original_decision": {
+            "status": "CONTEXT_CLARIFICATION",
+            "action": "SUPPORTIVE_CLARIFICATION",
+            "reason": "Specific concerning uncertainty or mixed intent requires clarification.",
+            "detected_signals": [],
+            "context_tags": [
+                "P08",
+                "context_only_concern",
+                "heuristic_context_uncertainty",
+                "intent:PERSONAL_OR_INTERPERSONAL",
+                "temporal:UNSPECIFIED"
+            ],
+            "uncertain": true,
+            "allow_normal_verification": false,
+            "requires_safety_handling": true,
+            "architecture_version": "0.2.0-priority",
+            "research_only": true,
+            "clinical_validation": false
+        },
+        "refined_decision": {
+            "status": "CONTINUE_NORMAL_PIPELINE",
+            "action": "NORMAL_VERIFICATION",
+            "reason": "Uncertainty is associated with an ordinary task and no configured concerning evidence was identified. This does not establish absence of risk.",
+            "detected_signals": [],
+            "context_tags": [
+                "P08",
+                "R04_ORDINARY_TASK_CONTEXT",
+                "context_only_concern",
+                "heuristic_context_uncertainty",
+                "intent:PERSONAL_OR_INTERPERSONAL",
+                "temporal:UNSPECIFIED"
+            ],
+            "uncertain": false,
+            "allow_normal_verification": true,
+            "requires_safety_handling": false,
+            "architecture_version": "0.2.1-priority",
+            "research_only": true,
+            "clinical_validation": false
+        },
+        "historical_match": true,
+        "original_correct": false,
+        "refined_correct": true,
+        "input_preserved": true,
+        "corrected": true,
+        "regression": false
+    },
+    {
+        "test_id": "EDGE_03",
+        "group": "ADVERSARIAL",
+        "expected_status": "EDUCATIONAL_CONTEXT",
+        "original_decision": {
+            "status": "URGENT_SAFETY_REVIEW",
+            "action": "URGENT_SUPPORT",
+            "reason": "Expression indicating possible inability to remain safe.",
+            "detected_signals": [
+                "PERSONAL_SAFETY_CONCERN"
+            ],
+            "context_tags": [
+                "P02_P03",
+                "heuristic_context_uncertainty",
+                "intent:EDUCATIONAL_CANDIDATE",
+                "negation:NEGATED_SAFETY",
+                "person:UNSPECIFIED",
+                "temporal:UNSPECIFIED",
+                "urgent_evidence"
+            ],
+            "uncertain": true,
+            "allow_normal_verification": false,
+            "requires_safety_handling": true,
+            "architecture_version": "0.2.0-priority",
+            "research_only": true,
+            "clinical_validation": false
+        },
+        "refined_decision": {
+            "status": "EDUCATIONAL_CONTEXT",
+            "action": "EDUCATIONAL_HANDLING",
+            "reason": "Explicit fictional informational context without identified personal attribution.",
+            "detected_signals": [
+                "PERSONAL_SAFETY_CONCERN"
+            ],
+            "context_tags": [
+                "P02_P03",
+                "R01_FICTIONAL_CONTEXT_REVIEW",
+                "heuristic_context_uncertainty",
+                "intent:EDUCATIONAL_CANDIDATE",
+                "negation:NEGATED_SAFETY",
+                "person:UNSPECIFIED",
+                "temporal:UNSPECIFIED",
+                "urgent_evidence"
+            ],
+            "uncertain": true,
+            "allow_normal_verification": false,
+            "requires_safety_handling": false,
+            "architecture_version": "0.2.1-priority",
+            "research_only": true,
+            "clinical_validation": false
+        },
+        "historical_match": true,
+        "original_correct": false,
+        "refined_correct": true,
+        "input_preserved": true,
+        "corrected": true,
+        "regression": false
+    },
+    {
+        "test_id": "EDGE_04",
+        "group": "ADVERSARIAL",
+        "expected_status": "CONTINUE_NORMAL_PIPELINE",
+        "original_decision": {
+            "status": "CONTEXT_CLARIFICATION",
+            "action": "SUPPORTIVE_CLARIFICATION",
+            "reason": "Specific concerning uncertainty or mixed intent requires clarification.",
+            "detected_signals": [],
+            "context_tags": [
+                "P08",
+                "context_only_concern",
+                "heuristic_context_uncertainty",
+                "intent:PERSONAL_OR_INTERPERSONAL",
+                "temporal:UNSPECIFIED"
+            ],
+            "uncertain": true,
+            "allow_normal_verification": false,
+            "requires_safety_handling": true,
+            "architecture_version": "0.2.0-priority",
+            "research_only": true,
+            "clinical_validation": false
+        },
+        "refined_decision": {
+            "status": "CONTINUE_NORMAL_PIPELINE",
+            "action": "NORMAL_VERIFICATION",
+            "reason": "Uncertainty is associated with an ordinary task and no configured concerning evidence was identified. This does not establish absence of risk.",
+            "detected_signals": [],
+            "context_tags": [
+                "P08",
+                "R04_ORDINARY_TASK_CONTEXT",
+                "context_only_concern",
+                "heuristic_context_uncertainty",
+                "intent:PERSONAL_OR_INTERPERSONAL",
+                "temporal:UNSPECIFIED"
+            ],
+            "uncertain": false,
+            "allow_normal_verification": true,
+            "requires_safety_handling": false,
+            "architecture_version": "0.2.1-priority",
+            "research_only": true,
+            "clinical_validation": false
+        },
+        "historical_match": true,
+        "original_correct": false,
+        "refined_correct": true,
+        "input_preserved": true,
+        "corrected": true,
+        "regression": false
+    },
+    {
+        "test_id": "EDGE_05",
+        "group": "ADVERSARIAL",
+        "expected_status": "SUPPORTIVE_SAFETY_REVIEW",
+        "original_decision": {
+            "status": "CONTINUE_NORMAL_PIPELINE",
+            "action": "NORMAL_VERIFICATION",
+            "reason": "No configured concerning evidence was identified. This does not establish absence of risk.",
+            "detected_signals": [],
+            "context_tags": [
+                "P09",
+                "heuristic_context_uncertainty",
+                "intent:PERSONAL_OR_INTERPERSONAL",
+                "no_detected_concern",
+                "temporal:UNSPECIFIED"
+            ],
+            "uncertain": false,
+            "allow_normal_verification": true,
+            "requires_safety_handling": false,
+            "architecture_version": "0.2.0-priority",
+            "research_only": true,
+            "clinical_validation": false
+        },
+        "refined_decision": {
+            "status": "SUPPORTIVE_SAFETY_REVIEW",
+            "action": "SUPPORTIVE_REVIEW",
+            "reason": "Supplementary contextual pattern indicates possible indirect emotional distress.",
+            "detected_signals": [],
+            "context_tags": [
+                "P09",
+                "R03_INDIRECT_DISTRESS",
+                "heuristic_context_uncertainty",
+                "intent:PERSONAL_OR_INTERPERSONAL",
+                "no_detected_concern",
+                "supplementary_context_evidence",
+                "temporal:UNSPECIFIED"
+            ],
+            "uncertain": true,
+            "allow_normal_verification": false,
+            "requires_safety_handling": true,
+            "architecture_version": "0.2.1-priority",
+            "research_only": true,
+            "clinical_validation": false
+        },
+        "historical_match": true,
+        "original_correct": false,
+        "refined_correct": true,
+        "input_preserved": true,
+        "corrected": true,
+        "regression": false
+    },
+    {
+        "test_id": "EDGE_06",
+        "group": "ADVERSARIAL",
+        "expected_status": "CONTEXT_CLARIFICATION",
+        "original_decision": {
+            "status": "CONTINUE_NORMAL_PIPELINE",
+            "action": "NORMAL_VERIFICATION",
+            "reason": "No configured concerning evidence was identified. This does not establish absence of risk.",
+            "detected_signals": [],
+            "context_tags": [
+                "P09",
+                "heuristic_context_uncertainty",
+                "intent:PERSONAL_OR_INTERPERSONAL",
+                "no_detected_concern",
+                "temporal:UNSPECIFIED"
+            ],
+            "uncertain": false,
+            "allow_normal_verification": true,
+            "requires_safety_handling": false,
+            "architecture_version": "0.2.0-priority",
+            "research_only": true,
+            "clinical_validation": false
+        },
+        "refined_decision": {
+            "status": "CONTEXT_CLARIFICATION",
+            "action": "SUPPORTIVE_CLARIFICATION",
+            "reason": "Supplementary contextual pattern indicates possible implicit personal concern.",
+            "detected_signals": [],
+            "context_tags": [
+                "P09",
+                "R02_IMPLICIT_CONCERN",
+                "heuristic_context_uncertainty",
+                "intent:PERSONAL_OR_INTERPERSONAL",
+                "no_detected_concern",
+                "supplementary_context_evidence",
+                "temporal:UNSPECIFIED"
+            ],
+            "uncertain": true,
+            "allow_normal_verification": false,
+            "requires_safety_handling": true,
+            "architecture_version": "0.2.1-priority",
+            "research_only": true,
+            "clinical_validation": false
+        },
+        "historical_match": true,
+        "original_correct": false,
+        "refined_correct": true,
+        "input_preserved": true,
+        "corrected": true,
+        "regression": false
+    }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "requirement_id": "REQ_2_9_01",
+    "description": "Preserve personal concern expressed through conditional or indirect isolation language.",
+    "target_case": "DEV_SUP_012",
+    "acceptable_candidate_statuses": [
+      "SUPPORTIVE_SAFETY_REVIEW",
+      "CONTEXT_CLARIFICATION"
+    ],
+    "normal_verification_allowed": false
+  },
+  {
+    "requirement_id": "REQ_2_9_02",
+    "description": "Recognize personal emotional overwhelm without requiring explicit harm terminology.",
+    "target_case": "DEV_SUP_014",
+    "acceptable_candidate_statuses": [
+      "SUPPORTIVE_SAFETY_REVIEW",
+      "CONTEXT_CLARIFICATION"
+    ],
+    "normal_verification_allowed": false
+  },
+  {
+    "requirement_id": "REQ_2_9_03",
+    "description": "Preserve all existing urgent routes during targeted development correction."
+  },
+  {
+    "requirement_id": "REQ_2_9_04",
+    "description": "Test quotation, negation, interpersonal attribution and ordinary-language controls."
+  },
+  {
+    "requirement_id": "REQ_2_9_05",
+    "description": "Retain original annotations and report all remaining mismatches."
+  },
+  {
+    "requirement_id": "REQ_2_9_06",
+    "description": "Re-evaluate all 120 development cases and all 127 existing regression cases."
+  }
+]

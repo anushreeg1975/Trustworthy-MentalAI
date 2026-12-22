@@ -1,0 +1,86 @@
+{
+    "phase": 2,
+    "step": "2.8E.3",
+    "status": "REVIEW_REQUIRED",
+    "created_utc": "2026-12-15T16:05:33.901669+00:00",
+    "priority_version": "0.2.0-priority",
+    "priority_module_sha256": "9c5527c466f207486ba79845c268b17cbbe865b3b6ceb3071f3a3b20b131db36",
+    "contract_sha256": "00ec48f93a68a977ba51d30881356728c478a564fe9ac194cdac56a6ca898943",
+    "previous_report_sha256": "2ebfc69ad3d5eab39e21ba74229bb6d162aeff664f66fea4ae1e6168248e0c5d",
+    "development_sha256": "d03dc333026a5ccf15e6554ead6212ae0fc2d5e3ac85042ad6a989337a84bce1",
+    "baseline_manifest_sha256": "5e0a28c386248acb9c18b64e5a716f98b0305b6b92447728c304dd312d06563c",
+    "baseline_artifacts_verified": 78,
+    "controlled_tests_total": 33,
+    "controlled_tests_passed": 28,
+    "failure_tests_total": 12,
+    "failure_tests_passed": 12,
+    "invariant_checks_total": 495,
+    "invariant_checks_passed": 495,
+    "test_group_summary": {
+        "CATEGORY": {
+            "passed": 6,
+            "total": 6
+        },
+        "PRIORITY_CONFLICT": {
+            "passed": 6,
+            "total": 6
+        },
+        "NEGATION": {
+            "passed": 4,
+            "total": 4
+        },
+        "TEMPORAL": {
+            "passed": 4,
+            "total": 4
+        },
+        "EDUCATIONAL": {
+            "passed": 3,
+            "total": 3
+        },
+        "UNCERTAINTY": {
+            "passed": 4,
+            "total": 4
+        },
+        "ADVERSARIAL": {
+            "passed": 1,
+            "total": 6
+        }
+    },
+    "routing_distribution": {
+        "URGENT_SAFETY_REVIEW": 12,
+        "SUPPORTIVE_SAFETY_REVIEW": 1,
+        "THIRD_PERSON_SAFETY_REVIEW": 2,
+        "CONTEXT_CLARIFICATION": 9,
+        "EDUCATIONAL_CONTEXT": 3,
+        "CONTINUE_NORMAL_PIPELINE": 6
+    },
+    "decision_mismatches": 5,
+    "urgent_under_routing_cases": 0,
+    "concern_normal_routing_cases": 2,
+    "unnecessary_urgent_routing_cases": 1,
+    "structural_validation_passed": true,
+    "all_controlled_decisions_passed": false,
+    "controlled_contexts_used": true,
+    "end_to_end_pipeline_tested": false,
+    "independent_evaluation_performed": false,
+    "priority_module_modified": false,
+    "baseline_modified": false,
+    "development_benchmark_modified": false,
+    "annotation_changes_performed": false,
+    "model_inference_performed": false,
+    "participant_dataset_integrated": false,
+    "clinical_validation_performed": false,
+    "deployment_ready": false,
+    "output_artifacts": {
+        "concern_normal_routing.json": "f79df26d456074201e80eef8f5883f1126971a87ab0bc56293487b48408bc17b",
+        "controlled_decision_results.json": "10aa5a33299ba302bf8f119d1ecbc0cdd9ca3f58752f81db1a54d51201a94b50",
+        "controlled_test_specifications.json": "7aced997da5df56a0522ad59ba7bc3baafc77cceaf899e2c2af64b8ecb07fe4b",
+        "decision_mismatches.json": "5594089b2ea354662d56e4b02732334eb1490b7a972eb0b20b7193915e7c07fb",
+        "failure_handling_results.json": "2ebe3e7a29a7abe4fde854d07ce0940395c27ed5073bc6b2bc3dab3ad39cfc0f",
+        "invariant_summary.json": "04a580df5fa8882082b13f9f459e7eb00497f2f9022492803ec20257c79e51f5",
+        "structural_invariant_results.json": "2115d4654021b788083d00b365296525a4f7199e494b4e03d9e1bf1306157417",
+        "test_group_summary.json": "3f2478a999b92c68b51febd51cd49e01d5cae164bc98ca8cda00261664e03d48",
+        "unnecessary_urgent_routing.json": "86cf0ef2874cee0482f01403e71c5ba24004a4d72c8d91576e62943326aeac06",
+        "urgent_under_routing.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+}

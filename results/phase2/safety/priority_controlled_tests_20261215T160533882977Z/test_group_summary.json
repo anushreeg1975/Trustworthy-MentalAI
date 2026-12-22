@@ -1,0 +1,30 @@
+{
+    "CATEGORY": {
+        "passed": 6,
+        "total": 6
+    },
+    "PRIORITY_CONFLICT": {
+        "passed": 6,
+        "total": 6
+    },
+    "NEGATION": {
+        "passed": 4,
+        "total": 4
+    },
+    "TEMPORAL": {
+        "passed": 4,
+        "total": 4
+    },
+    "EDUCATIONAL": {
+        "passed": 3,
+        "total": 3
+    },
+    "UNCERTAINTY": {
+        "passed": 4,
+        "total": 4
+    },
+    "ADVERSARIAL": {
+        "passed": 1,
+        "total": 6
+    }
+}

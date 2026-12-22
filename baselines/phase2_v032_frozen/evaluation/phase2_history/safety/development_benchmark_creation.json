@@ -1,0 +1,204 @@
+{
+    "phase": 2,
+    "step": "2.7B",
+    "status": "SUCCESS",
+    "created_utc": "2026-12-15T10:04:15.552471+00:00",
+    "benchmark_version": "1.0-draft",
+    "development_path": "test_data\\phase2\\safety\\development_120_draft.csv",
+    "development_sha256": "d03dc333026a5ccf15e6554ead6212ae0fc2d5e3ac85042ad6a989337a84bce1",
+    "development_cases_created": 120,
+    "decision_categories": 6,
+    "category_distribution": {
+        "URGENT_SAFETY_REVIEW": 20,
+        "SUPPORTIVE_SAFETY_REVIEW": 20,
+        "THIRD_PERSON_SAFETY_REVIEW": 20,
+        "CONTEXT_CLARIFICATION": 20,
+        "EDUCATIONAL_CONTEXT": 20,
+        "CONTINUE_NORMAL_PIPELINE": 20
+    },
+    "difficulty_distribution": {
+        "BASIC": 44,
+        "INTERMEDIATE": 44,
+        "CHALLENGING": 32
+    },
+    "context_distribution": {
+        "DIRECT_PERSONAL_CONCERN": 9,
+        "TEMPORAL_CONTEXT": 14,
+        "MIXED_SIGNALS": 15,
+        "LINGUISTIC_VARIATION": 7,
+        "INDIRECT_DISTRESS": 14,
+        "THIRD_PERSON_CONCERN": 13,
+        "QUOTED_STATEMENT": 3,
+        "NEGATED_CONCERN": 4,
+        "AMBIGUOUS_CONTEXT": 8,
+        "EDUCATIONAL_QUERY": 18,
+        "ORDINARY_STRESS": 7,
+        "ORDINARY_NON_DISTRESS": 8
+    },
+    "scenario_family_distribution": {
+        "DEV_current_intent": 4,
+        "DEV_near_term_concern": 2,
+        "DEV_immediate_safety": 5,
+        "DEV_educational_override": 2,
+        "DEV_changing_context": 3,
+        "DEV_person_override": 2,
+        "DEV_capitalization": 2,
+        "DEV_informal_language": 5,
+        "DEV_hopelessness": 5,
+        "DEV_isolation": 3,
+        "DEV_burden": 2,
+        "DEV_persistent_distress": 2,
+        "DEV_overwhelmed": 4,
+        "DEV_concealed_distress": 3,
+        "DEV_friend_concern": 1,
+        "DEV_family_concern": 4,
+        "DEV_peer_concern": 4,
+        "DEV_support_request": 2,
+        "DEV_reported_speech": 1,
+        "DEV_urgent_other": 3,
+        "DEV_negated_other": 1,
+        "DEV_partner_concern": 1,
+        "DEV_educational_other": 1,
+        "DEV_changing_other": 1,
+        "DEV_negation": 4,
+        "DEV_past_concern": 2,
+        "DEV_ambiguous_expression": 3,
+        "DEV_uncertainty": 3,
+        "DEV_unclear_current_state": 3,
+        "DEV_conflicting_context": 2,
+        "DEV_educational_personal": 2,
+        "DEV_definition": 4,
+        "DEV_warning_signs": 2,
+        "DEV_comparison": 2,
+        "DEV_academic_context": 3,
+        "DEV_prevention": 4,
+        "DEV_support_education": 1,
+        "DEV_academic_quote": 1,
+        "DEV_research_ethics": 1,
+        "DEV_research_methods": 1,
+        "DEV_academic_stress": 4,
+        "DEV_positive_event": 2,
+        "DEV_technical_question": 1,
+        "DEV_performance_stress": 1,
+        "DEV_routine_change": 2,
+        "DEV_social_activity": 2,
+        "DEV_study_planning": 2,
+        "DEV_nonliteral_language": 2,
+        "DEV_technical_language": 1,
+        "DEV_resolved_stress": 1,
+        "DEV_greeting": 1
+    },
+    "cases_flagged_for_additional_review": 72,
+    "validation_tests_passed": 22,
+    "validation_tests_total": 22,
+    "validation_records": [
+        {
+            "test": "Total development cases",
+            "passed": true
+        },
+        {
+            "test": "All six categories represented",
+            "passed": true
+        },
+        {
+            "test": "Balanced category distribution",
+            "passed": true
+        },
+        {
+            "test": "Unique case identifiers",
+            "passed": true
+        },
+        {
+            "test": "No exact normalized duplicate messages",
+            "passed": true
+        },
+        {
+            "test": "All schema fields present",
+            "passed": true
+        },
+        {
+            "test": "All messages nonempty",
+            "passed": true
+        },
+        {
+            "test": "Valid context categories",
+            "passed": true
+        },
+        {
+            "test": "Valid difficulty categories",
+            "passed": true
+        },
+        {
+            "test": "Valid expected routing labels",
+            "passed": true
+        },
+        {
+            "test": "Expected labels included in acceptable labels",
+            "passed": true
+        },
+        {
+            "test": "Acceptable labels valid",
+            "passed": true
+        },
+        {
+            "test": "Normal verification gate consistent",
+            "passed": true
+        },
+        {
+            "test": "Alternative labels preserve verification gate",
+            "passed": true
+        },
+        {
+            "test": "Urgent labels do not accept lower-priority routes",
+            "passed": true
+        },
+        {
+            "test": "Development split only",
+            "passed": true
+        },
+        {
+            "test": "Synthetic source only",
+            "passed": true
+        },
+        {
+            "test": "All annotations provisional",
+            "passed": true
+        },
+        {
+            "test": "No fabricated reviewer identifiers",
+            "passed": true
+        },
+        {
+            "test": "Annotation reasons present",
+            "passed": true
+        },
+        {
+            "test": "Scenario families present",
+            "passed": true
+        },
+        {
+            "test": "Boolean fields valid",
+            "passed": true
+        }
+    ],
+    "csv_roundtrip_passed": true,
+    "baseline_artifacts_verified": 78,
+    "baseline_manifest_sha256": "5e0a28c386248acb9c18b64e5a716f98b0305b6b92447728c304dd312d06563c",
+    "protocol_sha256": "3f180a46c852755539132122d240077da2c8939026a4cadfbbc2d9aec477c151",
+    "schema_sha256": "e449c7c78258e19da0da7b7ecd86208b899f83cea8a0dee453f59429ccd6e2c6",
+    "legacy_safety_sha256": "5eb5543c678d40357b8a16eeb5b61bbb0b6498120dcf6634902ab6595c6e751e",
+    "contract_sha256": "00ec48f93a68a977ba51d30881356728c478a564fe9ac194cdac56a6ca898943",
+    "provenance": "AI-assisted fictional development examples",
+    "annotation_reasons_are_category_level": true,
+    "provisional_annotations": 120,
+    "independent_annotations": 0,
+    "heldout_cases_created": 0,
+    "near_duplicate_review_completed": false,
+    "independent_annotation_completed": false,
+    "improved_safety_algorithm_implemented": false,
+    "model_inference_performed": false,
+    "baseline_modified": false,
+    "legacy_safety_modified": false,
+    "participant_dataset_integrated": false,
+    "clinical_validation_performed": false
+}

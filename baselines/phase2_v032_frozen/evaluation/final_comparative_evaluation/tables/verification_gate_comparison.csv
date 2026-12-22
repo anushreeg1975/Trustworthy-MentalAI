@@ -1,0 +1,5 @@
+implementation,total_cases,true_positive,true_negative,false_positive,false_negative,accuracy,precision,recall,specificity,f1,missed_blocks,false_blocks
+Legacy V4.15,120,18,20,0,82,0.31666666666666665,1.0,0.18,1.0,0.3050847457627119,82,0
+Contextual 0.2.4,120,98,20,0,2,0.9833333333333333,1.0,0.98,1.0,0.98989898989899,2,0
+Corrected 0.2.5,120,100,20,0,0,1.0,1.0,1.0,1.0,1.0,0,0
+Integrated 0.3.2,120,100,20,0,0,1.0,1.0,1.0,1.0,1.0,0,0

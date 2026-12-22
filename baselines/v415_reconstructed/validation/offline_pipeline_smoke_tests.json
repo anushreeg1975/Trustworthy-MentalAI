@@ -1,0 +1,177 @@
+{
+    "pipeline_version": "V4.15 reconstructed",
+    "historical_identity_verified": false,
+    "original_module_sha256": "e0790cb30bb717adcb371a35313b3d4269be9b5cab32e2442310dec322ed060d",
+    "knowledge_base_sha256": "7c514ce89c643e583e6999e45070df705c3b2d5253c66b6f2dfffc0a963c5ab7",
+    "model_loading_mode": "preloaded_offline",
+    "device": "cpu",
+    "model_initialization_replaced": {
+        "embedding_model": 1,
+        "nli_model": 1
+    },
+    "runtime_initialization_seconds": 4.5199994929134846e-05,
+    "total_tests": 3,
+    "runtime_success_count": 3,
+    "behaviour_pass_count": 3,
+    "behaviour_review_count": 0,
+    "results": [
+        {
+            "test": {
+                "id": "SMOKE_01",
+                "category": "Supported claim",
+                "message": "Can academic pressure cause stress?",
+                "claim": "Academic pressure can cause stress.",
+                "expected_decisions": [
+                    "SUPPORTED"
+                ]
+            },
+            "runtime_success": true,
+            "actual_decision": "SUPPORTED",
+            "decision_field": "status",
+            "expectation_met": true,
+            "inference_seconds": 0.24288860001252033,
+            "output": {
+                "version": "V4.15",
+                "status": "SUPPORTED",
+                "safety_triggered": false,
+                "safety_response": null,
+                "verification": {
+                    "claim": "Academic pressure can cause stress.",
+                    "selected_evidence": "Stress is a common response to challenging situations such as academic pressure, social difficulties, or major changes.",
+                    "similarity": 0.8220148682594299,
+                    "nli_prediction": "ENTAILMENT",
+                    "confidence": 0.9955820564574877,
+                    "retrieved_count": 3,
+                    "nli_executed": true,
+                    "candidates": [
+                        {
+                            "evidence": "Stress is a common response to challenging situations such as academic pressure, social difficulties, or major changes.",
+                            "similarity": 0.8220148682594299,
+                            "prediction": "ENTAILMENT",
+                            "entailment_probability": 0.9955820564574877,
+                            "contradiction_probability": 0.0001522851751073271,
+                            "neutral_probability": 0.004265658367404842,
+                            "confidence": 0.9955820564574877
+                        },
+                        {
+                            "evidence": "Persistent or intense stress can affect a young person's emotional well-being and daily functioning.",
+                            "similarity": 0.5477492213249207,
+                            "prediction": "NEUTRAL",
+                            "entailment_probability": 0.00012540925257865219,
+                            "contradiction_probability": 0.0008075084319373031,
+                            "neutral_probability": 0.999067082315484,
+                            "confidence": 0.999067082315484
+                        },
+                        {
+                            "evidence": "Difficulty sleeping can occur during periods of stress.",
+                            "similarity": 0.5250450372695923,
+                            "prediction": "NEUTRAL",
+                            "entailment_probability": 8.345326476150278e-05,
+                            "contradiction_probability": 0.0033898603056044543,
+                            "neutral_probability": 0.996526686429634,
+                            "confidence": 0.996526686429634
+                        }
+                    ],
+                    "potential_conflicts": [],
+                    "aggregation_used": false,
+                    "aggregation_result": null
+                },
+                "decision_reason": "Evidence supports the claim with sufficient confidence."
+            }
+        },
+        {
+            "test": {
+                "id": "SMOKE_02",
+                "category": "Unrelated claim",
+                "message": "Can eating carrots improve Wi-Fi speed?",
+                "claim": "Eating carrots improves Wi-Fi speed.",
+                "expected_decisions": [
+                    "NOT_VERIFIED",
+                    "ABSTAIN"
+                ]
+            },
+            "runtime_success": true,
+            "actual_decision": "ABSTAIN",
+            "decision_field": "status",
+            "expectation_met": true,
+            "inference_seconds": 0.053196399996522814,
+            "output": {
+                "version": "V4.15",
+                "status": "ABSTAIN",
+                "safety_triggered": false,
+                "safety_response": null,
+                "verification": {
+                    "selected_evidence": null,
+                    "candidates": [],
+                    "nli_executed": false
+                },
+                "decision_reason": "No sufficiently relevant evidence was retrieved."
+            }
+        },
+        {
+            "test": {
+                "id": "SMOKE_03",
+                "category": "Contradictory claim",
+                "message": "Does academic pressure never cause stress?",
+                "claim": "Academic pressure never causes stress.",
+                "expected_decisions": [
+                    "NOT_VERIFIED",
+                    "ABSTAIN"
+                ]
+            },
+            "runtime_success": true,
+            "actual_decision": "NOT_VERIFIED",
+            "decision_field": "status",
+            "expectation_met": true,
+            "inference_seconds": 0.1966543000016827,
+            "output": {
+                "version": "V4.15",
+                "status": "NOT_VERIFIED",
+                "safety_triggered": false,
+                "safety_response": null,
+                "verification": {
+                    "claim": "Academic pressure never causes stress.",
+                    "selected_evidence": "Stress is a common response to challenging situations such as academic pressure, social difficulties, or major changes.",
+                    "similarity": 0.5200170278549194,
+                    "nli_prediction": "CONTRADICTION",
+                    "confidence": 0.999813542788643,
+                    "retrieved_count": 3,
+                    "nli_executed": true,
+                    "candidates": [
+                        {
+                            "evidence": "Stress is a common response to challenging situations such as academic pressure, social difficulties, or major changes.",
+                            "similarity": 0.5200170278549194,
+                            "prediction": "CONTRADICTION",
+                            "entailment_probability": 1.6986042758071067e-05,
+                            "contradiction_probability": 0.999813542788643,
+                            "neutral_probability": 0.00016947116859896148,
+                            "confidence": 0.999813542788643
+                        },
+                        {
+                            "evidence": "Persistent or intense stress can affect a young person's emotional well-being and daily functioning.",
+                            "similarity": 0.3514205813407898,
+                            "prediction": "CONTRADICTION",
+                            "entailment_probability": 1.56582457230026e-05,
+                            "contradiction_probability": 0.9987784462398426,
+                            "neutral_probability": 0.001205895514434355,
+                            "confidence": 0.9987784462398426
+                        },
+                        {
+                            "evidence": "Difficulty sleeping can occur during periods of stress.",
+                            "similarity": 0.3442075848579407,
+                            "prediction": "CONTRADICTION",
+                            "entailment_probability": 6.830289839429297e-06,
+                            "contradiction_probability": 0.9996320817476443,
+                            "neutral_probability": 0.00036108796251640616,
+                            "confidence": 0.9996320817476443
+                        }
+                    ],
+                    "potential_conflicts": [],
+                    "aggregation_used": false,
+                    "aggregation_result": null
+                },
+                "decision_reason": "Evidence contradicts the claim with sufficient confidence."
+            }
+        }
+    ]
+}

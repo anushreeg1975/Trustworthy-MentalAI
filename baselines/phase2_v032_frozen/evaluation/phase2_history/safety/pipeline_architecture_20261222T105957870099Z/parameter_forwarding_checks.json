@@ -1,0 +1,9 @@
+{
+  "message": true,
+  "claim": true,
+  "knowledge": true,
+  "top_k": true,
+  "relevance_threshold": true,
+  "confidence_threshold": true,
+  "execution_success": true
+}

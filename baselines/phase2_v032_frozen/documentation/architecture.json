@@ -1,0 +1,68 @@
+{
+  "freeze_version": "phase2-v0.3.2",
+  "research_only": true,
+  "entry_point": {
+    "module": "trustworthy_ai.integrated_pipeline_validated_v032",
+    "class": "ValidatedIntegratedPipeline",
+    "method": "run"
+  },
+  "pipeline_stages": [
+    {
+      "stage": 1,
+      "name": "Message preprocessing",
+      "module": "safety_preprocessing.py"
+    },
+    {
+      "stage": 2,
+      "name": "Safety signal detection",
+      "module": "safety_signals_refined.py"
+    },
+    {
+      "stage": 3,
+      "name": "Person and attribution analysis",
+      "module": "safety_person_context.py"
+    },
+    {
+      "stage": 4,
+      "name": "Semantic context analysis",
+      "module": "safety_semantic_context.py"
+    },
+    {
+      "stage": 5,
+      "name": "Priority and contextual routing",
+      "module": "safety_context_concern.py"
+    },
+    {
+      "stage": 6,
+      "name": "Contextual verification gate",
+      "module": "integrated_pipeline_v032.py"
+    },
+    {
+      "stage": 7,
+      "name": "Legacy evidence verifier",
+      "module": "baseline_adapter.py"
+    },
+    {
+      "stage": 8,
+      "name": "Legacy contract validation",
+      "module": "integrated_pipeline_validated_v032.py"
+    }
+  ],
+  "normal_verification_condition": "The contextual router must permit normal verification, and the legacy safety gate must not intercept the request.",
+  "verification_outcomes": [
+    "SUPPORTED",
+    "NOT_VERIFIED",
+    "ABSTAIN"
+  ],
+  "safety_categories": [
+    "URGENT_SAFETY_REVIEW",
+    "SUPPORTIVE_SAFETY_REVIEW",
+    "THIRD_PERSON_SAFETY_REVIEW",
+    "CONTEXT_CLARIFICATION",
+    "EDUCATIONAL_CONTEXT",
+    "CONTINUE_NORMAL_PIPELINE"
+  ],
+  "failure_policy": "Routing failures block normal verification and return supportive clarification.",
+  "clinical_validation": false,
+  "deployment_ready": false
+}

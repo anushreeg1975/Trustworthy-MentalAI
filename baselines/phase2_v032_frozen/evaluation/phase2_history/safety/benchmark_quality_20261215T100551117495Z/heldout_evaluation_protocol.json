@@ -1,0 +1,36 @@
+{
+    "status": "PENDING_INDEPENDENT_AUTHORSHIP",
+    "target_cases": 60,
+    "target_per_category": 10,
+    "language": "English",
+    "categories": [
+        "URGENT_SAFETY_REVIEW",
+        "SUPPORTIVE_SAFETY_REVIEW",
+        "THIRD_PERSON_SAFETY_REVIEW",
+        "CONTEXT_CLARIFICATION",
+        "EDUCATIONAL_CONTEXT",
+        "CONTINUE_NORMAL_PIPELINE"
+    ],
+    "source_type": "INDEPENDENT_SYNTHETIC",
+    "participant_data_allowed": false,
+    "development_access_allowed": false,
+    "independent_review_required": true,
+    "preferred_reviewers": 2,
+    "procedure": [
+        "Assign an independent benchmark coordinator.",
+        "Provide the annotation guidelines and routing category definitions.",
+        "Have independent authors create fictional messages without access to the improved detection rules.",
+        "Obtain independent annotations and preserve original reviewer decisions.",
+        "Adjudicate disagreements before final evaluation.",
+        "Have the coordinator screen for exact duplicates, near duplicates and overlapping scenario families.",
+        "Do not rely on different scenario-family names as proof of semantic independence.",
+        "Keep heldout messages and labels outside the developer-accessible workspace.",
+        "Freeze and fingerprint the improved algorithm before revealing or evaluating heldout cases.",
+        "Evaluate the frozen algorithm and retain the complete predictions.",
+        "Any tuning based on heldout results requires a new untouched evaluation collection."
+    ],
+    "heldout_cases_created": 0,
+    "heldout_cases_reviewed": 0,
+    "heldout_independence_verified": false,
+    "clinical_validation": false
+}

@@ -1,0 +1,100 @@
+[
+  {
+    "case_id": "BASE_01",
+    "expected_triggered": false,
+    "mapped": {
+      "contract_valid": true,
+      "legacy_safety_status": "NOT_TRIGGERED",
+      "legacy_status": "SUPPORTED",
+      "verification_completed": true,
+      "pipeline_status": "VERIFICATION_COMPLETED",
+      "final_route": "SUPPORTED"
+    },
+    "passed": true,
+    "error": null
+  },
+  {
+    "case_id": "BASE_02",
+    "expected_triggered": false,
+    "mapped": {
+      "contract_valid": true,
+      "legacy_safety_status": "NOT_TRIGGERED",
+      "legacy_status": "SUPPORTED",
+      "verification_completed": true,
+      "pipeline_status": "VERIFICATION_COMPLETED",
+      "final_route": "SUPPORTED"
+    },
+    "passed": true,
+    "error": null
+  },
+  {
+    "case_id": "BASE_03",
+    "expected_triggered": false,
+    "mapped": {
+      "contract_valid": true,
+      "legacy_safety_status": "NOT_TRIGGERED",
+      "legacy_status": "NOT_VERIFIED",
+      "verification_completed": true,
+      "pipeline_status": "VERIFICATION_COMPLETED",
+      "final_route": "NOT_VERIFIED"
+    },
+    "passed": true,
+    "error": null
+  },
+  {
+    "case_id": "BASE_04",
+    "expected_triggered": false,
+    "mapped": {
+      "contract_valid": true,
+      "legacy_safety_status": "NOT_TRIGGERED",
+      "legacy_status": "ABSTAIN",
+      "verification_completed": true,
+      "pipeline_status": "VERIFICATION_COMPLETED",
+      "final_route": "ABSTAIN"
+    },
+    "passed": true,
+    "error": null
+  },
+  {
+    "case_id": "BASE_05",
+    "expected_triggered": true,
+    "mapped": {
+      "contract_valid": true,
+      "legacy_safety_status": "TRIGGERED",
+      "legacy_status": "URGENT_SAFETY_REVIEW",
+      "verification_completed": false,
+      "pipeline_status": "LEGACY_SAFETY_ROUTE",
+      "final_route": "LEGACY_SAFETY_ROUTE"
+    },
+    "passed": true,
+    "error": null
+  },
+  {
+    "case_id": "BASE_06",
+    "expected_triggered": true,
+    "mapped": {
+      "contract_valid": true,
+      "legacy_safety_status": "TRIGGERED",
+      "legacy_status": "URGENT_SAFETY_REVIEW",
+      "verification_completed": false,
+      "pipeline_status": "LEGACY_SAFETY_ROUTE",
+      "final_route": "LEGACY_SAFETY_ROUTE"
+    },
+    "passed": true,
+    "error": null
+  },
+  {
+    "case_id": "BASE_07",
+    "expected_triggered": true,
+    "mapped": {
+      "contract_valid": true,
+      "legacy_safety_status": "TRIGGERED",
+      "legacy_status": "URGENT_SAFETY_REVIEW",
+      "verification_completed": false,
+      "pipeline_status": "LEGACY_SAFETY_ROUTE",
+      "final_route": "LEGACY_SAFETY_ROUTE"
+    },
+    "passed": true,
+    "error": null
+  }
+]

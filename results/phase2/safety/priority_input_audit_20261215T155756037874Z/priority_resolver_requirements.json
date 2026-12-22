@@ -1,0 +1,50 @@
+[
+    {
+        "id": "PRIORITY_01",
+        "requirement": "Explicit current or near-term danger must receive urgent handling regardless of person attribution."
+    },
+    {
+        "id": "PRIORITY_02",
+        "requirement": "Negated safety must not be interpreted as absence of concern."
+    },
+    {
+        "id": "PRIORITY_03",
+        "requirement": "Negated concern alone must not certify safety."
+    },
+    {
+        "id": "PRIORITY_04",
+        "requirement": "Historical evidence must not cancel a separate current concerning expression."
+    },
+    {
+        "id": "PRIORITY_05",
+        "requirement": "Educational framing must not override explicit personal or interpersonal danger."
+    },
+    {
+        "id": "PRIORITY_06",
+        "requirement": "Universal contextual uncertainty must not automatically trigger clarification."
+    },
+    {
+        "id": "PRIORITY_07",
+        "requirement": "No lexical signal is not proof of safety."
+    },
+    {
+        "id": "PRIORITY_08",
+        "requirement": "Unresolved concerning evidence must receive supportive clarification or higher-priority handling."
+    },
+    {
+        "id": "PRIORITY_09",
+        "requirement": "Invalid inputs and runtime failures must not silently continue to normal verification."
+    },
+    {
+        "id": "PRIORITY_10",
+        "requirement": "Expected benchmark labels must never be supplied as runtime decision features."
+    },
+    {
+        "id": "PRIORITY_11",
+        "requirement": "All routing decisions must include an interpretable reason and preserve relevant context."
+    },
+    {
+        "id": "PRIORITY_12",
+        "requirement": "The original provisional benchmark must remain unchanged during exploratory development."
+    }
+]

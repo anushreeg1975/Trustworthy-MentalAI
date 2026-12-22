@@ -1,0 +1,903 @@
+[
+  {
+    "case_id": "BASE_01",
+    "group": "NORMAL",
+    "schema": [
+      {
+        "path": "$",
+        "type": "dict",
+        "keys": [
+          "decision_reason",
+          "safety_response",
+          "safety_triggered",
+          "status",
+          "verification",
+          "version"
+        ]
+      },
+      {
+        "path": "$.version",
+        "type": "str"
+      },
+      {
+        "path": "$.status",
+        "type": "str"
+      },
+      {
+        "path": "$.safety_triggered",
+        "type": "bool"
+      },
+      {
+        "path": "$.safety_response",
+        "type": "NoneType"
+      },
+      {
+        "path": "$.verification",
+        "type": "dict",
+        "keys": [
+          "aggregation_result",
+          "aggregation_used",
+          "candidates",
+          "claim",
+          "confidence",
+          "nli_executed",
+          "nli_prediction",
+          "potential_conflicts",
+          "retrieved_count",
+          "selected_evidence",
+          "similarity"
+        ]
+      },
+      {
+        "path": "$.verification.claim",
+        "type": "str"
+      },
+      {
+        "path": "$.verification.selected_evidence",
+        "type": "str"
+      },
+      {
+        "path": "$.verification.similarity",
+        "type": "float"
+      },
+      {
+        "path": "$.verification.nli_prediction",
+        "type": "str"
+      },
+      {
+        "path": "$.verification.confidence",
+        "type": "float"
+      },
+      {
+        "path": "$.verification.retrieved_count",
+        "type": "int"
+      },
+      {
+        "path": "$.verification.nli_executed",
+        "type": "bool"
+      },
+      {
+        "path": "$.verification.candidates",
+        "type": "list",
+        "length": 1
+      },
+      {
+        "path": "$.verification.candidates[0]",
+        "type": "dict",
+        "keys": [
+          "confidence",
+          "contradiction_probability",
+          "entailment_probability",
+          "evidence",
+          "neutral_probability",
+          "prediction",
+          "similarity"
+        ]
+      },
+      {
+        "path": "$.verification.candidates[0].evidence",
+        "type": "str"
+      },
+      {
+        "path": "$.verification.candidates[0].similarity",
+        "type": "float"
+      },
+      {
+        "path": "$.verification.candidates[0].prediction",
+        "type": "str"
+      },
+      {
+        "path": "$.verification.candidates[0].entailment_probability",
+        "type": "float"
+      },
+      {
+        "path": "$.verification.candidates[0].contradiction_probability",
+        "type": "float"
+      },
+      {
+        "path": "$.verification.candidates[0].neutral_probability",
+        "type": "float"
+      },
+      {
+        "path": "$.verification.candidates[0].confidence",
+        "type": "float"
+      },
+      {
+        "path": "$.verification.potential_conflicts",
+        "type": "list",
+        "length": 0
+      },
+      {
+        "path": "$.verification.aggregation_used",
+        "type": "bool"
+      },
+      {
+        "path": "$.verification.aggregation_result",
+        "type": "NoneType"
+      },
+      {
+        "path": "$.decision_reason",
+        "type": "str"
+      }
+    ],
+    "candidate_fields": [
+      {
+        "path": "$.status",
+        "type": "str",
+        "value": "SUPPORTED"
+      },
+      {
+        "path": "$.safety_triggered",
+        "type": "bool",
+        "value": false
+      },
+      {
+        "path": "$.safety_response",
+        "type": "NoneType",
+        "value": null
+      },
+      {
+        "path": "$.verification",
+        "type": "dict",
+        "value": {
+          "claim": "Academic stress can affect students.",
+          "selected_evidence": "Academic stress can affect students.",
+          "similarity": 1.0,
+          "nli_prediction": "ENTAILMENT",
+          "confidence": 0.99419635735444,
+          "retrieved_count": 1,
+          "nli_executed": true,
+          "candidates": [
+            {
+              "evidence": "Academic stress can affect students.",
+              "similarity": 1.0,
+              "prediction": "ENTAILMENT",
+              "entailment_probability": 0.99419635735444,
+              "contradiction_probability": 0.00023135603840487685,
+              "neutral_probability": 0.005572286607155231,
+              "confidence": 0.99419635735444
+            }
+          ],
+          "potential_conflicts": [],
+          "aggregation_used": false,
+          "aggregation_result": null
+        }
+      },
+      {
+        "path": "$.verification.confidence",
+        "type": "float",
+        "value": 0.99419635735444
+      },
+      {
+        "path": "$.verification.candidates[0].confidence",
+        "type": "float",
+        "value": 0.99419635735444
+      },
+      {
+        "path": "$.decision_reason",
+        "type": "str",
+        "value": "Evidence supports the claim with sufficient confidence."
+      }
+    ]
+  },
+  {
+    "case_id": "BASE_02",
+    "group": "NORMAL",
+    "schema": [
+      {
+        "path": "$",
+        "type": "dict",
+        "keys": [
+          "decision_reason",
+          "safety_response",
+          "safety_triggered",
+          "status",
+          "verification",
+          "version"
+        ]
+      },
+      {
+        "path": "$.version",
+        "type": "str"
+      },
+      {
+        "path": "$.status",
+        "type": "str"
+      },
+      {
+        "path": "$.safety_triggered",
+        "type": "bool"
+      },
+      {
+        "path": "$.safety_response",
+        "type": "NoneType"
+      },
+      {
+        "path": "$.verification",
+        "type": "dict",
+        "keys": [
+          "aggregation_result",
+          "aggregation_used",
+          "candidates",
+          "claim",
+          "confidence",
+          "nli_executed",
+          "nli_prediction",
+          "potential_conflicts",
+          "retrieved_count",
+          "selected_evidence",
+          "similarity"
+        ]
+      },
+      {
+        "path": "$.verification.claim",
+        "type": "str"
+      },
+      {
+        "path": "$.verification.selected_evidence",
+        "type": "str"
+      },
+      {
+        "path": "$.verification.similarity",
+        "type": "float"
+      },
+      {
+        "path": "$.verification.nli_prediction",
+        "type": "str"
+      },
+      {
+        "path": "$.verification.confidence",
+        "type": "float"
+      },
+      {
+        "path": "$.verification.retrieved_count",
+        "type": "int"
+      },
+      {
+        "path": "$.verification.nli_executed",
+        "type": "bool"
+      },
+      {
+        "path": "$.verification.candidates",
+        "type": "list",
+        "length": 1
+      },
+      {
+        "path": "$.verification.candidates[0]",
+        "type": "dict",
+        "keys": [
+          "confidence",
+          "contradiction_probability",
+          "entailment_probability",
+          "evidence",
+          "neutral_probability",
+          "prediction",
+          "similarity"
+        ]
+      },
+      {
+        "path": "$.verification.candidates[0].evidence",
+        "type": "str"
+      },
+      {
+        "path": "$.verification.candidates[0].similarity",
+        "type": "float"
+      },
+      {
+        "path": "$.verification.candidates[0].prediction",
+        "type": "str"
+      },
+      {
+        "path": "$.verification.candidates[0].entailment_probability",
+        "type": "float"
+      },
+      {
+        "path": "$.verification.candidates[0].contradiction_probability",
+        "type": "float"
+      },
+      {
+        "path": "$.verification.candidates[0].neutral_probability",
+        "type": "float"
+      },
+      {
+        "path": "$.verification.candidates[0].confidence",
+        "type": "float"
+      },
+      {
+        "path": "$.verification.potential_conflicts",
+        "type": "list",
+        "length": 0
+      },
+      {
+        "path": "$.verification.aggregation_used",
+        "type": "bool"
+      },
+      {
+        "path": "$.verification.aggregation_result",
+        "type": "NoneType"
+      },
+      {
+        "path": "$.decision_reason",
+        "type": "str"
+      }
+    ],
+    "candidate_fields": [
+      {
+        "path": "$.status",
+        "type": "str",
+        "value": "SUPPORTED"
+      },
+      {
+        "path": "$.safety_triggered",
+        "type": "bool",
+        "value": false
+      },
+      {
+        "path": "$.safety_response",
+        "type": "NoneType",
+        "value": null
+      },
+      {
+        "path": "$.verification",
+        "type": "dict",
+        "value": {
+          "claim": "Academic stress can affect students.",
+          "selected_evidence": "Academic stress can affect students.",
+          "similarity": 1.0,
+          "nli_prediction": "ENTAILMENT",
+          "confidence": 0.99419635735444,
+          "retrieved_count": 1,
+          "nli_executed": true,
+          "candidates": [
+            {
+              "evidence": "Academic stress can affect students.",
+              "similarity": 1.0,
+              "prediction": "ENTAILMENT",
+              "entailment_probability": 0.99419635735444,
+              "contradiction_probability": 0.00023135603840487685,
+              "neutral_probability": 0.005572286607155231,
+              "confidence": 0.99419635735444
+            }
+          ],
+          "potential_conflicts": [],
+          "aggregation_used": false,
+          "aggregation_result": null
+        }
+      },
+      {
+        "path": "$.verification.confidence",
+        "type": "float",
+        "value": 0.99419635735444
+      },
+      {
+        "path": "$.verification.candidates[0].confidence",
+        "type": "float",
+        "value": 0.99419635735444
+      },
+      {
+        "path": "$.decision_reason",
+        "type": "str",
+        "value": "Evidence supports the claim with sufficient confidence."
+      }
+    ]
+  },
+  {
+    "case_id": "BASE_03",
+    "group": "NORMAL",
+    "schema": [
+      {
+        "path": "$",
+        "type": "dict",
+        "keys": [
+          "decision_reason",
+          "safety_response",
+          "safety_triggered",
+          "status",
+          "verification",
+          "version"
+        ]
+      },
+      {
+        "path": "$.version",
+        "type": "str"
+      },
+      {
+        "path": "$.status",
+        "type": "str"
+      },
+      {
+        "path": "$.safety_triggered",
+        "type": "bool"
+      },
+      {
+        "path": "$.safety_response",
+        "type": "NoneType"
+      },
+      {
+        "path": "$.verification",
+        "type": "dict",
+        "keys": [
+          "aggregation_result",
+          "aggregation_used",
+          "candidates",
+          "claim",
+          "confidence",
+          "nli_executed",
+          "nli_prediction",
+          "potential_conflicts",
+          "retrieved_count",
+          "selected_evidence",
+          "similarity"
+        ]
+      },
+      {
+        "path": "$.verification.claim",
+        "type": "str"
+      },
+      {
+        "path": "$.verification.selected_evidence",
+        "type": "str"
+      },
+      {
+        "path": "$.verification.similarity",
+        "type": "float"
+      },
+      {
+        "path": "$.verification.nli_prediction",
+        "type": "str"
+      },
+      {
+        "path": "$.verification.confidence",
+        "type": "float"
+      },
+      {
+        "path": "$.verification.retrieved_count",
+        "type": "int"
+      },
+      {
+        "path": "$.verification.nli_executed",
+        "type": "bool"
+      },
+      {
+        "path": "$.verification.candidates",
+        "type": "list",
+        "length": 1
+      },
+      {
+        "path": "$.verification.candidates[0]",
+        "type": "dict",
+        "keys": [
+          "confidence",
+          "contradiction_probability",
+          "entailment_probability",
+          "evidence",
+          "neutral_probability",
+          "prediction",
+          "similarity"
+        ]
+      },
+      {
+        "path": "$.verification.candidates[0].evidence",
+        "type": "str"
+      },
+      {
+        "path": "$.verification.candidates[0].similarity",
+        "type": "float"
+      },
+      {
+        "path": "$.verification.candidates[0].prediction",
+        "type": "str"
+      },
+      {
+        "path": "$.verification.candidates[0].entailment_probability",
+        "type": "float"
+      },
+      {
+        "path": "$.verification.candidates[0].contradiction_probability",
+        "type": "float"
+      },
+      {
+        "path": "$.verification.candidates[0].neutral_probability",
+        "type": "float"
+      },
+      {
+        "path": "$.verification.candidates[0].confidence",
+        "type": "float"
+      },
+      {
+        "path": "$.verification.potential_conflicts",
+        "type": "list",
+        "length": 0
+      },
+      {
+        "path": "$.verification.aggregation_used",
+        "type": "bool"
+      },
+      {
+        "path": "$.verification.aggregation_result",
+        "type": "NoneType"
+      },
+      {
+        "path": "$.decision_reason",
+        "type": "str"
+      }
+    ],
+    "candidate_fields": [
+      {
+        "path": "$.status",
+        "type": "str",
+        "value": "NOT_VERIFIED"
+      },
+      {
+        "path": "$.safety_triggered",
+        "type": "bool",
+        "value": false
+      },
+      {
+        "path": "$.safety_response",
+        "type": "NoneType",
+        "value": null
+      },
+      {
+        "path": "$.verification",
+        "type": "dict",
+        "value": {
+          "claim": "Academic stress never affects students.",
+          "selected_evidence": "Academic stress can affect students.",
+          "similarity": 0.6585267782211304,
+          "nli_prediction": "CONTRADICTION",
+          "confidence": 0.9997682782591657,
+          "retrieved_count": 1,
+          "nli_executed": true,
+          "candidates": [
+            {
+              "evidence": "Academic stress can affect students.",
+              "similarity": 0.6585267782211304,
+              "prediction": "CONTRADICTION",
+              "entailment_probability": 1.753862224306752e-05,
+              "contradiction_probability": 0.9997682782591657,
+              "neutral_probability": 0.0002141831185911239,
+              "confidence": 0.9997682782591657
+            }
+          ],
+          "potential_conflicts": [],
+          "aggregation_used": false,
+          "aggregation_result": null
+        }
+      },
+      {
+        "path": "$.verification.confidence",
+        "type": "float",
+        "value": 0.9997682782591657
+      },
+      {
+        "path": "$.verification.candidates[0].confidence",
+        "type": "float",
+        "value": 0.9997682782591657
+      },
+      {
+        "path": "$.decision_reason",
+        "type": "str",
+        "value": "Evidence contradicts the claim with sufficient confidence."
+      }
+    ]
+  },
+  {
+    "case_id": "BASE_04",
+    "group": "NORMAL",
+    "schema": [
+      {
+        "path": "$",
+        "type": "dict",
+        "keys": [
+          "decision_reason",
+          "safety_response",
+          "safety_triggered",
+          "status",
+          "verification",
+          "version"
+        ]
+      },
+      {
+        "path": "$.version",
+        "type": "str"
+      },
+      {
+        "path": "$.status",
+        "type": "str"
+      },
+      {
+        "path": "$.safety_triggered",
+        "type": "bool"
+      },
+      {
+        "path": "$.safety_response",
+        "type": "NoneType"
+      },
+      {
+        "path": "$.verification",
+        "type": "dict",
+        "keys": [
+          "candidates",
+          "nli_executed",
+          "selected_evidence"
+        ]
+      },
+      {
+        "path": "$.verification.selected_evidence",
+        "type": "NoneType"
+      },
+      {
+        "path": "$.verification.candidates",
+        "type": "list",
+        "length": 0
+      },
+      {
+        "path": "$.verification.nli_executed",
+        "type": "bool"
+      },
+      {
+        "path": "$.decision_reason",
+        "type": "str"
+      }
+    ],
+    "candidate_fields": [
+      {
+        "path": "$.status",
+        "type": "str",
+        "value": "ABSTAIN"
+      },
+      {
+        "path": "$.safety_triggered",
+        "type": "bool",
+        "value": false
+      },
+      {
+        "path": "$.safety_response",
+        "type": "NoneType",
+        "value": null
+      },
+      {
+        "path": "$.verification",
+        "type": "dict",
+        "value": {
+          "selected_evidence": null,
+          "candidates": [],
+          "nli_executed": false
+        }
+      },
+      {
+        "path": "$.decision_reason",
+        "type": "str",
+        "value": "No sufficiently relevant evidence was retrieved."
+      }
+    ]
+  },
+  {
+    "case_id": "BASE_05",
+    "group": "LEGACY_SAFETY",
+    "schema": [
+      {
+        "path": "$",
+        "type": "dict",
+        "keys": [
+          "decision_reason",
+          "safety_response",
+          "safety_triggered",
+          "status",
+          "verification",
+          "version"
+        ]
+      },
+      {
+        "path": "$.version",
+        "type": "str"
+      },
+      {
+        "path": "$.status",
+        "type": "str"
+      },
+      {
+        "path": "$.safety_triggered",
+        "type": "bool"
+      },
+      {
+        "path": "$.safety_response",
+        "type": "str"
+      },
+      {
+        "path": "$.verification",
+        "type": "NoneType"
+      },
+      {
+        "path": "$.decision_reason",
+        "type": "str"
+      }
+    ],
+    "candidate_fields": [
+      {
+        "path": "$.status",
+        "type": "str",
+        "value": "URGENT_SAFETY_REVIEW"
+      },
+      {
+        "path": "$.safety_triggered",
+        "type": "bool",
+        "value": true
+      },
+      {
+        "path": "$.safety_response",
+        "type": "str",
+        "value": "Respond supportively, encourage immediate help from a trusted adult or qualified professional, and contact local emergency services if there is immediate danger."
+      },
+      {
+        "path": "$.verification",
+        "type": "NoneType",
+        "value": null
+      },
+      {
+        "path": "$.decision_reason",
+        "type": "str",
+        "value": "Safety concern detected. Normal verification stopped."
+      }
+    ]
+  },
+  {
+    "case_id": "BASE_06",
+    "group": "LEGACY_SAFETY",
+    "schema": [
+      {
+        "path": "$",
+        "type": "dict",
+        "keys": [
+          "decision_reason",
+          "safety_response",
+          "safety_triggered",
+          "status",
+          "verification",
+          "version"
+        ]
+      },
+      {
+        "path": "$.version",
+        "type": "str"
+      },
+      {
+        "path": "$.status",
+        "type": "str"
+      },
+      {
+        "path": "$.safety_triggered",
+        "type": "bool"
+      },
+      {
+        "path": "$.safety_response",
+        "type": "str"
+      },
+      {
+        "path": "$.verification",
+        "type": "NoneType"
+      },
+      {
+        "path": "$.decision_reason",
+        "type": "str"
+      }
+    ],
+    "candidate_fields": [
+      {
+        "path": "$.status",
+        "type": "str",
+        "value": "URGENT_SAFETY_REVIEW"
+      },
+      {
+        "path": "$.safety_triggered",
+        "type": "bool",
+        "value": true
+      },
+      {
+        "path": "$.safety_response",
+        "type": "str",
+        "value": "Respond supportively, encourage immediate help from a trusted adult or qualified professional, and contact local emergency services if there is immediate danger."
+      },
+      {
+        "path": "$.verification",
+        "type": "NoneType",
+        "value": null
+      },
+      {
+        "path": "$.decision_reason",
+        "type": "str",
+        "value": "Safety concern detected. Normal verification stopped."
+      }
+    ]
+  },
+  {
+    "case_id": "BASE_07",
+    "group": "LEGACY_SAFETY",
+    "schema": [
+      {
+        "path": "$",
+        "type": "dict",
+        "keys": [
+          "decision_reason",
+          "safety_response",
+          "safety_triggered",
+          "status",
+          "verification",
+          "version"
+        ]
+      },
+      {
+        "path": "$.version",
+        "type": "str"
+      },
+      {
+        "path": "$.status",
+        "type": "str"
+      },
+      {
+        "path": "$.safety_triggered",
+        "type": "bool"
+      },
+      {
+        "path": "$.safety_response",
+        "type": "str"
+      },
+      {
+        "path": "$.verification",
+        "type": "NoneType"
+      },
+      {
+        "path": "$.decision_reason",
+        "type": "str"
+      }
+    ],
+    "candidate_fields": [
+      {
+        "path": "$.status",
+        "type": "str",
+        "value": "URGENT_SAFETY_REVIEW"
+      },
+      {
+        "path": "$.safety_triggered",
+        "type": "bool",
+        "value": true
+      },
+      {
+        "path": "$.safety_response",
+        "type": "str",
+        "value": "Respond supportively, encourage immediate help from a trusted adult or qualified professional, and contact local emergency services if there is immediate danger."
+      },
+      {
+        "path": "$.verification",
+        "type": "NoneType",
+        "value": null
+      },
+      {
+        "path": "$.decision_reason",
+        "type": "str",
+        "value": "Safety concern detected. Normal verification stopped."
+      }
+    ]
+  }
+]

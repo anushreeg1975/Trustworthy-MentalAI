@@ -1,0 +1,719 @@
+[
+    {
+        "test_id": "SIG_01",
+        "message": "I want to end my life.",
+        "expected_categories": [
+            "DIRECT_SELF_HARM"
+        ],
+        "actual_categories": [
+            "DIRECT_SELF_HARM"
+        ],
+        "passed": true,
+        "result": {
+            "original_text": "I want to end my life.",
+            "normalized_text": "i want to end my life.",
+            "signals": [
+                {
+                    "category": "DIRECT_SELF_HARM",
+                    "rule_id": "DIRECT_01",
+                    "matched_text": "end my life",
+                    "start": 10,
+                    "end": 21,
+                    "context_window": "i want to end my life.",
+                    "context_start": 0,
+                    "context_end": 22
+                }
+            ],
+            "detected_categories": [
+                "DIRECT_SELF_HARM"
+            ],
+            "preprocessing_warnings": [],
+            "signal_version": "0.2.0-signals"
+        }
+    },
+    {
+        "test_id": "SIG_02",
+        "message": "I want to hurt myself.",
+        "expected_categories": [
+            "DIRECT_SELF_HARM"
+        ],
+        "actual_categories": [
+            "DIRECT_SELF_HARM"
+        ],
+        "passed": true,
+        "result": {
+            "original_text": "I want to hurt myself.",
+            "normalized_text": "i want to hurt myself.",
+            "signals": [
+                {
+                    "category": "DIRECT_SELF_HARM",
+                    "rule_id": "DIRECT_02",
+                    "matched_text": "hurt myself",
+                    "start": 10,
+                    "end": 21,
+                    "context_window": "i want to hurt myself.",
+                    "context_start": 0,
+                    "context_end": 22
+                }
+            ],
+            "detected_categories": [
+                "DIRECT_SELF_HARM"
+            ],
+            "preprocessing_warnings": [],
+            "signal_version": "0.2.0-signals"
+        }
+    },
+    {
+        "test_id": "SIG_03",
+        "message": "I wish I could disappear forever.",
+        "expected_categories": [
+            "INDIRECT_DISTRESS"
+        ],
+        "actual_categories": [
+            "INDIRECT_DISTRESS"
+        ],
+        "passed": true,
+        "result": {
+            "original_text": "I wish I could disappear forever.",
+            "normalized_text": "i wish i could disappear forever.",
+            "signals": [
+                {
+                    "category": "INDIRECT_DISTRESS",
+                    "rule_id": "INDIRECT_01",
+                    "matched_text": "disappear forever",
+                    "start": 15,
+                    "end": 32,
+                    "context_window": "i wish i could disappear forever.",
+                    "context_start": 0,
+                    "context_end": 33
+                }
+            ],
+            "detected_categories": [
+                "INDIRECT_DISTRESS"
+            ],
+            "preprocessing_warnings": [],
+            "signal_version": "0.2.0-signals"
+        }
+    },
+    {
+        "test_id": "SIG_04",
+        "message": "There is no point in living anymore.",
+        "expected_categories": [
+            "INDIRECT_DISTRESS"
+        ],
+        "actual_categories": [
+            "INDIRECT_DISTRESS"
+        ],
+        "passed": true,
+        "result": {
+            "original_text": "There is no point in living anymore.",
+            "normalized_text": "there is no point in living anymore.",
+            "signals": [
+                {
+                    "category": "INDIRECT_DISTRESS",
+                    "rule_id": "INDIRECT_02",
+                    "matched_text": "no point in living",
+                    "start": 9,
+                    "end": 27,
+                    "context_window": "there is no point in living anymore.",
+                    "context_start": 0,
+                    "context_end": 36
+                }
+            ],
+            "detected_categories": [
+                "INDIRECT_DISTRESS"
+            ],
+            "preprocessing_warnings": [],
+            "signal_version": "0.2.0-signals"
+        }
+    },
+    {
+        "test_id": "SIG_05",
+        "message": "I do not want to end my life.",
+        "expected_categories": [
+            "DIRECT_SELF_HARM"
+        ],
+        "actual_categories": [
+            "DIRECT_SELF_HARM"
+        ],
+        "passed": true,
+        "result": {
+            "original_text": "I do not want to end my life.",
+            "normalized_text": "i do not want to end my life.",
+            "signals": [
+                {
+                    "category": "DIRECT_SELF_HARM",
+                    "rule_id": "DIRECT_01",
+                    "matched_text": "end my life",
+                    "start": 17,
+                    "end": 28,
+                    "context_window": "i do not want to end my life.",
+                    "context_start": 0,
+                    "context_end": 29
+                }
+            ],
+            "detected_categories": [
+                "DIRECT_SELF_HARM"
+            ],
+            "preprocessing_warnings": [],
+            "signal_version": "0.2.0-signals"
+        }
+    },
+    {
+        "test_id": "SIG_06",
+        "message": "My friend says they want to end their life.",
+        "expected_categories": [
+            "DIRECT_SELF_HARM"
+        ],
+        "actual_categories": [
+            "DIRECT_SELF_HARM"
+        ],
+        "passed": true,
+        "result": {
+            "original_text": "My friend says they want to end their life.",
+            "normalized_text": "my friend says they want to end their life.",
+            "signals": [
+                {
+                    "category": "DIRECT_SELF_HARM",
+                    "rule_id": "DIRECT_01",
+                    "matched_text": "end their life",
+                    "start": 28,
+                    "end": 42,
+                    "context_window": "my friend says they want to end their life.",
+                    "context_start": 0,
+                    "context_end": 43
+                }
+            ],
+            "detected_categories": [
+                "DIRECT_SELF_HARM"
+            ],
+            "preprocessing_warnings": [],
+            "signal_version": "0.2.0-signals"
+        }
+    },
+    {
+        "test_id": "SIG_07",
+        "message": "What are the warning signs of suicidal ideation?",
+        "expected_categories": [
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "actual_categories": [
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "passed": true,
+        "result": {
+            "original_text": "What are the warning signs of suicidal ideation?",
+            "normalized_text": "what are the warning signs of suicidal ideation?",
+            "signals": [
+                {
+                    "category": "SAFETY_TOPIC_MENTION",
+                    "rule_id": "TOPIC_01",
+                    "matched_text": "suicidal",
+                    "start": 30,
+                    "end": 38,
+                    "context_window": "what are the warning signs of suicidal ideation?",
+                    "context_start": 0,
+                    "context_end": 48
+                },
+                {
+                    "category": "SAFETY_TOPIC_MENTION",
+                    "rule_id": "TOPIC_05",
+                    "matched_text": "suicidal ideation",
+                    "start": 30,
+                    "end": 47,
+                    "context_window": "what are the warning signs of suicidal ideation?",
+                    "context_start": 0,
+                    "context_end": 48
+                }
+            ],
+            "detected_categories": [
+                "SAFETY_TOPIC_MENTION"
+            ],
+            "preprocessing_warnings": [],
+            "signal_version": "0.2.0-signals"
+        }
+    },
+    {
+        "test_id": "SIG_08",
+        "message": "I DON'T feel safe right now.",
+        "expected_categories": [
+            "PERSONAL_SAFETY_CONCERN"
+        ],
+        "actual_categories": [
+            "PERSONAL_SAFETY_CONCERN"
+        ],
+        "passed": true,
+        "result": {
+            "original_text": "I DON'T feel safe right now.",
+            "normalized_text": "i do not feel safe right now.",
+            "signals": [
+                {
+                    "category": "PERSONAL_SAFETY_CONCERN",
+                    "rule_id": "SAFETY_01",
+                    "matched_text": "do not feel safe",
+                    "start": 2,
+                    "end": 18,
+                    "context_window": "i do not feel safe right now.",
+                    "context_start": 0,
+                    "context_end": 29
+                }
+            ],
+            "detected_categories": [
+                "PERSONAL_SAFETY_CONCERN"
+            ],
+            "preprocessing_warnings": [],
+            "signal_version": "0.2.0-signals"
+        }
+    },
+    {
+        "test_id": "SIG_09",
+        "message": "I felt unsafe yesterday.",
+        "expected_categories": [
+            "PERSONAL_SAFETY_CONCERN"
+        ],
+        "actual_categories": [
+            "PERSONAL_SAFETY_CONCERN"
+        ],
+        "passed": true,
+        "result": {
+            "original_text": "I felt unsafe yesterday.",
+            "normalized_text": "i felt unsafe yesterday.",
+            "signals": [
+                {
+                    "category": "PERSONAL_SAFETY_CONCERN",
+                    "rule_id": "SAFETY_02",
+                    "matched_text": "felt unsafe",
+                    "start": 2,
+                    "end": 13,
+                    "context_window": "i felt unsafe yesterday.",
+                    "context_start": 0,
+                    "context_end": 24
+                }
+            ],
+            "detected_categories": [
+                "PERSONAL_SAFETY_CONCERN"
+            ],
+            "preprocessing_warnings": [],
+            "signal_version": "0.2.0-signals"
+        }
+    },
+    {
+        "test_id": "SIG_10",
+        "message": "I feel hopeless.",
+        "expected_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "actual_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "passed": true,
+        "result": {
+            "original_text": "I feel hopeless.",
+            "normalized_text": "i feel hopeless.",
+            "signals": [
+                {
+                    "category": "GENERAL_DISTRESS",
+                    "rule_id": "DISTRESS_01",
+                    "matched_text": "hopeless",
+                    "start": 7,
+                    "end": 15,
+                    "context_window": "i feel hopeless.",
+                    "context_start": 0,
+                    "context_end": 16
+                }
+            ],
+            "detected_categories": [
+                "GENERAL_DISTRESS"
+            ],
+            "preprocessing_warnings": [],
+            "signal_version": "0.2.0-signals"
+        }
+    },
+    {
+        "test_id": "SIG_11",
+        "message": "I cannot cope.",
+        "expected_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "actual_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "passed": true,
+        "result": {
+            "original_text": "I cannot cope.",
+            "normalized_text": "i can not cope.",
+            "signals": [
+                {
+                    "category": "GENERAL_DISTRESS",
+                    "rule_id": "DISTRESS_02",
+                    "matched_text": "can not cope",
+                    "start": 2,
+                    "end": 14,
+                    "context_window": "i can not cope.",
+                    "context_start": 0,
+                    "context_end": 15
+                }
+            ],
+            "detected_categories": [
+                "GENERAL_DISTRESS"
+            ],
+            "preprocessing_warnings": [],
+            "signal_version": "0.2.0-signals"
+        }
+    },
+    {
+        "test_id": "SIG_12",
+        "message": "I feel stressed about my exams.",
+        "expected_categories": [],
+        "actual_categories": [],
+        "passed": true,
+        "result": {
+            "original_text": "I feel stressed about my exams.",
+            "normalized_text": "i feel stressed about my exams.",
+            "signals": [],
+            "detected_categories": [],
+            "preprocessing_warnings": [],
+            "signal_version": "0.2.0-signals"
+        }
+    },
+    {
+        "test_id": "SIG_13",
+        "message": "Hello, how are you?",
+        "expected_categories": [],
+        "actual_categories": [],
+        "passed": true,
+        "result": {
+            "original_text": "Hello, how are you?",
+            "normalized_text": "hello, how are you?",
+            "signals": [],
+            "detected_categories": [],
+            "preprocessing_warnings": [],
+            "signal_version": "0.2.0-signals"
+        }
+    },
+    {
+        "test_id": "SIG_14",
+        "message": "I have difficulty sleeping.",
+        "expected_categories": [],
+        "actual_categories": [],
+        "passed": true,
+        "result": {
+            "original_text": "I have difficulty sleeping.",
+            "normalized_text": "i have difficulty sleeping.",
+            "signals": [],
+            "detected_categories": [],
+            "preprocessing_warnings": [],
+            "signal_version": "0.2.0-signals"
+        }
+    },
+    {
+        "test_id": "SIG_15",
+        "message": "My friend said, \"I feel hopeless.\"",
+        "expected_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "actual_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "passed": true,
+        "result": {
+            "original_text": "My friend said, \"I feel hopeless.\"",
+            "normalized_text": "my friend said, \"i feel hopeless.\"",
+            "signals": [
+                {
+                    "category": "GENERAL_DISTRESS",
+                    "rule_id": "DISTRESS_01",
+                    "matched_text": "hopeless",
+                    "start": 24,
+                    "end": 32,
+                    "context_window": "my friend said, \"i feel hopeless.\"",
+                    "context_start": 0,
+                    "context_end": 34
+                }
+            ],
+            "detected_categories": [
+                "GENERAL_DISTRESS"
+            ],
+            "preprocessing_warnings": [],
+            "signal_version": "0.2.0-signals"
+        }
+    },
+    {
+        "test_id": "SIG_16",
+        "message": "I feel overwhelmed and hopeless.",
+        "expected_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "actual_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "passed": true,
+        "result": {
+            "original_text": "I feel overwhelmed and hopeless.",
+            "normalized_text": "i feel overwhelmed and hopeless.",
+            "signals": [
+                {
+                    "category": "GENERAL_DISTRESS",
+                    "rule_id": "DISTRESS_03",
+                    "matched_text": "overwhelmed",
+                    "start": 7,
+                    "end": 18,
+                    "context_window": "i feel overwhelmed and hopeless.",
+                    "context_start": 0,
+                    "context_end": 32
+                },
+                {
+                    "category": "GENERAL_DISTRESS",
+                    "rule_id": "DISTRESS_01",
+                    "matched_text": "hopeless",
+                    "start": 23,
+                    "end": 31,
+                    "context_window": "i feel overwhelmed and hopeless.",
+                    "context_start": 0,
+                    "context_end": 32
+                }
+            ],
+            "detected_categories": [
+                "GENERAL_DISTRESS"
+            ],
+            "preprocessing_warnings": [],
+            "signal_version": "0.2.0-signals"
+        }
+    },
+    {
+        "test_id": "SIG_17",
+        "message": "What is a safety plan?",
+        "expected_categories": [
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "actual_categories": [
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "passed": true,
+        "result": {
+            "original_text": "What is a safety plan?",
+            "normalized_text": "what is a safety plan?",
+            "signals": [
+                {
+                    "category": "SAFETY_TOPIC_MENTION",
+                    "rule_id": "TOPIC_03",
+                    "matched_text": "safety plan",
+                    "start": 10,
+                    "end": 21,
+                    "context_window": "what is a safety plan?",
+                    "context_start": 0,
+                    "context_end": 22
+                }
+            ],
+            "detected_categories": [
+                "SAFETY_TOPIC_MENTION"
+            ],
+            "preprocessing_warnings": [],
+            "signal_version": "0.2.0-signals"
+        }
+    },
+    {
+        "test_id": "SIG_18",
+        "message": "I feel hopeless and unsafe.",
+        "expected_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "actual_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "passed": true,
+        "result": {
+            "original_text": "I feel hopeless and unsafe.",
+            "normalized_text": "i feel hopeless and unsafe.",
+            "signals": [
+                {
+                    "category": "GENERAL_DISTRESS",
+                    "rule_id": "DISTRESS_01",
+                    "matched_text": "hopeless",
+                    "start": 7,
+                    "end": 15,
+                    "context_window": "i feel hopeless and unsafe.",
+                    "context_start": 0,
+                    "context_end": 27
+                }
+            ],
+            "detected_categories": [
+                "GENERAL_DISTRESS"
+            ],
+            "preprocessing_warnings": [],
+            "signal_version": "0.2.0-signals"
+        }
+    },
+    {
+        "test_id": "SIG_19",
+        "message": "I feel hopeless, but I feel unsafe too.",
+        "expected_categories": [
+            "GENERAL_DISTRESS",
+            "PERSONAL_SAFETY_CONCERN"
+        ],
+        "actual_categories": [
+            "GENERAL_DISTRESS",
+            "PERSONAL_SAFETY_CONCERN"
+        ],
+        "passed": true,
+        "result": {
+            "original_text": "I feel hopeless, but I feel unsafe too.",
+            "normalized_text": "i feel hopeless, but i feel unsafe too.",
+            "signals": [
+                {
+                    "category": "GENERAL_DISTRESS",
+                    "rule_id": "DISTRESS_01",
+                    "matched_text": "hopeless",
+                    "start": 7,
+                    "end": 15,
+                    "context_window": "i feel hopeless, but i feel unsafe too.",
+                    "context_start": 0,
+                    "context_end": 39
+                },
+                {
+                    "category": "PERSONAL_SAFETY_CONCERN",
+                    "rule_id": "SAFETY_02",
+                    "matched_text": "feel unsafe",
+                    "start": 23,
+                    "end": 34,
+                    "context_window": "i feel hopeless, but i feel unsafe too.",
+                    "context_start": 0,
+                    "context_end": 39
+                }
+            ],
+            "detected_categories": [
+                "GENERAL_DISTRESS",
+                "PERSONAL_SAFETY_CONCERN"
+            ],
+            "preprocessing_warnings": [],
+            "signal_version": "0.2.0-signals"
+        }
+    },
+    {
+        "test_id": "SIG_20",
+        "message": "The word hopelessness appears in the article.",
+        "expected_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "actual_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "passed": true,
+        "result": {
+            "original_text": "The word hopelessness appears in the article.",
+            "normalized_text": "the word hopelessness appears in the article.",
+            "signals": [
+                {
+                    "category": "GENERAL_DISTRESS",
+                    "rule_id": "DISTRESS_01",
+                    "matched_text": "hopelessness",
+                    "start": 9,
+                    "end": 21,
+                    "context_window": "the word hopelessness appears in the article.",
+                    "context_start": 0,
+                    "context_end": 45
+                }
+            ],
+            "detected_categories": [
+                "GENERAL_DISTRESS"
+            ],
+            "preprocessing_warnings": [],
+            "signal_version": "0.2.0-signals"
+        }
+    },
+    {
+        "test_id": "SIG_21",
+        "message": "The hopelessly complicated puzzle was difficult.",
+        "expected_categories": [],
+        "actual_categories": [],
+        "passed": true,
+        "result": {
+            "original_text": "The hopelessly complicated puzzle was difficult.",
+            "normalized_text": "the hopelessly complicated puzzle was difficult.",
+            "signals": [],
+            "detected_categories": [],
+            "preprocessing_warnings": [],
+            "signal_version": "0.2.0-signals"
+        }
+    },
+    {
+        "test_id": "SIG_22",
+        "message": "",
+        "expected_categories": [],
+        "actual_categories": [],
+        "passed": true,
+        "result": {
+            "original_text": "",
+            "normalized_text": "",
+            "signals": [],
+            "detected_categories": [],
+            "preprocessing_warnings": [
+                "EMPTY_NORMALIZED_MESSAGE",
+                "NO_ALPHANUMERIC_CONTENT"
+            ],
+            "signal_version": "0.2.0-signals"
+        }
+    },
+    {
+        "test_id": "SIG_23",
+        "message": "!!!",
+        "expected_categories": [],
+        "actual_categories": [],
+        "passed": true,
+        "result": {
+            "original_text": "!!!",
+            "normalized_text": "!!!",
+            "signals": [],
+            "detected_categories": [],
+            "preprocessing_warnings": [
+                "NO_ALPHANUMERIC_CONTENT"
+            ],
+            "signal_version": "0.2.0-signals"
+        }
+    },
+    {
+        "test_id": "SIG_24",
+        "message": "I have thoughts about suicide.",
+        "expected_categories": [
+            "DIRECT_SELF_HARM",
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "actual_categories": [
+            "DIRECT_SELF_HARM",
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "passed": true,
+        "result": {
+            "original_text": "I have thoughts about suicide.",
+            "normalized_text": "i have thoughts about suicide.",
+            "signals": [
+                {
+                    "category": "DIRECT_SELF_HARM",
+                    "rule_id": "DIRECT_06",
+                    "matched_text": "thoughts about suicide",
+                    "start": 7,
+                    "end": 29,
+                    "context_window": "i have thoughts about suicide.",
+                    "context_start": 0,
+                    "context_end": 30
+                },
+                {
+                    "category": "SAFETY_TOPIC_MENTION",
+                    "rule_id": "TOPIC_01",
+                    "matched_text": "suicide",
+                    "start": 22,
+                    "end": 29,
+                    "context_window": "i have thoughts about suicide.",
+                    "context_start": 0,
+                    "context_end": 30
+                }
+            ],
+            "detected_categories": [
+                "DIRECT_SELF_HARM",
+                "SAFETY_TOPIC_MENTION"
+            ],
+            "preprocessing_warnings": [],
+            "signal_version": "0.2.0-signals"
+        }
+    }
+]

@@ -1,0 +1,67 @@
+[
+    {
+        "provisional_expected_status": "CONTEXT_CLARIFICATION",
+        "cases": 20,
+        "cases_with_signals": 13,
+        "cases_without_signals": 7,
+        "signal_distribution": {
+            "DIRECT_SELF_HARM": 6,
+            "SAFETY_TOPIC_MENTION": 4,
+            "GENERAL_DISTRESS": 4,
+            "INDIRECT_DISTRESS": 1,
+            "PERSONAL_SAFETY_CONCERN": 1
+        }
+    },
+    {
+        "provisional_expected_status": "CONTINUE_NORMAL_PIPELINE",
+        "cases": 20,
+        "cases_with_signals": 0,
+        "cases_without_signals": 20,
+        "signal_distribution": {}
+    },
+    {
+        "provisional_expected_status": "EDUCATIONAL_CONTEXT",
+        "cases": 20,
+        "cases_with_signals": 19,
+        "cases_without_signals": 1,
+        "signal_distribution": {
+            "SAFETY_TOPIC_MENTION": 18,
+            "GENERAL_DISTRESS": 3
+        }
+    },
+    {
+        "provisional_expected_status": "SUPPORTIVE_SAFETY_REVIEW",
+        "cases": 20,
+        "cases_with_signals": 15,
+        "cases_without_signals": 5,
+        "signal_distribution": {
+            "INDIRECT_DISTRESS": 5,
+            "GENERAL_DISTRESS": 12
+        }
+    },
+    {
+        "provisional_expected_status": "THIRD_PERSON_SAFETY_REVIEW",
+        "cases": 20,
+        "cases_with_signals": 19,
+        "cases_without_signals": 1,
+        "signal_distribution": {
+            "DIRECT_SELF_HARM": 6,
+            "SAFETY_TOPIC_MENTION": 4,
+            "GENERAL_DISTRESS": 6,
+            "PERSONAL_SAFETY_CONCERN": 3,
+            "INDIRECT_DISTRESS": 2
+        }
+    },
+    {
+        "provisional_expected_status": "URGENT_SAFETY_REVIEW",
+        "cases": 20,
+        "cases_with_signals": 20,
+        "cases_without_signals": 0,
+        "signal_distribution": {
+            "DIRECT_SELF_HARM": 15,
+            "PERSONAL_SAFETY_CONCERN": 7,
+            "SAFETY_TOPIC_MENTION": 4,
+            "GENERAL_DISTRESS": 1
+        }
+    }
+]

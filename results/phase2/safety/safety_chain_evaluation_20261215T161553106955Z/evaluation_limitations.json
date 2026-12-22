@@ -1,0 +1,11 @@
+[
+    "Raw-message tests reuse previously designed examples.",
+    "Expected routing labels remain provisional.",
+    "Actual upstream processing replaces manually supplied test contexts.",
+    "Some manual contexts represented assumptions not recoverable from the raw message alone.",
+    "Manual-to-actual differences are interface and behavioral differences, not automatically source code regressions.",
+    "Failure localization classifications are diagnostic candidates rather than proven causal explanations.",
+    "No independent annotation or generalization evaluation has been completed.",
+    "No evidence verification model was executed.",
+    "No clinical validation or deployment approval."
+]

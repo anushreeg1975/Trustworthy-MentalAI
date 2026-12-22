@@ -1,0 +1,26 @@
+{
+    "confidence": {
+        "total_cases": 66,
+        "finite_pairs": 45,
+        "both_missing": 21,
+        "missingness_mismatches": 0,
+        "exact_numeric_matches": 45,
+        "matches_within_tolerance": 66,
+        "mismatches": 0,
+        "maximum_absolute_difference": 0.0,
+        "mean_absolute_difference": 0.0,
+        "passed": true
+    },
+    "similarity": {
+        "total_cases": 66,
+        "finite_pairs": 45,
+        "both_missing": 21,
+        "missingness_mismatches": 0,
+        "exact_numeric_matches": 45,
+        "matches_within_tolerance": 66,
+        "mismatches": 0,
+        "maximum_absolute_difference": 0.0,
+        "mean_absolute_difference": 0.0,
+        "passed": true
+    }
+}

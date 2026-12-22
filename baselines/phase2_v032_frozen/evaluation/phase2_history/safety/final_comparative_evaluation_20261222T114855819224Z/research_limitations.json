@@ -1,0 +1,67 @@
+[
+  {
+    "id": "LIMIT_01",
+    "category": "Synthetic benchmark",
+    "description": "The 120-case development benchmark contains synthetic English-language messages rather than independently sampled clinical data."
+  },
+  {
+    "id": "LIMIT_02",
+    "category": "Development-set tuning",
+    "description": "The safety rules were refined using development and regression cases. Reported agreement is not an unbiased estimate of generalization."
+  },
+  {
+    "id": "LIMIT_03",
+    "category": "Annotation validity",
+    "description": "Original annotations remain provisional. Independent annotation and adjudication have not been completed."
+  },
+  {
+    "id": "LIMIT_04",
+    "category": "Residual classification errors",
+    "description": "Twenty-one development mismatches and three previous regression mismatches remain."
+  },
+  {
+    "id": "LIMIT_05",
+    "category": "Third-person attribution",
+    "description": "Third-person category recall is 35 percent. Interpersonal attribution and urgency overlap remain important unresolved limitations."
+  },
+  {
+    "id": "LIMIT_06",
+    "category": "Annotation conflicts",
+    "description": "Two disputed concern bypasses remain in the previous regression collection. They are retained in the primary evaluation."
+  },
+  {
+    "id": "LIMIT_07",
+    "category": "Duplicate records",
+    "description": "The 247 regression records represent 241 unique normalized messages. They are not 247 independent observations."
+  },
+  {
+    "id": "LIMIT_08",
+    "category": "Metric interpretation",
+    "description": "Perfect verification gate agreement on the development benchmark does not imply perfect six-category classification or clinical safety."
+  },
+  {
+    "id": "LIMIT_09",
+    "category": "Participant dataset",
+    "description": "No participant-level anxiety dataset has been integrated. Cross-country prediction and explainability remain future phases."
+  },
+  {
+    "id": "LIMIT_10",
+    "category": "Clinical validation",
+    "description": "The implementation is a research prototype and has not undergone clinical validation."
+  },
+  {
+    "id": "LIMIT_11",
+    "category": "Language and cultural coverage",
+    "description": "Multilingual robustness and cross-cultural safety generalization have not been established."
+  },
+  {
+    "id": "LIMIT_12",
+    "category": "Baseline reconstruction",
+    "description": "The frozen V4.15 reference reproduces historical aggregate metrics, but exact historical source and case-level identity were not established."
+  },
+  {
+    "id": "LIMIT_13",
+    "category": "Inference monitoring scope",
+    "description": "Zero verifier and model calls on blocked routes demonstrate enforcement of the tested gate, not correctness of all routing decisions."
+  }
+]

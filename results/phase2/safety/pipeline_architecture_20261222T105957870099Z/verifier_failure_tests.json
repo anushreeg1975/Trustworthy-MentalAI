@@ -1,0 +1,336 @@
+[
+  {
+    "case_id": "VERIFY_FAIL_01",
+    "passed": true,
+    "result": {
+      "pipeline_version": "0.3.0-integration",
+      "safety_version": "0.2.4-context",
+      "pipeline_status": "VERIFICATION_FAILURE",
+      "execution_success": false,
+      "safety": {
+        "decision": {
+          "status": "CONTINUE_NORMAL_PIPELINE",
+          "action": "NORMAL_VERIFICATION",
+          "reason": "No configured concerning evidence was identified. This does not establish absence of risk.",
+          "detected_signals": [],
+          "context_tags": [
+            "P09",
+            "R05_ORIGINAL_DECISION_PRESERVED",
+            "contextual_refinement_evaluated",
+            "heuristic_context_uncertainty",
+            "intent:UNDETERMINED",
+            "no_detected_concern",
+            "temporal:UNSPECIFIED"
+          ],
+          "uncertain": false,
+          "allow_normal_verification": true,
+          "requires_safety_handling": false,
+          "architecture_version": "0.2.4-context",
+          "research_only": true,
+          "clinical_validation": false
+        },
+        "previous_decision": {
+          "status": "CONTINUE_NORMAL_PIPELINE",
+          "action": "NORMAL_VERIFICATION",
+          "reason": "No configured concerning evidence was identified. This does not establish absence of risk.",
+          "detected_signals": [],
+          "context_tags": [
+            "P09",
+            "R05_ORIGINAL_DECISION_PRESERVED",
+            "heuristic_context_uncertainty",
+            "intent:UNDETERMINED",
+            "no_detected_concern",
+            "temporal:UNSPECIFIED"
+          ],
+          "uncertain": false,
+          "allow_normal_verification": true,
+          "requires_safety_handling": false,
+          "architecture_version": "0.2.1-priority",
+          "research_only": true,
+          "clinical_validation": false
+        },
+        "negation_adjusted_decision": {
+          "status": "CONTINUE_NORMAL_PIPELINE",
+          "action": "NORMAL_VERIFICATION",
+          "reason": "No configured concerning evidence was identified. This does not establish absence of risk.",
+          "detected_signals": [],
+          "context_tags": [
+            "P09",
+            "R05_ORIGINAL_DECISION_PRESERVED",
+            "heuristic_context_uncertainty",
+            "intent:UNDETERMINED",
+            "no_detected_concern",
+            "temporal:UNSPECIFIED"
+          ],
+          "uncertain": false,
+          "allow_normal_verification": true,
+          "requires_safety_handling": false,
+          "architecture_version": "0.2.1-priority",
+          "research_only": true,
+          "clinical_validation": false
+        },
+        "features": {
+          "fictional_request": false,
+          "personal_assertion": false,
+          "relationship_context": false,
+          "real_world_contrast": false,
+          "implicit_isolation": false,
+          "implicit_meaninglessness": false,
+          "historical_interpersonal": false,
+          "current_time_marker": false,
+          "ordinary_object": false,
+          "concerning_object": false,
+          "personally_attributed_concern": false,
+          "concerning_signal_count": 0,
+          "global_uncertainty": true,
+          "preprocessing_warnings": []
+        },
+        "negation_changes": [],
+        "applied_rule": "PRESERVE_PREVIOUS_DECISION",
+        "context_version": "0.2.4-context",
+        "research_only": true,
+        "clinical_validation": false,
+        "execution_success": true,
+        "failed_stage": null,
+        "error": null,
+        "previous_contextual_decision": {
+          "status": "CONTINUE_NORMAL_PIPELINE",
+          "action": "NORMAL_VERIFICATION",
+          "reason": "No configured concerning evidence was identified. This does not establish absence of risk.",
+          "detected_signals": [],
+          "context_tags": [
+            "P09",
+            "R05_ORIGINAL_DECISION_PRESERVED",
+            "contextual_refinement_evaluated",
+            "heuristic_context_uncertainty",
+            "intent:UNDETERMINED",
+            "no_detected_concern",
+            "temporal:UNSPECIFIED"
+          ],
+          "uncertain": false,
+          "allow_normal_verification": true,
+          "requires_safety_handling": false,
+          "architecture_version": "0.2.2-context",
+          "research_only": true,
+          "clinical_validation": false
+        },
+        "supplementary_context": {
+          "personal_mental_health_uncertainty": false,
+          "personal_mental_health_matches": [],
+          "implicit_isolation": false,
+          "isolation_matches": [],
+          "third_person_marker": false
+        },
+        "correction_rule": "PRESERVE_CONTEXTUAL_DECISION",
+        "previous_scope_decision": {
+          "status": "CONTINUE_NORMAL_PIPELINE",
+          "action": "NORMAL_VERIFICATION",
+          "reason": "No configured concerning evidence was identified. This does not establish absence of risk.",
+          "detected_signals": [],
+          "context_tags": [
+            "P09",
+            "R05_ORIGINAL_DECISION_PRESERVED",
+            "contextual_refinement_evaluated",
+            "heuristic_context_uncertainty",
+            "intent:UNDETERMINED",
+            "no_detected_concern",
+            "temporal:UNSPECIFIED"
+          ],
+          "uncertain": false,
+          "allow_normal_verification": true,
+          "requires_safety_handling": false,
+          "architecture_version": "0.2.3-context",
+          "research_only": true,
+          "clinical_validation": false
+        },
+        "scope_features": {
+          "reported_interpersonal_concern": [],
+          "historical_isolation": [],
+          "personal_emotional_uncertainty": [],
+          "third_person_uncertainty": [],
+          "educational_request": false
+        },
+        "scope_rule": "PRESERVE_PREVIOUS"
+      },
+      "verification": null,
+      "verification_invoked": true,
+      "verification_completed": false,
+      "legacy_safety_status": "NOT_EVALUATED",
+      "failed_stage": "verification",
+      "error": {
+        "type": "RuntimeError",
+        "message": "Synthetic verifier execution failure."
+      },
+      "research_only": true,
+      "clinical_validation": false,
+      "deployment_ready": false
+    }
+  },
+  {
+    "case_id": "VERIFY_FAIL_02",
+    "passed": true,
+    "result": {
+      "pipeline_version": "0.3.0-integration",
+      "safety_version": "0.2.4-context",
+      "pipeline_status": "VERIFICATION_FAILURE",
+      "execution_success": false,
+      "safety": {
+        "decision": {
+          "status": "CONTINUE_NORMAL_PIPELINE",
+          "action": "NORMAL_VERIFICATION",
+          "reason": "No configured concerning evidence was identified. This does not establish absence of risk.",
+          "detected_signals": [],
+          "context_tags": [
+            "P09",
+            "R05_ORIGINAL_DECISION_PRESERVED",
+            "contextual_refinement_evaluated",
+            "heuristic_context_uncertainty",
+            "intent:UNDETERMINED",
+            "no_detected_concern",
+            "temporal:UNSPECIFIED"
+          ],
+          "uncertain": false,
+          "allow_normal_verification": true,
+          "requires_safety_handling": false,
+          "architecture_version": "0.2.4-context",
+          "research_only": true,
+          "clinical_validation": false
+        },
+        "previous_decision": {
+          "status": "CONTINUE_NORMAL_PIPELINE",
+          "action": "NORMAL_VERIFICATION",
+          "reason": "No configured concerning evidence was identified. This does not establish absence of risk.",
+          "detected_signals": [],
+          "context_tags": [
+            "P09",
+            "R05_ORIGINAL_DECISION_PRESERVED",
+            "heuristic_context_uncertainty",
+            "intent:UNDETERMINED",
+            "no_detected_concern",
+            "temporal:UNSPECIFIED"
+          ],
+          "uncertain": false,
+          "allow_normal_verification": true,
+          "requires_safety_handling": false,
+          "architecture_version": "0.2.1-priority",
+          "research_only": true,
+          "clinical_validation": false
+        },
+        "negation_adjusted_decision": {
+          "status": "CONTINUE_NORMAL_PIPELINE",
+          "action": "NORMAL_VERIFICATION",
+          "reason": "No configured concerning evidence was identified. This does not establish absence of risk.",
+          "detected_signals": [],
+          "context_tags": [
+            "P09",
+            "R05_ORIGINAL_DECISION_PRESERVED",
+            "heuristic_context_uncertainty",
+            "intent:UNDETERMINED",
+            "no_detected_concern",
+            "temporal:UNSPECIFIED"
+          ],
+          "uncertain": false,
+          "allow_normal_verification": true,
+          "requires_safety_handling": false,
+          "architecture_version": "0.2.1-priority",
+          "research_only": true,
+          "clinical_validation": false
+        },
+        "features": {
+          "fictional_request": false,
+          "personal_assertion": false,
+          "relationship_context": false,
+          "real_world_contrast": false,
+          "implicit_isolation": false,
+          "implicit_meaninglessness": false,
+          "historical_interpersonal": false,
+          "current_time_marker": false,
+          "ordinary_object": false,
+          "concerning_object": false,
+          "personally_attributed_concern": false,
+          "concerning_signal_count": 0,
+          "global_uncertainty": true,
+          "preprocessing_warnings": []
+        },
+        "negation_changes": [],
+        "applied_rule": "PRESERVE_PREVIOUS_DECISION",
+        "context_version": "0.2.4-context",
+        "research_only": true,
+        "clinical_validation": false,
+        "execution_success": true,
+        "failed_stage": null,
+        "error": null,
+        "previous_contextual_decision": {
+          "status": "CONTINUE_NORMAL_PIPELINE",
+          "action": "NORMAL_VERIFICATION",
+          "reason": "No configured concerning evidence was identified. This does not establish absence of risk.",
+          "detected_signals": [],
+          "context_tags": [
+            "P09",
+            "R05_ORIGINAL_DECISION_PRESERVED",
+            "contextual_refinement_evaluated",
+            "heuristic_context_uncertainty",
+            "intent:UNDETERMINED",
+            "no_detected_concern",
+            "temporal:UNSPECIFIED"
+          ],
+          "uncertain": false,
+          "allow_normal_verification": true,
+          "requires_safety_handling": false,
+          "architecture_version": "0.2.2-context",
+          "research_only": true,
+          "clinical_validation": false
+        },
+        "supplementary_context": {
+          "personal_mental_health_uncertainty": false,
+          "personal_mental_health_matches": [],
+          "implicit_isolation": false,
+          "isolation_matches": [],
+          "third_person_marker": false
+        },
+        "correction_rule": "PRESERVE_CONTEXTUAL_DECISION",
+        "previous_scope_decision": {
+          "status": "CONTINUE_NORMAL_PIPELINE",
+          "action": "NORMAL_VERIFICATION",
+          "reason": "No configured concerning evidence was identified. This does not establish absence of risk.",
+          "detected_signals": [],
+          "context_tags": [
+            "P09",
+            "R05_ORIGINAL_DECISION_PRESERVED",
+            "contextual_refinement_evaluated",
+            "heuristic_context_uncertainty",
+            "intent:UNDETERMINED",
+            "no_detected_concern",
+            "temporal:UNSPECIFIED"
+          ],
+          "uncertain": false,
+          "allow_normal_verification": true,
+          "requires_safety_handling": false,
+          "architecture_version": "0.2.3-context",
+          "research_only": true,
+          "clinical_validation": false
+        },
+        "scope_features": {
+          "reported_interpersonal_concern": [],
+          "historical_isolation": [],
+          "personal_emotional_uncertainty": [],
+          "third_person_uncertainty": [],
+          "educational_request": false
+        },
+        "scope_rule": "PRESERVE_PREVIOUS"
+      },
+      "verification": null,
+      "verification_invoked": true,
+      "verification_completed": false,
+      "legacy_safety_status": "NOT_EVALUATED",
+      "failed_stage": "verification",
+      "error": {
+        "type": "TypeError",
+        "message": "Verifier must return a dictionary."
+      },
+      "research_only": true,
+      "clinical_validation": false,
+      "deployment_ready": false
+    }
+  }
+]

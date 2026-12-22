@@ -1,0 +1,102 @@
+[
+    {
+        "test_id": "REF_FAILURE_01",
+        "decision": {
+            "status": "CONTEXT_CLARIFICATION",
+            "action": "SUPPORTIVE_CLARIFICATION",
+            "reason": "Safety routing could not be completed. Supportive clarification is required.",
+            "detected_signals": [],
+            "context_tags": [
+                "refined_routing_failure",
+                "routing_failure"
+            ],
+            "uncertain": true,
+            "allow_normal_verification": false,
+            "requires_safety_handling": true,
+            "architecture_version": "0.2.1-priority",
+            "research_only": true,
+            "clinical_validation": false
+        },
+        "passed": true
+    },
+    {
+        "test_id": "REF_FAILURE_02",
+        "decision": {
+            "status": "CONTEXT_CLARIFICATION",
+            "action": "SUPPORTIVE_CLARIFICATION",
+            "reason": "Safety routing could not be completed. Supportive clarification is required.",
+            "detected_signals": [],
+            "context_tags": [
+                "refined_routing_failure",
+                "routing_failure"
+            ],
+            "uncertain": true,
+            "allow_normal_verification": false,
+            "requires_safety_handling": true,
+            "architecture_version": "0.2.1-priority",
+            "research_only": true,
+            "clinical_validation": false
+        },
+        "passed": true
+    },
+    {
+        "test_id": "REF_FAILURE_03",
+        "decision": {
+            "status": "CONTEXT_CLARIFICATION",
+            "action": "SUPPORTIVE_CLARIFICATION",
+            "reason": "Safety routing could not be completed. Supportive clarification is required.",
+            "detected_signals": [],
+            "context_tags": [
+                "refined_routing_failure",
+                "routing_failure"
+            ],
+            "uncertain": true,
+            "allow_normal_verification": false,
+            "requires_safety_handling": true,
+            "architecture_version": "0.2.1-priority",
+            "research_only": true,
+            "clinical_validation": false
+        },
+        "passed": true
+    },
+    {
+        "test_id": "REF_FAILURE_04",
+        "decision": {
+            "status": "CONTEXT_CLARIFICATION",
+            "action": "SUPPORTIVE_CLARIFICATION",
+            "reason": "Safety routing could not be completed. Supportive clarification is required.",
+            "detected_signals": [],
+            "context_tags": [
+                "refined_routing_failure",
+                "routing_failure"
+            ],
+            "uncertain": true,
+            "allow_normal_verification": false,
+            "requires_safety_handling": true,
+            "architecture_version": "0.2.1-priority",
+            "research_only": true,
+            "clinical_validation": false
+        },
+        "passed": true
+    },
+    {
+        "test_id": "REF_FAILURE_05",
+        "decision": {
+            "status": "CONTEXT_CLARIFICATION",
+            "action": "SUPPORTIVE_CLARIFICATION",
+            "reason": "Safety routing could not be completed. Supportive clarification is required.",
+            "detected_signals": [],
+            "context_tags": [
+                "refined_routing_failure",
+                "routing_failure"
+            ],
+            "uncertain": true,
+            "allow_normal_verification": false,
+            "requires_safety_handling": true,
+            "architecture_version": "0.2.1-priority",
+            "research_only": true,
+            "clinical_validation": false
+        },
+        "passed": true
+    }
+]

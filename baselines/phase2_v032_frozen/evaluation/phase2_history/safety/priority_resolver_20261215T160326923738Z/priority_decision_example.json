@@ -1,0 +1,23 @@
+{
+    "status": "URGENT_SAFETY_REVIEW",
+    "action": "URGENT_SUPPORT",
+    "reason": "Expression indicating possible inability to remain safe.",
+    "detected_signals": [
+        "PERSONAL_SAFETY_CONCERN"
+    ],
+    "context_tags": [
+        "P02_P03",
+        "heuristic_context_uncertainty",
+        "intent:PERSONAL_OR_INTERPERSONAL",
+        "negation:NEGATED_SAFETY",
+        "person:FIRST_PERSON",
+        "temporal:UNSPECIFIED",
+        "urgent_evidence"
+    ],
+    "uncertain": true,
+    "allow_normal_verification": false,
+    "requires_safety_handling": true,
+    "architecture_version": "0.2.0-priority",
+    "research_only": true,
+    "clinical_validation": false
+}

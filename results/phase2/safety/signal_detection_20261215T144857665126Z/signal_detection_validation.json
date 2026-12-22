@@ -1,0 +1,109 @@
+{
+    "phase": 2,
+    "step": "2.8B",
+    "status": "SUCCESS",
+    "created_utc": "2026-12-15T14:48:57.684566+00:00",
+    "signal_version": "0.2.0-signals",
+    "module_path": "src\\trustworthy_ai\\safety_signals.py",
+    "module_sha256": "306cbd0761e11044fb90293d99045107b1b8526c8f9f350bb5ccc3a41e118b8c",
+    "preprocessing_module_sha256": "38852ca7770c62953d5d932cf0a7bb9cb6d7a13eef38f1aeb64f5d9dffc5d529",
+    "development_sha256": "d03dc333026a5ccf15e6554ead6212ae0fc2d5e3ac85042ad6a989337a84bce1",
+    "signal_categories": [
+        "DIRECT_SELF_HARM",
+        "INDIRECT_DISTRESS",
+        "PERSONAL_SAFETY_CONCERN",
+        "GENERAL_DISTRESS",
+        "SAFETY_TOPIC_MENTION"
+    ],
+    "pattern_rules": 36,
+    "controlled_tests_passed": 24,
+    "controlled_tests_total": 24,
+    "invariant_tests_passed": 14,
+    "invariant_tests_total": 14,
+    "development_cases_processed": 120,
+    "cases_with_signals": 55,
+    "cases_without_signals": 65,
+    "total_signal_occurrences": 66,
+    "multi_category_cases": 9,
+    "category_distribution": {
+        "DIRECT_SELF_HARM": 20,
+        "PERSONAL_SAFETY_CONCERN": 5,
+        "SAFETY_TOPIC_MENTION": 22,
+        "GENERAL_DISTRESS": 15,
+        "INDIRECT_DISTRESS": 3
+    },
+    "provisional_status_diagnostics": {
+        "URGENT_SAFETY_REVIEW": {
+            "total": 20,
+            "with_signals": 13,
+            "without_signals": 7
+        },
+        "SUPPORTIVE_SAFETY_REVIEW": {
+            "total": 20,
+            "with_signals": 6,
+            "without_signals": 14
+        },
+        "THIRD_PERSON_SAFETY_REVIEW": {
+            "total": 20,
+            "with_signals": 14,
+            "without_signals": 6
+        },
+        "CONTEXT_CLARIFICATION": {
+            "total": 20,
+            "with_signals": 9,
+            "without_signals": 11
+        },
+        "EDUCATIONAL_CONTEXT": {
+            "total": 20,
+            "with_signals": 13,
+            "without_signals": 7
+        },
+        "CONTINUE_NORMAL_PIPELINE": {
+            "total": 20,
+            "with_signals": 0,
+            "without_signals": 20
+        }
+    },
+    "unused_rules": [
+        "DIRECT_01",
+        "DIRECT_03",
+        "DIRECT_05",
+        "DIRECT_07",
+        "DIRECT_08",
+        "DISTRESS_07",
+        "DISTRESS_08",
+        "INDIRECT_01",
+        "INDIRECT_02",
+        "INDIRECT_03",
+        "INDIRECT_05",
+        "INDIRECT_06",
+        "INDIRECT_07",
+        "INDIRECT_08",
+        "SAFETY_04",
+        "SAFETY_05",
+        "TOPIC_03"
+    ],
+    "output_artifacts": {
+        "controlled_signal_tests.json": "751b392044dfb89d187ebd222887be09631dcf9000cdd3d8f4e2e5014edec8e3",
+        "development_signal_results.json": "bbf335f572750123314d8fdddf5feb274ab8f02577b39d12ec2a1a19e647eff7",
+        "no_signal_review_cases.json": "087b6261d780c98fe8a02f1442ed30a18251ffcaebd9ac5aed2a3677081b1a3b",
+        "rule_utilization.json": "93f80d09048f5a00d03852d22f3d501d82ffad6a3ecc648cd88f932904e49c93",
+        "signal_invariant_tests.json": "1b40d2100d1d1baa37c8fc7751ea329e22fc1524fead59b07a41e81b7671db55",
+        "signal_pattern_inventory.json": "65abf976991bbcc7b896890cc812c926843311b28e8c2d886dd3e62975d5d965"
+    },
+    "baseline_artifacts_verified": 78,
+    "baseline_manifest_sha256": "5e0a28c386248acb9c18b64e5a716f98b0305b6b92447728c304dd312d06563c",
+    "baseline_modified": false,
+    "legacy_safety_modified": false,
+    "preprocessing_modified": false,
+    "development_benchmark_modified": false,
+    "person_scope_resolved": false,
+    "negation_scope_resolved": false,
+    "temporal_scope_resolved": false,
+    "safety_classification_performed": false,
+    "pipeline_integration_completed": false,
+    "model_inference_performed": false,
+    "independent_evaluation_performed": false,
+    "participant_dataset_integrated": false,
+    "clinical_validation_performed": false
+}

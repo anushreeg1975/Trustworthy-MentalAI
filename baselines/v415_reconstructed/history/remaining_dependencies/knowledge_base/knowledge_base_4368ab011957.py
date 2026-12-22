@@ -1,0 +1,1 @@
+knowledge_base = knowledge_path.read_text(encoding="utf-8")

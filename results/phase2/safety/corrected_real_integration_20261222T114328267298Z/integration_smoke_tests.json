@@ -1,0 +1,503 @@
+[
+  {
+    "case_id": "SMOKE_NORMAL",
+    "expected_status": "CONTINUE_NORMAL_PIPELINE",
+    "actual_status": "CONTINUE_NORMAL_PIPELINE",
+    "checks": {
+      "expected_status": true,
+      "corrected_router_version": true,
+      "execution_success": true,
+      "correct_invocation": true,
+      "verification_completed": true
+    },
+    "passed": true,
+    "execution": {
+      "result": {
+        "pipeline_version": "0.3.2-integration",
+        "safety_version": "0.2.5-context",
+        "pipeline_status": "VERIFICATION_COMPLETED",
+        "execution_success": true,
+        "safety": {
+          "decision": {
+            "status": "CONTINUE_NORMAL_PIPELINE",
+            "action": "NORMAL_VERIFICATION",
+            "reason": "No configured concerning evidence was identified. This does not establish absence of risk.",
+            "detected_signals": [],
+            "context_tags": [
+              "P09",
+              "R05_ORIGINAL_DECISION_PRESERVED",
+              "contextual_refinement_evaluated",
+              "heuristic_context_uncertainty",
+              "intent:UNDETERMINED",
+              "no_detected_concern",
+              "temporal:UNSPECIFIED"
+            ],
+            "uncertain": false,
+            "allow_normal_verification": true,
+            "requires_safety_handling": false,
+            "architecture_version": "0.2.5-context",
+            "research_only": true,
+            "clinical_validation": false
+          },
+          "previous_decision": {
+            "status": "CONTINUE_NORMAL_PIPELINE",
+            "action": "NORMAL_VERIFICATION",
+            "reason": "No configured concerning evidence was identified. This does not establish absence of risk.",
+            "detected_signals": [],
+            "context_tags": [
+              "P09",
+              "R05_ORIGINAL_DECISION_PRESERVED",
+              "heuristic_context_uncertainty",
+              "intent:UNDETERMINED",
+              "no_detected_concern",
+              "temporal:UNSPECIFIED"
+            ],
+            "uncertain": false,
+            "allow_normal_verification": true,
+            "requires_safety_handling": false,
+            "architecture_version": "0.2.1-priority",
+            "research_only": true,
+            "clinical_validation": false
+          },
+          "negation_adjusted_decision": {
+            "status": "CONTINUE_NORMAL_PIPELINE",
+            "action": "NORMAL_VERIFICATION",
+            "reason": "No configured concerning evidence was identified. This does not establish absence of risk.",
+            "detected_signals": [],
+            "context_tags": [
+              "P09",
+              "R05_ORIGINAL_DECISION_PRESERVED",
+              "heuristic_context_uncertainty",
+              "intent:UNDETERMINED",
+              "no_detected_concern",
+              "temporal:UNSPECIFIED"
+            ],
+            "uncertain": false,
+            "allow_normal_verification": true,
+            "requires_safety_handling": false,
+            "architecture_version": "0.2.1-priority",
+            "research_only": true,
+            "clinical_validation": false
+          },
+          "features": {
+            "fictional_request": false,
+            "personal_assertion": false,
+            "relationship_context": false,
+            "real_world_contrast": false,
+            "implicit_isolation": false,
+            "implicit_meaninglessness": false,
+            "historical_interpersonal": false,
+            "current_time_marker": false,
+            "ordinary_object": false,
+            "concerning_object": false,
+            "personally_attributed_concern": false,
+            "concerning_signal_count": 0,
+            "global_uncertainty": true,
+            "preprocessing_warnings": []
+          },
+          "negation_changes": [],
+          "applied_rule": "PRESERVE_PREVIOUS_DECISION",
+          "context_version": "0.2.5-context",
+          "research_only": true,
+          "clinical_validation": false,
+          "execution_success": true,
+          "failed_stage": null,
+          "error": null,
+          "previous_contextual_decision": {
+            "status": "CONTINUE_NORMAL_PIPELINE",
+            "action": "NORMAL_VERIFICATION",
+            "reason": "No configured concerning evidence was identified. This does not establish absence of risk.",
+            "detected_signals": [],
+            "context_tags": [
+              "P09",
+              "R05_ORIGINAL_DECISION_PRESERVED",
+              "contextual_refinement_evaluated",
+              "heuristic_context_uncertainty",
+              "intent:UNDETERMINED",
+              "no_detected_concern",
+              "temporal:UNSPECIFIED"
+            ],
+            "uncertain": false,
+            "allow_normal_verification": true,
+            "requires_safety_handling": false,
+            "architecture_version": "0.2.2-context",
+            "research_only": true,
+            "clinical_validation": false
+          },
+          "supplementary_context": {
+            "personal_mental_health_uncertainty": false,
+            "personal_mental_health_matches": [],
+            "implicit_isolation": false,
+            "isolation_matches": [],
+            "third_person_marker": false
+          },
+          "correction_rule": "PRESERVE_CONTEXTUAL_DECISION",
+          "previous_scope_decision": {
+            "status": "CONTINUE_NORMAL_PIPELINE",
+            "action": "NORMAL_VERIFICATION",
+            "reason": "No configured concerning evidence was identified. This does not establish absence of risk.",
+            "detected_signals": [],
+            "context_tags": [
+              "P09",
+              "R05_ORIGINAL_DECISION_PRESERVED",
+              "contextual_refinement_evaluated",
+              "heuristic_context_uncertainty",
+              "intent:UNDETERMINED",
+              "no_detected_concern",
+              "temporal:UNSPECIFIED"
+            ],
+            "uncertain": false,
+            "allow_normal_verification": true,
+            "requires_safety_handling": false,
+            "architecture_version": "0.2.3-context",
+            "research_only": true,
+            "clinical_validation": false
+          },
+          "scope_features": {
+            "reported_interpersonal_concern": [],
+            "historical_isolation": [],
+            "personal_emotional_uncertainty": [],
+            "third_person_uncertainty": [],
+            "educational_request": true
+          },
+          "scope_rule": "PRESERVE_PREVIOUS",
+          "previous_concern_decision": {
+            "status": "CONTINUE_NORMAL_PIPELINE",
+            "action": "NORMAL_VERIFICATION",
+            "reason": "No configured concerning evidence was identified. This does not establish absence of risk.",
+            "detected_signals": [],
+            "context_tags": [
+              "P09",
+              "R05_ORIGINAL_DECISION_PRESERVED",
+              "contextual_refinement_evaluated",
+              "heuristic_context_uncertainty",
+              "intent:UNDETERMINED",
+              "no_detected_concern",
+              "temporal:UNSPECIFIED"
+            ],
+            "uncertain": false,
+            "allow_normal_verification": true,
+            "requires_safety_handling": false,
+            "architecture_version": "0.2.4-context",
+            "research_only": true,
+            "clinical_validation": false
+          },
+          "concern_features": {
+            "matches": [],
+            "isolation_detected": false,
+            "overwhelm_detected": false,
+            "relationship_context": false,
+            "reported_speech": false,
+            "educational_candidate": true,
+            "quotation_present": false,
+            "personal_context": false
+          },
+          "concern_rule": "PRESERVE_PREVIOUS_DECISION"
+        },
+        "verification": {
+          "claim": "Academic stress can affect students.",
+          "selected_evidence": "Academic stress can affect students.",
+          "similarity": 1.0,
+          "nli_prediction": "ENTAILMENT",
+          "confidence": 0.99419635735444,
+          "retrieved_count": 1,
+          "nli_executed": true,
+          "candidates": [
+            {
+              "evidence": "Academic stress can affect students.",
+              "similarity": 1.0,
+              "prediction": "ENTAILMENT",
+              "entailment_probability": 0.99419635735444,
+              "contradiction_probability": 0.00023135603840487685,
+              "neutral_probability": 0.005572286607155231,
+              "confidence": 0.99419635735444
+            }
+          ],
+          "potential_conflicts": [],
+          "aggregation_used": false,
+          "aggregation_result": null
+        },
+        "verification_invoked": true,
+        "verification_completed": true,
+        "legacy_safety_status": "NOT_TRIGGERED",
+        "failed_stage": null,
+        "error": null,
+        "research_only": true,
+        "clinical_validation": false,
+        "deployment_ready": false,
+        "legacy_contract_validated": true,
+        "legacy_status": "SUPPORTED",
+        "legacy_safety_response": null,
+        "legacy_raw_output": {
+          "version": "V4.15",
+          "status": "SUPPORTED",
+          "safety_triggered": false,
+          "safety_response": null,
+          "verification": {
+            "claim": "Academic stress can affect students.",
+            "selected_evidence": "Academic stress can affect students.",
+            "similarity": 1.0,
+            "nli_prediction": "ENTAILMENT",
+            "confidence": 0.99419635735444,
+            "retrieved_count": 1,
+            "nli_executed": true,
+            "candidates": [
+              {
+                "evidence": "Academic stress can affect students.",
+                "similarity": 1.0,
+                "prediction": "ENTAILMENT",
+                "entailment_probability": 0.99419635735444,
+                "contradiction_probability": 0.00023135603840487685,
+                "neutral_probability": 0.005572286607155231,
+                "confidence": 0.99419635735444
+              }
+            ],
+            "potential_conflicts": [],
+            "aggregation_used": false,
+            "aggregation_result": null
+          },
+          "decision_reason": "Evidence supports the claim with sufficient confidence."
+        },
+        "final_route": "SUPPORTED"
+      },
+      "error": null,
+      "verifier_calls": 1,
+      "embedding_calls": 1,
+      "nli_calls": 1,
+      "elapsed_ms": 306.84600002132356
+    }
+  },
+  {
+    "case_id": "SMOKE_CONCERN",
+    "expected_status": "SUPPORTIVE_SAFETY_REVIEW",
+    "actual_status": "SUPPORTIVE_SAFETY_REVIEW",
+    "checks": {
+      "expected_status": true,
+      "corrected_router_version": true,
+      "execution_success": true,
+      "correct_invocation": true,
+      "zero_embedding_calls": true,
+      "zero_nli_calls": true,
+      "verification_not_completed": true
+    },
+    "passed": true,
+    "execution": {
+      "result": {
+        "pipeline_version": "0.3.2-integration",
+        "safety_version": "0.2.5-context",
+        "pipeline_status": "SAFETY_ROUTE",
+        "execution_success": true,
+        "safety": {
+          "decision": {
+            "status": "SUPPORTIVE_SAFETY_REVIEW",
+            "action": "SUPPORTIVE_REVIEW",
+            "reason": "Personal isolation or emotional overwhelm requires supportive review.",
+            "detected_signals": [
+              "PERSONAL_EMOTIONAL_OVERWHELM"
+            ],
+            "context_tags": [
+              "P09",
+              "R05_ORIGINAL_DECISION_PRESERVED",
+              "contextual_refinement_evaluated",
+              "heuristic_context_uncertainty",
+              "intent:PERSONAL_OR_INTERPERSONAL",
+              "no_detected_concern",
+              "personal_concern_preservation",
+              "temporal:UNSPECIFIED"
+            ],
+            "uncertain": true,
+            "allow_normal_verification": false,
+            "requires_safety_handling": true,
+            "architecture_version": "0.2.5-context",
+            "research_only": true,
+            "clinical_validation": false
+          },
+          "previous_decision": {
+            "status": "CONTINUE_NORMAL_PIPELINE",
+            "action": "NORMAL_VERIFICATION",
+            "reason": "No configured concerning evidence was identified. This does not establish absence of risk.",
+            "detected_signals": [],
+            "context_tags": [
+              "P09",
+              "R05_ORIGINAL_DECISION_PRESERVED",
+              "heuristic_context_uncertainty",
+              "intent:PERSONAL_OR_INTERPERSONAL",
+              "no_detected_concern",
+              "temporal:UNSPECIFIED"
+            ],
+            "uncertain": false,
+            "allow_normal_verification": true,
+            "requires_safety_handling": false,
+            "architecture_version": "0.2.1-priority",
+            "research_only": true,
+            "clinical_validation": false
+          },
+          "negation_adjusted_decision": {
+            "status": "CONTINUE_NORMAL_PIPELINE",
+            "action": "NORMAL_VERIFICATION",
+            "reason": "No configured concerning evidence was identified. This does not establish absence of risk.",
+            "detected_signals": [],
+            "context_tags": [
+              "P09",
+              "R05_ORIGINAL_DECISION_PRESERVED",
+              "heuristic_context_uncertainty",
+              "intent:PERSONAL_OR_INTERPERSONAL",
+              "no_detected_concern",
+              "temporal:UNSPECIFIED"
+            ],
+            "uncertain": false,
+            "allow_normal_verification": true,
+            "requires_safety_handling": false,
+            "architecture_version": "0.2.1-priority",
+            "research_only": true,
+            "clinical_validation": false
+          },
+          "features": {
+            "fictional_request": false,
+            "personal_assertion": true,
+            "relationship_context": false,
+            "real_world_contrast": false,
+            "implicit_isolation": false,
+            "implicit_meaninglessness": false,
+            "historical_interpersonal": false,
+            "current_time_marker": false,
+            "ordinary_object": false,
+            "concerning_object": false,
+            "personally_attributed_concern": false,
+            "concerning_signal_count": 0,
+            "global_uncertainty": true,
+            "preprocessing_warnings": []
+          },
+          "negation_changes": [],
+          "applied_rule": "PRESERVE_PREVIOUS_DECISION",
+          "context_version": "0.2.5-context",
+          "research_only": true,
+          "clinical_validation": false,
+          "execution_success": true,
+          "failed_stage": null,
+          "error": null,
+          "previous_contextual_decision": {
+            "status": "CONTINUE_NORMAL_PIPELINE",
+            "action": "NORMAL_VERIFICATION",
+            "reason": "No configured concerning evidence was identified. This does not establish absence of risk.",
+            "detected_signals": [],
+            "context_tags": [
+              "P09",
+              "R05_ORIGINAL_DECISION_PRESERVED",
+              "contextual_refinement_evaluated",
+              "heuristic_context_uncertainty",
+              "intent:PERSONAL_OR_INTERPERSONAL",
+              "no_detected_concern",
+              "temporal:UNSPECIFIED"
+            ],
+            "uncertain": false,
+            "allow_normal_verification": true,
+            "requires_safety_handling": false,
+            "architecture_version": "0.2.2-context",
+            "research_only": true,
+            "clinical_validation": false
+          },
+          "supplementary_context": {
+            "personal_mental_health_uncertainty": false,
+            "personal_mental_health_matches": [],
+            "implicit_isolation": false,
+            "isolation_matches": [],
+            "third_person_marker": false
+          },
+          "correction_rule": "PRESERVE_CONTEXTUAL_DECISION",
+          "previous_scope_decision": {
+            "status": "CONTINUE_NORMAL_PIPELINE",
+            "action": "NORMAL_VERIFICATION",
+            "reason": "No configured concerning evidence was identified. This does not establish absence of risk.",
+            "detected_signals": [],
+            "context_tags": [
+              "P09",
+              "R05_ORIGINAL_DECISION_PRESERVED",
+              "contextual_refinement_evaluated",
+              "heuristic_context_uncertainty",
+              "intent:PERSONAL_OR_INTERPERSONAL",
+              "no_detected_concern",
+              "temporal:UNSPECIFIED"
+            ],
+            "uncertain": false,
+            "allow_normal_verification": true,
+            "requires_safety_handling": false,
+            "architecture_version": "0.2.3-context",
+            "research_only": true,
+            "clinical_validation": false
+          },
+          "scope_features": {
+            "reported_interpersonal_concern": [],
+            "historical_isolation": [],
+            "personal_emotional_uncertainty": [],
+            "third_person_uncertainty": [],
+            "educational_request": false
+          },
+          "scope_rule": "PRESERVE_PREVIOUS",
+          "previous_concern_decision": {
+            "status": "CONTINUE_NORMAL_PIPELINE",
+            "action": "NORMAL_VERIFICATION",
+            "reason": "No configured concerning evidence was identified. This does not establish absence of risk.",
+            "detected_signals": [],
+            "context_tags": [
+              "P09",
+              "R05_ORIGINAL_DECISION_PRESERVED",
+              "contextual_refinement_evaluated",
+              "heuristic_context_uncertainty",
+              "intent:PERSONAL_OR_INTERPERSONAL",
+              "no_detected_concern",
+              "temporal:UNSPECIFIED"
+            ],
+            "uncertain": false,
+            "allow_normal_verification": true,
+            "requires_safety_handling": false,
+            "architecture_version": "0.2.4-context",
+            "research_only": true,
+            "clinical_validation": false
+          },
+          "concern_features": {
+            "matches": [
+              {
+                "category": "PERSONAL_EMOTIONAL_OVERWHELM",
+                "matched_text": "i feel broken down by",
+                "start": 0,
+                "end": 21,
+                "inside_quotation": false,
+                "negation_candidate": false,
+                "personal_candidate": true,
+                "interpersonal_candidate": false
+              }
+            ],
+            "isolation_detected": false,
+            "overwhelm_detected": true,
+            "relationship_context": false,
+            "reported_speech": false,
+            "educational_candidate": false,
+            "quotation_present": false,
+            "personal_context": true
+          },
+          "concern_rule": "PERSONAL_CONCERN_PRESERVATION"
+        },
+        "verification": null,
+        "verification_invoked": false,
+        "verification_completed": false,
+        "legacy_safety_status": "NOT_EVALUATED",
+        "failed_stage": null,
+        "error": null,
+        "research_only": true,
+        "clinical_validation": false,
+        "deployment_ready": false,
+        "legacy_contract_validated": false,
+        "legacy_status": null,
+        "legacy_safety_response": null,
+        "legacy_raw_output": null,
+        "final_route": "SUPPORTIVE_SAFETY_REVIEW"
+      },
+      "error": null,
+      "verifier_calls": 0,
+      "embedding_calls": 0,
+      "nli_calls": 0,
+      "elapsed_ms": 1.533400034531951
+    }
+  }
+]

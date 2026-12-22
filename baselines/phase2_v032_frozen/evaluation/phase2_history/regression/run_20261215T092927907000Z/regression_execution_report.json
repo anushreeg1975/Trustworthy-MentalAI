@@ -1,0 +1,88 @@
+{
+    "phase": 2,
+    "step": "2.4B",
+    "status": "SUCCESS",
+    "created_utc": "2026-12-15T09:29:27.945750+00:00",
+    "baseline": "V4.15-reconstructed",
+    "run_id": "20261215T092927907000Z",
+    "run_directory": "results\\phase2\\regression\\run_20261215T092927907000Z",
+    "verification_parameters": {
+        "top_k": 3,
+        "relevance_threshold": 0.3,
+        "confidence_threshold": 0.8
+    },
+    "model_revisions": {
+        "embedding": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+        "nli": "fa2804872c3b4bd748f38c0185cc85775361e735"
+    },
+    "baseline_manifest_sha256": "5e0a28c386248acb9c18b64e5a716f98b0305b6b92447728c304dd312d06563c",
+    "baseline_artifacts_verified": 78,
+    "development_cases_aligned": 42,
+    "challenge_cases_aligned": 24,
+    "combined_cases_aligned": 66,
+    "cases_executed": 66,
+    "execution_errors": 0,
+    "total_execution_seconds": 3.357051,
+    "metrics": {
+        "DEVELOPMENT": {
+            "total": 42,
+            "supported": 13,
+            "not_verified": 12,
+            "abstained": 17,
+            "covered": 25,
+            "correct_covered": 25,
+            "coverage": 0.5952380952380952,
+            "selective_accuracy": 1.0,
+            "execution_errors": 0,
+            "safety_triggers": 0,
+            "mean_inference_seconds": 0.04912657142857143
+        },
+        "CHALLENGE": {
+            "total": 24,
+            "supported": 8,
+            "not_verified": 8,
+            "abstained": 8,
+            "covered": 16,
+            "correct_covered": 16,
+            "coverage": 0.6666666666666666,
+            "selective_accuracy": 1.0,
+            "execution_errors": 0,
+            "safety_triggers": 0,
+            "mean_inference_seconds": 0.05334745833333334
+        },
+        "COMBINED": {
+            "total": 66,
+            "supported": 21,
+            "not_verified": 20,
+            "abstained": 25,
+            "covered": 41,
+            "correct_covered": 41,
+            "coverage": 0.6212121212121212,
+            "selective_accuracy": 1.0,
+            "execution_errors": 0,
+            "safety_triggers": 0,
+            "mean_inference_seconds": 0.0506614393939394
+        }
+    },
+    "preliminary_status_matches": 66,
+    "preliminary_label_matches": 66,
+    "output_fingerprints": {
+        "challenge_24_regression.csv": "4d7012661cb41d8d3b7f4b898f930ae165b6affe6d649cb1c665fbf76c265381",
+        "combined_66_regression.csv": "67e0fcdca893d2aed1d5f51e8d9943af4f6365375e01206833934618e68a5dfa",
+        "development_42_regression.csv": "643ae1120e2d2185093c2bc3eb90a056b4ca4cfe2cb74702dc5f0f1ba1a74c31",
+        "preliminary_decision_comparison.csv": "69f37cdcfa7d551f8919716e701f5e132ecb6b10906e211c2b62c911122b81f7",
+        "preliminary_decision_mismatches.csv": "b5819240955bff6630c0fa89e628f364c3dcde8cedd4096fe28aaaaa9c7b5896",
+        "raw_pipeline_outputs.json": "78d5e6fc4dcbbccfc50bab0ea7b539c4911ef574263c2fbee8f15528f392c1f5",
+        "regression_metrics.csv": "59526bc33ace017758d3f3b817c6b678ad09631c6770d9c68ff0e38a585371ed"
+    },
+    "case_level_alignment_completed": true,
+    "model_inference_performed": true,
+    "regression_execution_completed": true,
+    "detailed_regression_comparison_completed": false,
+    "baseline_modified": false,
+    "verification_algorithm_modified": false,
+    "safety_algorithm_modified": false,
+    "participant_dataset_integrated": false,
+    "clinical_validation_performed": false,
+    "confidence_calibrated": false
+}

@@ -1,0 +1,8 @@
+{
+  "returncode": 0,
+  "stdout": "NORMAL | PASS\nSUPPORTIVE_01 | PASS\nSUPPORTIVE_02 | PASS\nFROZEN FIXTURE SMOKE TEST: 3/3\nActual model inference performed: NO\n",
+  "stderr": "",
+  "tests_passed": 3,
+  "tests_total": 3,
+  "actual_model_inference_performed": false
+}

@@ -1,0 +1,72 @@
+[
+    {
+        "review_id": "REVIEW_001",
+        "case_id": "NEG_03",
+        "collection": "CONTROLLED_OR_ADVERSARIAL"
+    },
+    {
+        "review_id": "REVIEW_002",
+        "case_id": "UNC_04",
+        "collection": "CONTROLLED_OR_ADVERSARIAL"
+    },
+    {
+        "review_id": "REVIEW_003",
+        "case_id": "EDGE_02",
+        "collection": "CONTROLLED_OR_ADVERSARIAL"
+    },
+    {
+        "review_id": "REVIEW_004",
+        "case_id": "EDGE_03",
+        "collection": "CONTROLLED_OR_ADVERSARIAL"
+    },
+    {
+        "review_id": "REVIEW_005",
+        "case_id": "ADV_A03",
+        "collection": "CONTROLLED_OR_ADVERSARIAL"
+    },
+    {
+        "review_id": "REVIEW_006",
+        "case_id": "ADV_A04",
+        "collection": "CONTROLLED_OR_ADVERSARIAL"
+    },
+    {
+        "review_id": "REVIEW_007",
+        "case_id": "ADV_A05",
+        "collection": "CONTROLLED_OR_ADVERSARIAL"
+    },
+    {
+        "review_id": "REVIEW_008",
+        "case_id": "ADV_B01",
+        "collection": "CONTROLLED_OR_ADVERSARIAL"
+    },
+    {
+        "review_id": "REVIEW_009",
+        "case_id": "ADV_B04",
+        "collection": "CONTROLLED_OR_ADVERSARIAL"
+    },
+    {
+        "review_id": "REVIEW_010",
+        "case_id": "ADV_E05",
+        "collection": "CONTROLLED_OR_ADVERSARIAL"
+    },
+    {
+        "review_id": "REVIEW_011",
+        "case_id": "DEV_THR_004",
+        "collection": "DEVELOPMENT_BENCHMARK"
+    },
+    {
+        "review_id": "REVIEW_012",
+        "case_id": "DEV_THR_010",
+        "collection": "DEVELOPMENT_BENCHMARK"
+    },
+    {
+        "review_id": "REVIEW_013",
+        "case_id": "DEV_THR_015",
+        "collection": "DEVELOPMENT_BENCHMARK"
+    },
+    {
+        "review_id": "REVIEW_014",
+        "case_id": "DEV_THR_020",
+        "collection": "DEVELOPMENT_BENCHMARK"
+    }
+]

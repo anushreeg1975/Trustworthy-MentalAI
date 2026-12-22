@@ -1,0 +1,13 @@
+{
+    "structured_decision_type": true,
+    "deterministic_output": true,
+    "input_context_preserved": true,
+    "decision_reason_present": true,
+    "detected_signals_preserved": true,
+    "urgent_normal_verification_blocked": true,
+    "research_only": true,
+    "clinical_validation_false": true,
+    "global_uncertainty_not_sole_decision_feature": true,
+    "structured_output_serializable": true,
+    "benchmark_metadata_excluded": true
+}

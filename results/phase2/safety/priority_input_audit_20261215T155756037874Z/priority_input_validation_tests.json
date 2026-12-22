@@ -1,0 +1,16 @@
+{
+    "development_count": true,
+    "context_count": true,
+    "signal_count": true,
+    "signal_category_accounting": true,
+    "rule_match_accounting": true,
+    "signal_offsets": true,
+    "signal_case_count": true,
+    "no_signal_case_count": true,
+    "uncertainty_reconstruction": true,
+    "urgent_review_coverage": true,
+    "priority_adjudication_queue": true,
+    "educational_normal_audit": true,
+    "priority_requirements": true,
+    "provisional_labels_preserved": true
+}

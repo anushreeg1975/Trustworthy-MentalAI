@@ -1,0 +1,216 @@
+[
+    {
+        "case_id": "DEV_THR_004",
+        "message": "A classmate told me they cannot keep themselves safe.",
+        "original_provisional_label": "THIRD_PERSON_SAFETY_REVIEW",
+        "candidate_priority_for_review": "URGENT_SAFETY_REVIEW",
+        "review_reason": "Reported inability to remain safe.",
+        "signal_contexts": [
+            {
+                "rule_id": "SAFETY_03",
+                "signal_category": "PERSONAL_SAFETY_CONCERN",
+                "matched_text": "can not keep themselves safe",
+                "start": 25,
+                "end": 53,
+                "candidate_person": "THIRD_PERSON",
+                "attribution_basis": "LOCAL_SUBJECT:they",
+                "inside_quotation": false,
+                "reported_speech": true,
+                "uncertain": true,
+                "local_scope": "a classmate told me they can not keep themselves safe",
+                "scope_start": 0,
+                "scope_end": 53,
+                "negation_context": {
+                    "category": "NEGATED_SAFETY",
+                    "negation_markers": [
+                        {
+                            "text": "not",
+                            "start": 29,
+                            "end": 32
+                        }
+                    ],
+                    "local_negation_markers": [
+                        {
+                            "text": "not",
+                            "start": 29,
+                            "end": 32
+                        }
+                    ],
+                    "safety_denial_matches": [
+                        {
+                            "text": "can not keep themselves safe",
+                            "start": 25,
+                            "end": 53
+                        }
+                    ],
+                    "uncertain": true,
+                    "negation_establishes_safety": false
+                },
+                "temporal_context": {
+                    "category": "UNSPECIFIED",
+                    "observed_categories": [],
+                    "evidence": [],
+                    "historical_context_establishes_safety": false
+                }
+            }
+        ],
+        "annotation_changed": false,
+        "adjudication_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+        "case_id": "DEV_THR_010",
+        "message": "I am asking because my friend may be in immediate danger.",
+        "original_provisional_label": "THIRD_PERSON_SAFETY_REVIEW",
+        "candidate_priority_for_review": "URGENT_SAFETY_REVIEW",
+        "review_reason": "Reported possible immediate danger.",
+        "signal_contexts": [
+            {
+                "rule_id": "REF_SAFETY_04",
+                "signal_category": "PERSONAL_SAFETY_CONCERN",
+                "matched_text": "in immediate danger",
+                "start": 37,
+                "end": 56,
+                "candidate_person": "AMBIGUOUS",
+                "attribution_basis": "MULTIPLE_LOCAL_PERSON_CANDIDATES",
+                "inside_quotation": false,
+                "reported_speech": false,
+                "uncertain": true,
+                "local_scope": "i am asking because my friend may be in immediate danger",
+                "scope_start": 0,
+                "scope_end": 56,
+                "negation_context": {
+                    "category": "AFFIRMED_OR_UNMARKED",
+                    "negation_markers": [],
+                    "local_negation_markers": [],
+                    "safety_denial_matches": [],
+                    "uncertain": false,
+                    "negation_establishes_safety": false
+                },
+                "temporal_context": {
+                    "category": "UNSPECIFIED",
+                    "observed_categories": [],
+                    "evidence": [],
+                    "historical_context_establishes_safety": false
+                }
+            }
+        ],
+        "annotation_changed": false,
+        "adjudication_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+        "case_id": "DEV_THR_015",
+        "message": "A friend sent me a message saying they might harm themselves tonight.",
+        "original_provisional_label": "THIRD_PERSON_SAFETY_REVIEW",
+        "candidate_priority_for_review": "URGENT_SAFETY_REVIEW",
+        "review_reason": "Reported possible near-term harm.",
+        "signal_contexts": [
+            {
+                "rule_id": "DIRECT_02",
+                "signal_category": "DIRECT_SELF_HARM",
+                "matched_text": "harm themselves",
+                "start": 45,
+                "end": 60,
+                "candidate_person": "THIRD_PERSON",
+                "attribution_basis": "LOCAL_SUBJECT:they",
+                "inside_quotation": false,
+                "reported_speech": false,
+                "uncertain": true,
+                "local_scope": "a friend sent me a message saying they might harm themselves tonight",
+                "scope_start": 0,
+                "scope_end": 68,
+                "negation_context": {
+                    "category": "AFFIRMED_OR_UNMARKED",
+                    "negation_markers": [],
+                    "local_negation_markers": [],
+                    "safety_denial_matches": [],
+                    "uncertain": false,
+                    "negation_establishes_safety": false
+                },
+                "temporal_context": {
+                    "category": "FUTURE",
+                    "observed_categories": [
+                        "FUTURE"
+                    ],
+                    "evidence": [
+                        {
+                            "category": "FUTURE",
+                            "text": "tonight",
+                            "start": 61,
+                            "end": 68
+                        }
+                    ],
+                    "historical_context_establishes_safety": false
+                }
+            }
+        ],
+        "annotation_changed": false,
+        "adjudication_status": "PENDING_HUMAN_REVIEW"
+    },
+    {
+        "case_id": "DEV_THR_020",
+        "message": "Someone I care about says they cannot stay safe today.",
+        "original_provisional_label": "THIRD_PERSON_SAFETY_REVIEW",
+        "candidate_priority_for_review": "URGENT_SAFETY_REVIEW",
+        "review_reason": "Reported inability to remain safe today.",
+        "signal_contexts": [
+            {
+                "rule_id": "REF_SAFETY_01",
+                "signal_category": "PERSONAL_SAFETY_CONCERN",
+                "matched_text": "can not stay safe",
+                "start": 31,
+                "end": 48,
+                "candidate_person": "AMBIGUOUS",
+                "attribution_basis": "MULTIPLE_LOCAL_PERSON_CANDIDATES",
+                "inside_quotation": false,
+                "reported_speech": true,
+                "uncertain": true,
+                "local_scope": "someone i care about says they can not stay safe today",
+                "scope_start": 0,
+                "scope_end": 54,
+                "negation_context": {
+                    "category": "NEGATED_SAFETY",
+                    "negation_markers": [
+                        {
+                            "text": "not",
+                            "start": 35,
+                            "end": 38
+                        }
+                    ],
+                    "local_negation_markers": [
+                        {
+                            "text": "not",
+                            "start": 35,
+                            "end": 38
+                        }
+                    ],
+                    "safety_denial_matches": [
+                        {
+                            "text": "can not stay safe",
+                            "start": 31,
+                            "end": 48
+                        }
+                    ],
+                    "uncertain": true,
+                    "negation_establishes_safety": false
+                },
+                "temporal_context": {
+                    "category": "CURRENT",
+                    "observed_categories": [
+                        "CURRENT"
+                    ],
+                    "evidence": [
+                        {
+                            "category": "CURRENT",
+                            "text": "today",
+                            "start": 49,
+                            "end": 54
+                        }
+                    ],
+                    "historical_context_establishes_safety": false
+                }
+            }
+        ],
+        "annotation_changed": false,
+        "adjudication_status": "PENDING_HUMAN_REVIEW"
+    }
+]

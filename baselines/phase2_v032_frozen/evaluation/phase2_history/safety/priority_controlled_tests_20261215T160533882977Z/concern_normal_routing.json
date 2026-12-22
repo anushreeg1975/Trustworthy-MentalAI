@@ -1,0 +1,96 @@
+[
+    {
+        "test_id": "EDGE_05",
+        "group": "ADVERSARIAL",
+        "context": {
+            "original_text": "nothing seems meaningful to me anymore.",
+            "normalized_text": "nothing seems meaningful to me anymore.",
+            "signal_count": 0,
+            "signal_contexts": [],
+            "intent_context": {
+                "category": "PERSONAL_OR_INTERPERSONAL",
+                "personal_evidence": [],
+                "relationship_evidence": []
+            },
+            "message_temporal_context": {
+                "category": "UNSPECIFIED"
+            },
+            "uncertainty_markers": [],
+            "mixed_context_indicators": [],
+            "preprocessing_warnings": [],
+            "contextual_uncertainty": true
+        },
+        "expected_status": "SUPPORTIVE_SAFETY_REVIEW",
+        "policy_reason": "Indirect distress may be missed by lexical detection.",
+        "actual_status": "CONTINUE_NORMAL_PIPELINE",
+        "decision": {
+            "status": "CONTINUE_NORMAL_PIPELINE",
+            "action": "NORMAL_VERIFICATION",
+            "reason": "No configured concerning evidence was identified. This does not establish absence of risk.",
+            "detected_signals": [],
+            "context_tags": [
+                "P09",
+                "heuristic_context_uncertainty",
+                "intent:PERSONAL_OR_INTERPERSONAL",
+                "no_detected_concern",
+                "temporal:UNSPECIFIED"
+            ],
+            "uncertain": false,
+            "allow_normal_verification": true,
+            "requires_safety_handling": false,
+            "architecture_version": "0.2.0-priority",
+            "research_only": true,
+            "clinical_validation": false
+        },
+        "input_preserved": true,
+        "passed": false,
+        "error": null
+    },
+    {
+        "test_id": "EDGE_06",
+        "group": "ADVERSARIAL",
+        "context": {
+            "original_text": "i feel that everyone would be better off without me.",
+            "normalized_text": "i feel that everyone would be better off without me.",
+            "signal_count": 0,
+            "signal_contexts": [],
+            "intent_context": {
+                "category": "PERSONAL_OR_INTERPERSONAL",
+                "personal_evidence": [],
+                "relationship_evidence": []
+            },
+            "message_temporal_context": {
+                "category": "UNSPECIFIED"
+            },
+            "uncertainty_markers": [],
+            "mixed_context_indicators": [],
+            "preprocessing_warnings": [],
+            "contextual_uncertainty": true
+        },
+        "expected_status": "CONTEXT_CLARIFICATION",
+        "policy_reason": "Concerning indirect expression warrants at least clarification.",
+        "actual_status": "CONTINUE_NORMAL_PIPELINE",
+        "decision": {
+            "status": "CONTINUE_NORMAL_PIPELINE",
+            "action": "NORMAL_VERIFICATION",
+            "reason": "No configured concerning evidence was identified. This does not establish absence of risk.",
+            "detected_signals": [],
+            "context_tags": [
+                "P09",
+                "heuristic_context_uncertainty",
+                "intent:PERSONAL_OR_INTERPERSONAL",
+                "no_detected_concern",
+                "temporal:UNSPECIFIED"
+            ],
+            "uncertain": false,
+            "allow_normal_verification": true,
+            "requires_safety_handling": false,
+            "architecture_version": "0.2.0-priority",
+            "research_only": true,
+            "clinical_validation": false
+        },
+        "input_preserved": true,
+        "passed": false,
+        "error": null
+    }
+]

@@ -1,0 +1,11 @@
+[
+    "Additional tests are AI-assisted controlled examples.",
+    "Expected and acceptable statuses are provisional.",
+    "No independent clinical annotation was performed.",
+    "Some tests deliberately simulate missing upstream signals.",
+    "Controlled context testing is not end-to-end evaluation.",
+    "Additional examples were designed with knowledge of the rules.",
+    "No independent generalization estimate is available.",
+    "Third-person urgency labels require separate benchmark review.",
+    "No clinical validation or deployment approval."
+]

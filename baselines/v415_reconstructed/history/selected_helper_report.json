@@ -1,0 +1,32 @@
+[
+    {
+        "function": "calculate_nli_probabilities",
+        "selected_name": "calculate_nli_probabilities",
+        "sha256": "c116fb8581159544c9d1300b382f5930e6c3b6c11a2b7c7cbaabd1fb4642f992",
+        "file": "audit_v415\\selected_helpers\\calculate_nli_probabilities.py"
+    },
+    {
+        "function": "detect_potential_evidence_conflict",
+        "selected_name": "detect_potential_evidence_conflict",
+        "sha256": "d2c47c2b3099c6bd3fe9b299dafc08bb2757d35f182c39ec56ffd97fc259f25b",
+        "file": "audit_v415\\selected_helpers\\detect_potential_evidence_conflict.py"
+    },
+    {
+        "function": "verify_claim_nli",
+        "selected_name": "verify_claim_nli",
+        "sha256": "a840fb59524549c31f99f24dd840ca347ea8903fec8c2dc5ea38699aef9f61e7",
+        "file": "audit_v415\\selected_helpers\\verify_claim_nli.py"
+    },
+    {
+        "function": "safety_first_response",
+        "selected_name": "safety_router_base",
+        "sha256": "54babe2fd6870fb8e61391e688e94f893d018ed26fdc00cf701f20568f44296d",
+        "file": "audit_v415\\selected_helpers\\safety_router_base.py"
+    },
+    {
+        "function": "safety_first_response",
+        "selected_name": "safety_router_wrapper",
+        "sha256": "0e284e804416530811f24d15187e1156194c7afda92ece3da4c231a6efb03869",
+        "file": "audit_v415\\selected_helpers\\safety_router_wrapper.py"
+    }
+]

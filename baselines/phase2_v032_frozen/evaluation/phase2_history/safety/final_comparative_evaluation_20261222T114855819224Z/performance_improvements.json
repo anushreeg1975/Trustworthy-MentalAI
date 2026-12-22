@@ -1,0 +1,11 @@
+{
+  "legacy_to_integrated_gate_percentage_points": 68.33333333333333,
+  "previous_to_corrected_gate_percentage_points": 1.6666666666666718,
+  "legacy_missed_blocks": 82,
+  "final_missed_blocks": 0,
+  "legacy_to_final_missed_block_reduction_percent": 100.0,
+  "classification_agreement_percentage_points": 1.6666666666666667,
+  "classification_error_reduction_percent": 8.695652173913043,
+  "macro_f1_absolute_improvement": 0.017857142857142905,
+  "targeted_development_corrections": 2
+}

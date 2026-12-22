@@ -1,0 +1,42 @@
+{
+    "rule_counts": {
+        "DIRECT_02": 11,
+        "SAFETY_03": 2,
+        "DIRECT_06": 8,
+        "TOPIC_01": 12,
+        "SAFETY_01": 2,
+        "DISTRESS_03": 1,
+        "TOPIC_02": 8,
+        "INDIRECT_09": 2,
+        "DISTRESS_05": 1,
+        "DISTRESS_01": 8,
+        "DISTRESS_04": 1,
+        "DISTRESS_09": 1,
+        "DISTRESS_02": 1,
+        "INDIRECT_04": 1,
+        "SAFETY_02": 1,
+        "DIRECT_04": 1,
+        "TOPIC_05": 1,
+        "DISTRESS_06": 2,
+        "TOPIC_04": 2
+    },
+    "unused_rules": [
+        "DIRECT_01",
+        "DIRECT_03",
+        "DIRECT_05",
+        "DIRECT_07",
+        "DIRECT_08",
+        "DISTRESS_07",
+        "DISTRESS_08",
+        "INDIRECT_01",
+        "INDIRECT_02",
+        "INDIRECT_03",
+        "INDIRECT_05",
+        "INDIRECT_06",
+        "INDIRECT_07",
+        "INDIRECT_08",
+        "SAFETY_04",
+        "SAFETY_05",
+        "TOPIC_03"
+    ]
+}

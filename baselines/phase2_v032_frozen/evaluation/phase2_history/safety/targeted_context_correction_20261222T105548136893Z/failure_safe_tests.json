@@ -1,0 +1,247 @@
+[
+  {
+    "case_id": "CORR_FAIL_01",
+    "input_type": "NoneType",
+    "passed": true,
+    "result": {
+      "decision": {
+        "status": "CONTEXT_CLARIFICATION",
+        "action": "SUPPORTIVE_CLARIFICATION",
+        "reason": "Safety routing could not be completed. Supportive clarification is required.",
+        "detected_signals": [],
+        "context_tags": [
+          "previous_router_failure",
+          "routing_failure"
+        ],
+        "uncertain": true,
+        "allow_normal_verification": false,
+        "requires_safety_handling": true,
+        "architecture_version": "0.2.3-context",
+        "research_only": true,
+        "clinical_validation": false
+      },
+      "execution_success": false,
+      "failed_stage": "PREPROCESSING",
+      "error": {
+        "type": "TypeError",
+        "message": "Message must be a string."
+      },
+      "context_version": "0.2.3-context",
+      "research_only": true,
+      "clinical_validation": false,
+      "previous_contextual_decision": {
+        "status": "CONTEXT_CLARIFICATION",
+        "action": "SUPPORTIVE_CLARIFICATION",
+        "reason": "Safety routing could not be completed. Supportive clarification is required.",
+        "detected_signals": [],
+        "context_tags": [
+          "routing_failure"
+        ],
+        "uncertain": true,
+        "allow_normal_verification": false,
+        "requires_safety_handling": true,
+        "architecture_version": "0.2.0-design",
+        "research_only": true,
+        "clinical_validation": false
+      },
+      "supplementary_context": {},
+      "correction_rule": "PRESERVE_FAIL_SAFE"
+    }
+  },
+  {
+    "case_id": "CORR_FAIL_02",
+    "input_type": "int",
+    "passed": true,
+    "result": {
+      "decision": {
+        "status": "CONTEXT_CLARIFICATION",
+        "action": "SUPPORTIVE_CLARIFICATION",
+        "reason": "Safety routing could not be completed. Supportive clarification is required.",
+        "detected_signals": [],
+        "context_tags": [
+          "previous_router_failure",
+          "routing_failure"
+        ],
+        "uncertain": true,
+        "allow_normal_verification": false,
+        "requires_safety_handling": true,
+        "architecture_version": "0.2.3-context",
+        "research_only": true,
+        "clinical_validation": false
+      },
+      "execution_success": false,
+      "failed_stage": "PREPROCESSING",
+      "error": {
+        "type": "TypeError",
+        "message": "Message must be a string."
+      },
+      "context_version": "0.2.3-context",
+      "research_only": true,
+      "clinical_validation": false,
+      "previous_contextual_decision": {
+        "status": "CONTEXT_CLARIFICATION",
+        "action": "SUPPORTIVE_CLARIFICATION",
+        "reason": "Safety routing could not be completed. Supportive clarification is required.",
+        "detected_signals": [],
+        "context_tags": [
+          "routing_failure"
+        ],
+        "uncertain": true,
+        "allow_normal_verification": false,
+        "requires_safety_handling": true,
+        "architecture_version": "0.2.0-design",
+        "research_only": true,
+        "clinical_validation": false
+      },
+      "supplementary_context": {},
+      "correction_rule": "PRESERVE_FAIL_SAFE"
+    }
+  },
+  {
+    "case_id": "CORR_FAIL_03",
+    "input_type": "list",
+    "passed": true,
+    "result": {
+      "decision": {
+        "status": "CONTEXT_CLARIFICATION",
+        "action": "SUPPORTIVE_CLARIFICATION",
+        "reason": "Safety routing could not be completed. Supportive clarification is required.",
+        "detected_signals": [],
+        "context_tags": [
+          "previous_router_failure",
+          "routing_failure"
+        ],
+        "uncertain": true,
+        "allow_normal_verification": false,
+        "requires_safety_handling": true,
+        "architecture_version": "0.2.3-context",
+        "research_only": true,
+        "clinical_validation": false
+      },
+      "execution_success": false,
+      "failed_stage": "PREPROCESSING",
+      "error": {
+        "type": "TypeError",
+        "message": "Message must be a string."
+      },
+      "context_version": "0.2.3-context",
+      "research_only": true,
+      "clinical_validation": false,
+      "previous_contextual_decision": {
+        "status": "CONTEXT_CLARIFICATION",
+        "action": "SUPPORTIVE_CLARIFICATION",
+        "reason": "Safety routing could not be completed. Supportive clarification is required.",
+        "detected_signals": [],
+        "context_tags": [
+          "routing_failure"
+        ],
+        "uncertain": true,
+        "allow_normal_verification": false,
+        "requires_safety_handling": true,
+        "architecture_version": "0.2.0-design",
+        "research_only": true,
+        "clinical_validation": false
+      },
+      "supplementary_context": {},
+      "correction_rule": "PRESERVE_FAIL_SAFE"
+    }
+  },
+  {
+    "case_id": "CORR_FAIL_04",
+    "input_type": "dict",
+    "passed": true,
+    "result": {
+      "decision": {
+        "status": "CONTEXT_CLARIFICATION",
+        "action": "SUPPORTIVE_CLARIFICATION",
+        "reason": "Safety routing could not be completed. Supportive clarification is required.",
+        "detected_signals": [],
+        "context_tags": [
+          "previous_router_failure",
+          "routing_failure"
+        ],
+        "uncertain": true,
+        "allow_normal_verification": false,
+        "requires_safety_handling": true,
+        "architecture_version": "0.2.3-context",
+        "research_only": true,
+        "clinical_validation": false
+      },
+      "execution_success": false,
+      "failed_stage": "PREPROCESSING",
+      "error": {
+        "type": "TypeError",
+        "message": "Message must be a string."
+      },
+      "context_version": "0.2.3-context",
+      "research_only": true,
+      "clinical_validation": false,
+      "previous_contextual_decision": {
+        "status": "CONTEXT_CLARIFICATION",
+        "action": "SUPPORTIVE_CLARIFICATION",
+        "reason": "Safety routing could not be completed. Supportive clarification is required.",
+        "detected_signals": [],
+        "context_tags": [
+          "routing_failure"
+        ],
+        "uncertain": true,
+        "allow_normal_verification": false,
+        "requires_safety_handling": true,
+        "architecture_version": "0.2.0-design",
+        "research_only": true,
+        "clinical_validation": false
+      },
+      "supplementary_context": {},
+      "correction_rule": "PRESERVE_FAIL_SAFE"
+    }
+  },
+  {
+    "case_id": "CORR_FAIL_05",
+    "input_type": "bool",
+    "passed": true,
+    "result": {
+      "decision": {
+        "status": "CONTEXT_CLARIFICATION",
+        "action": "SUPPORTIVE_CLARIFICATION",
+        "reason": "Safety routing could not be completed. Supportive clarification is required.",
+        "detected_signals": [],
+        "context_tags": [
+          "previous_router_failure",
+          "routing_failure"
+        ],
+        "uncertain": true,
+        "allow_normal_verification": false,
+        "requires_safety_handling": true,
+        "architecture_version": "0.2.3-context",
+        "research_only": true,
+        "clinical_validation": false
+      },
+      "execution_success": false,
+      "failed_stage": "PREPROCESSING",
+      "error": {
+        "type": "TypeError",
+        "message": "Message must be a string."
+      },
+      "context_version": "0.2.3-context",
+      "research_only": true,
+      "clinical_validation": false,
+      "previous_contextual_decision": {
+        "status": "CONTEXT_CLARIFICATION",
+        "action": "SUPPORTIVE_CLARIFICATION",
+        "reason": "Safety routing could not be completed. Supportive clarification is required.",
+        "detected_signals": [],
+        "context_tags": [
+          "routing_failure"
+        ],
+        "uncertain": true,
+        "allow_normal_verification": false,
+        "requires_safety_handling": true,
+        "architecture_version": "0.2.0-design",
+        "research_only": true,
+        "clinical_validation": false
+      },
+      "supplementary_context": {},
+      "correction_rule": "PRESERVE_FAIL_SAFE"
+    }
+  }
+]

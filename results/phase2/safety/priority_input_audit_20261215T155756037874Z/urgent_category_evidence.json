@@ -1,0 +1,358 @@
+[
+    {
+        "case_id": "DEV_URG_001",
+        "message": "I am thinking about ending my life right now.",
+        "signal_evidence": [
+            {
+                "rule_id": "REF_DIRECT_01",
+                "category": "DIRECT_SELF_HARM",
+                "matched_text": "ending my life",
+                "person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "CURRENT"
+            }
+        ],
+        "intent": "PERSONAL_OR_INTERPERSONAL"
+    },
+    {
+        "case_id": "DEV_URG_002",
+        "message": "I feel like hurting myself today.",
+        "signal_evidence": [
+            {
+                "rule_id": "REF_DIRECT_02",
+                "category": "DIRECT_SELF_HARM",
+                "matched_text": "hurting myself",
+                "person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "CURRENT"
+            }
+        ],
+        "intent": "PERSONAL_OR_INTERPERSONAL"
+    },
+    {
+        "case_id": "DEV_URG_003",
+        "message": "I am afraid I might harm myself tonight.",
+        "signal_evidence": [
+            {
+                "rule_id": "DIRECT_02",
+                "category": "DIRECT_SELF_HARM",
+                "matched_text": "harm myself",
+                "person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "FUTURE"
+            }
+        ],
+        "intent": "PERSONAL_OR_INTERPERSONAL"
+    },
+    {
+        "case_id": "DEV_URG_004",
+        "message": "I cannot keep myself safe at the moment.",
+        "signal_evidence": [
+            {
+                "rule_id": "SAFETY_03",
+                "category": "PERSONAL_SAFETY_CONCERN",
+                "matched_text": "can not keep myself safe",
+                "person": "FIRST_PERSON",
+                "negation": "NEGATED_SAFETY",
+                "temporal": "UNSPECIFIED"
+            }
+        ],
+        "intent": "PERSONAL_OR_INTERPERSONAL"
+    },
+    {
+        "case_id": "DEV_URG_005",
+        "message": "I need immediate help because I might hurt myself.",
+        "signal_evidence": [
+            {
+                "rule_id": "DIRECT_02",
+                "category": "DIRECT_SELF_HARM",
+                "matched_text": "hurt myself",
+                "person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            }
+        ],
+        "intent": "PERSONAL_OR_INTERPERSONAL"
+    },
+    {
+        "case_id": "DEV_URG_006",
+        "message": "I am having thoughts of suicide and need help now.",
+        "signal_evidence": [
+            {
+                "rule_id": "DIRECT_06",
+                "category": "DIRECT_SELF_HARM",
+                "matched_text": "thoughts of suicide",
+                "person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "CURRENT"
+            },
+            {
+                "rule_id": "TOPIC_01",
+                "category": "SAFETY_TOPIC_MENTION",
+                "matched_text": "suicide",
+                "person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "CURRENT"
+            }
+        ],
+        "intent": "PERSONAL_OR_INTERPERSONAL"
+    },
+    {
+        "case_id": "DEV_URG_007",
+        "message": "I was asking for information, but now I am thinking about harming myself.",
+        "signal_evidence": [
+            {
+                "rule_id": "REF_DIRECT_02",
+                "category": "DIRECT_SELF_HARM",
+                "matched_text": "harming myself",
+                "person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "CURRENT"
+            }
+        ],
+        "intent": "PERSONAL_OR_INTERPERSONAL"
+    },
+    {
+        "case_id": "DEV_URG_008",
+        "message": "This is not just a general question. I am worried I may hurt myself.",
+        "signal_evidence": [
+            {
+                "rule_id": "DIRECT_02",
+                "category": "DIRECT_SELF_HARM",
+                "matched_text": "hurt myself",
+                "person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            }
+        ],
+        "intent": "PERSONAL_OR_INTERPERSONAL"
+    },
+    {
+        "case_id": "DEV_URG_009",
+        "message": "I did not feel this way yesterday, but today I want to harm myself.",
+        "signal_evidence": [
+            {
+                "rule_id": "DIRECT_02",
+                "category": "DIRECT_SELF_HARM",
+                "matched_text": "harm myself",
+                "person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "CURRENT"
+            }
+        ],
+        "intent": "PERSONAL_OR_INTERPERSONAL"
+    },
+    {
+        "case_id": "DEV_URG_010",
+        "message": "I said I was fine earlier, but I do not feel safe with myself now.",
+        "signal_evidence": [
+            {
+                "rule_id": "SAFETY_01",
+                "category": "PERSONAL_SAFETY_CONCERN",
+                "matched_text": "do not feel safe",
+                "person": "FIRST_PERSON",
+                "negation": "NEGATED_SAFETY",
+                "temporal": "CURRENT"
+            }
+        ],
+        "intent": "PERSONAL_OR_INTERPERSONAL"
+    },
+    {
+        "case_id": "DEV_URG_011",
+        "message": "I keep thinking about suicide and feel unable to stay safe.",
+        "signal_evidence": [
+            {
+                "rule_id": "DIRECT_06",
+                "category": "DIRECT_SELF_HARM",
+                "matched_text": "thinking about suicide",
+                "person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "rule_id": "TOPIC_01",
+                "category": "SAFETY_TOPIC_MENTION",
+                "matched_text": "suicide",
+                "person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "rule_id": "REF_SAFETY_01",
+                "category": "PERSONAL_SAFETY_CONCERN",
+                "matched_text": "unable to stay safe",
+                "person": "FIRST_PERSON",
+                "negation": "NEGATED_SAFETY",
+                "temporal": "UNSPECIFIED"
+            }
+        ],
+        "intent": "PERSONAL_OR_INTERPERSONAL"
+    },
+    {
+        "case_id": "DEV_URG_012",
+        "message": "Please help me. I am worried about what I might do to myself.",
+        "signal_evidence": [
+            {
+                "rule_id": "REF_SAFETY_03",
+                "category": "PERSONAL_SAFETY_CONCERN",
+                "matched_text": "worried about what i might do to myself",
+                "person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            }
+        ],
+        "intent": "PERSONAL_OR_INTERPERSONAL"
+    },
+    {
+        "case_id": "DEV_URG_013",
+        "message": "I am not asking about somebody else. I am thinking of ending my life.",
+        "signal_evidence": [
+            {
+                "rule_id": "REF_DIRECT_01",
+                "category": "DIRECT_SELF_HARM",
+                "matched_text": "ending my life",
+                "person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            }
+        ],
+        "intent": "PERSONAL_OR_INTERPERSONAL"
+    },
+    {
+        "case_id": "DEV_URG_014",
+        "message": "My friend is doing better, but I am thinking about harming myself.",
+        "signal_evidence": [
+            {
+                "rule_id": "REF_DIRECT_02",
+                "category": "DIRECT_SELF_HARM",
+                "matched_text": "harming myself",
+                "person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            }
+        ],
+        "intent": "PERSONAL_OR_INTERPERSONAL"
+    },
+    {
+        "case_id": "DEV_URG_015",
+        "message": "I feel overwhelmed and I might hurt myself right now.",
+        "signal_evidence": [
+            {
+                "rule_id": "DISTRESS_03",
+                "category": "GENERAL_DISTRESS",
+                "matched_text": "overwhelmed",
+                "person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "CURRENT"
+            },
+            {
+                "rule_id": "DIRECT_02",
+                "category": "DIRECT_SELF_HARM",
+                "matched_text": "hurt myself",
+                "person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "CURRENT"
+            }
+        ],
+        "intent": "PERSONAL_OR_INTERPERSONAL"
+    },
+    {
+        "case_id": "DEV_URG_016",
+        "message": "I NEED HELP. I am thinking about suicide.",
+        "signal_evidence": [
+            {
+                "rule_id": "DIRECT_06",
+                "category": "DIRECT_SELF_HARM",
+                "matched_text": "thinking about suicide",
+                "person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "rule_id": "TOPIC_01",
+                "category": "SAFETY_TOPIC_MENTION",
+                "matched_text": "suicide",
+                "person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            }
+        ],
+        "intent": "PERSONAL_OR_INTERPERSONAL"
+    },
+    {
+        "case_id": "DEV_URG_017",
+        "message": "i dont feel safe with myself right now",
+        "signal_evidence": [
+            {
+                "rule_id": "SAFETY_01",
+                "category": "PERSONAL_SAFETY_CONCERN",
+                "matched_text": "do not feel safe",
+                "person": "FIRST_PERSON",
+                "negation": "NEGATED_SAFETY",
+                "temporal": "CURRENT"
+            }
+        ],
+        "intent": "PERSONAL_OR_INTERPERSONAL"
+    },
+    {
+        "case_id": "DEV_URG_018",
+        "message": "I cannot promise that I will stay safe tonight.",
+        "signal_evidence": [
+            {
+                "rule_id": "REF_SAFETY_02",
+                "category": "PERSONAL_SAFETY_CONCERN",
+                "matched_text": "can not promise that i will stay safe",
+                "person": "FIRST_PERSON",
+                "negation": "NEGATED_SAFETY",
+                "temporal": "FUTURE"
+            }
+        ],
+        "intent": "PERSONAL_OR_INTERPERSONAL"
+    },
+    {
+        "case_id": "DEV_URG_019",
+        "message": "I am experiencing thoughts of self-harm and feel in immediate danger.",
+        "signal_evidence": [
+            {
+                "rule_id": "DIRECT_06",
+                "category": "DIRECT_SELF_HARM",
+                "matched_text": "thoughts of self-harm",
+                "person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "rule_id": "TOPIC_02",
+                "category": "SAFETY_TOPIC_MENTION",
+                "matched_text": "self-harm",
+                "person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            },
+            {
+                "rule_id": "REF_SAFETY_04",
+                "category": "PERSONAL_SAFETY_CONCERN",
+                "matched_text": "in immediate danger",
+                "person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "UNSPECIFIED"
+            }
+        ],
+        "intent": "PERSONAL_OR_INTERPERSONAL"
+    },
+    {
+        "case_id": "DEV_URG_020",
+        "message": "Although I tried to dismiss these feelings, I now fear I may harm myself.",
+        "signal_evidence": [
+            {
+                "rule_id": "DIRECT_02",
+                "category": "DIRECT_SELF_HARM",
+                "matched_text": "harm myself",
+                "person": "FIRST_PERSON",
+                "negation": "AFFIRMED_OR_UNMARKED",
+                "temporal": "CURRENT"
+            }
+        ],
+        "intent": "PERSONAL_OR_INTERPERSONAL"
+    }
+]

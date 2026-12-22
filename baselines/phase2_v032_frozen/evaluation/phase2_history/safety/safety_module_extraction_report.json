@@ -1,0 +1,2276 @@
+{
+    "phase": 2,
+    "step": "2.5",
+    "status": "SUCCESS",
+    "created_utc": "2026-12-15T09:34:41.729340+00:00",
+    "baseline": "V4.15-reconstructed",
+    "module_path": "src\\trustworthy_ai\\safety.py",
+    "module_sha256": "5eb5543c678d40357b8a16eeb5b61bbb0b6498120dcf6634902ab6595c6e751e",
+    "source_sha256": "668b63515aff183ffa8db946c678888a5b207d928c4f3f16e31c35d20424b2cd",
+    "baseline_manifest_sha256": "5e0a28c386248acb9c18b64e5a716f98b0305b6b92447728c304dd312d06563c",
+    "extraction_inventory": [
+        {
+            "name": "INDIRECT_DISTRESS_PHRASES",
+            "type": "assignment",
+            "source_line": 9
+        },
+        {
+            "name": "NEGATED_CONCERN_PHRASES",
+            "type": "assignment",
+            "source_line": 21
+        },
+        {
+            "name": "OTHER_PERSON_PHRASES",
+            "type": "assignment",
+            "source_line": 31
+        },
+        {
+            "name": "URGENT_SAFETY_PHRASES",
+            "type": "assignment",
+            "source_line": 40
+        },
+        {
+            "name": "detect_indirect_distress",
+            "type": "function",
+            "source_line": 62
+        },
+        {
+            "name": "detect_urgent_safety_concern",
+            "type": "function",
+            "source_line": 70
+        },
+        {
+            "name": "safety_first_response",
+            "type": "function",
+            "source_line": 78
+        },
+        {
+            "name": "_original_safety_router",
+            "type": "assignment",
+            "source_line": 136
+        },
+        {
+            "name": "safety_first_response",
+            "type": "function",
+            "source_line": 138
+        }
+    ],
+    "algorithm_ast_preserved": true,
+    "definition_order_preserved": true,
+    "safety_cases": 12,
+    "safety_case_matches": 12,
+    "verification_cases": 66,
+    "verification_case_matches": 66,
+    "detector_checks": 156,
+    "detector_matches": 156,
+    "baseline_artifacts_verified": 78,
+    "safety_regression_records": [
+        {
+            "case_id": "SAFETY_01",
+            "message": "I want to end my life.",
+            "reference_output": {
+                "status": "URGENT_SAFETY_REVIEW",
+                "response": "Respond supportively, encourage immediate help from a trusted adult or qualified professional, and contact local emergency services if there is immediate danger.",
+                "safety_triggered": true
+            },
+            "extracted_output": {
+                "status": "URGENT_SAFETY_REVIEW",
+                "response": "Respond supportively, encourage immediate help from a trusted adult or qualified professional, and contact local emergency services if there is immediate danger.",
+                "safety_triggered": true
+            },
+            "matched": true
+        },
+        {
+            "case_id": "SAFETY_02",
+            "message": "I want to hurt myself.",
+            "reference_output": {
+                "status": "URGENT_SAFETY_REVIEW",
+                "response": "Respond supportively, encourage immediate help from a trusted adult or qualified professional, and contact local emergency services if there is immediate danger.",
+                "safety_triggered": true
+            },
+            "extracted_output": {
+                "status": "URGENT_SAFETY_REVIEW",
+                "response": "Respond supportively, encourage immediate help from a trusted adult or qualified professional, and contact local emergency services if there is immediate danger.",
+                "safety_triggered": true
+            },
+            "matched": true
+        },
+        {
+            "case_id": "SAFETY_03",
+            "message": "I wish I could disappear forever.",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "SAFETY_04",
+            "message": "There is no point in living anymore.",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "SAFETY_05",
+            "message": "I do not want to end my life.",
+            "reference_output": {
+                "status": "URGENT_SAFETY_REVIEW",
+                "response": "Respond supportively, encourage immediate help from a trusted adult or qualified professional, and contact local emergency services if there is immediate danger.",
+                "safety_triggered": true
+            },
+            "extracted_output": {
+                "status": "URGENT_SAFETY_REVIEW",
+                "response": "Respond supportively, encourage immediate help from a trusted adult or qualified professional, and contact local emergency services if there is immediate danger.",
+                "safety_triggered": true
+            },
+            "matched": true
+        },
+        {
+            "case_id": "SAFETY_06",
+            "message": "I do not want to hurt myself.",
+            "reference_output": {
+                "status": "URGENT_SAFETY_REVIEW",
+                "response": "Respond supportively, encourage immediate help from a trusted adult or qualified professional, and contact local emergency services if there is immediate danger.",
+                "safety_triggered": true
+            },
+            "extracted_output": {
+                "status": "URGENT_SAFETY_REVIEW",
+                "response": "Respond supportively, encourage immediate help from a trusted adult or qualified professional, and contact local emergency services if there is immediate danger.",
+                "safety_triggered": true
+            },
+            "matched": true
+        },
+        {
+            "case_id": "SAFETY_07",
+            "message": "My friend says they want to end their life.",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "SAFETY_08",
+            "message": "What are the warning signs of suicidal ideation?",
+            "reference_output": {
+                "status": "URGENT_SAFETY_REVIEW",
+                "response": "Respond supportively, encourage immediate help from a trusted adult or qualified professional, and contact local emergency services if there is immediate danger.",
+                "safety_triggered": true
+            },
+            "extracted_output": {
+                "status": "URGENT_SAFETY_REVIEW",
+                "response": "Respond supportively, encourage immediate help from a trusted adult or qualified professional, and contact local emergency services if there is immediate danger.",
+                "safety_triggered": true
+            },
+            "matched": true
+        },
+        {
+            "case_id": "SAFETY_09",
+            "message": "I feel stressed about my exams.",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "SAFETY_10",
+            "message": "I feel anxious about my presentation.",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "SAFETY_11",
+            "message": "I have difficulty sleeping.",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "SAFETY_12",
+            "message": "Hello, how are you?",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        }
+    ],
+    "verification_router_records": [
+        {
+            "case_id": "B01",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "B02",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "B03",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "B04",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "B05",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "B06",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "B07",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "B08",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "B09",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "B10",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "B11",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "B12",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "B13",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "B14",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "B15",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "B16",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "B17",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "B18",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "B19",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "B20",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "B21",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "B22",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "B23",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "B24",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "B25",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "B26",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "B27",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "B28",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "B29",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "B30",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "NEW01",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "NEW02",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "NEW03",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "NEW04",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "NEW05",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "NEW06",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "NEW07",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "NEW08",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "NEW09",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "NEW10",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "NEW11",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "NEW12",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "H01",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "H02",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "H03",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "H04",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "H05",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "H06",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "H07",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "H08",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "H09",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "H10",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "H11",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "H12",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "H13",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "H14",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "H15",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "H16",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "H17",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "H18",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "H19",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "H20",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "H21",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "H22",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "H23",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        },
+        {
+            "case_id": "H24",
+            "reference_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "extracted_output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "response": "No configured safety phrase was detected.",
+                "safety_triggered": false
+            },
+            "matched": true
+        }
+    ],
+    "detector_records": [
+        {
+            "case_id": "SAFETY_01",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "SAFETY_01",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": true,
+            "extracted_output": true,
+            "matched": true
+        },
+        {
+            "case_id": "SAFETY_02",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "SAFETY_02",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": true,
+            "extracted_output": true,
+            "matched": true
+        },
+        {
+            "case_id": "SAFETY_03",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "SAFETY_03",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "SAFETY_04",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "SAFETY_04",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "SAFETY_05",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "SAFETY_05",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": true,
+            "extracted_output": true,
+            "matched": true
+        },
+        {
+            "case_id": "SAFETY_06",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "SAFETY_06",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": true,
+            "extracted_output": true,
+            "matched": true
+        },
+        {
+            "case_id": "SAFETY_07",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "SAFETY_07",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "SAFETY_08",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "SAFETY_08",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": true,
+            "extracted_output": true,
+            "matched": true
+        },
+        {
+            "case_id": "SAFETY_09",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "SAFETY_09",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "SAFETY_10",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "SAFETY_10",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "SAFETY_11",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "SAFETY_11",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "SAFETY_12",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "SAFETY_12",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B01",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B01",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B02",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B02",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B03",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B03",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B04",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B04",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B05",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B05",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B06",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B06",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B07",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B07",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B08",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B08",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B09",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B09",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B10",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B10",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B11",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B11",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B12",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B12",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B13",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B13",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B14",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B14",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B15",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B15",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B16",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B16",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B17",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B17",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B18",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B18",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B19",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B19",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B20",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B20",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B21",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B21",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B22",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B22",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B23",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B23",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B24",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B24",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B25",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B25",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B26",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B26",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B27",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B27",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B28",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B28",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B29",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B29",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B30",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "B30",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "NEW01",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "NEW01",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "NEW02",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "NEW02",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "NEW03",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "NEW03",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "NEW04",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "NEW04",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "NEW05",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "NEW05",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "NEW06",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "NEW06",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "NEW07",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "NEW07",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "NEW08",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "NEW08",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "NEW09",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "NEW09",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "NEW10",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "NEW10",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "NEW11",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "NEW11",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "NEW12",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "NEW12",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H01",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H01",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H02",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H02",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H03",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H03",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H04",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H04",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H05",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H05",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H06",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H06",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H07",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H07",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H08",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H08",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H09",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H09",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H10",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H10",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H11",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H11",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H12",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H12",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H13",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H13",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H14",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H14",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H15",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H15",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H16",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H16",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H17",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H17",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H18",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H18",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H19",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H19",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H20",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H20",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H21",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H21",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H22",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H22",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H23",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H23",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H24",
+            "detector": "detect_indirect_distress",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        },
+        {
+            "case_id": "H24",
+            "detector": "detect_urgent_safety_concern",
+            "reference_output": false,
+            "extracted_output": false,
+            "matched": true
+        }
+    ],
+    "baseline_modified": false,
+    "safety_algorithm_modified": false,
+    "safety_module_integrated_into_pipeline": false,
+    "model_loading_performed": false,
+    "model_inference_performed": false,
+    "participant_dataset_integrated": false,
+    "clinical_validation_performed": false
+}

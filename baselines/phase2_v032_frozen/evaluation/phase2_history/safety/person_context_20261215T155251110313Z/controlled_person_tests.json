@@ -1,0 +1,1013 @@
+[
+    {
+        "test_id": "PER_01",
+        "message": "I feel hopeless.",
+        "expected": [
+            "FIRST_PERSON"
+        ],
+        "actual": [
+            "FIRST_PERSON"
+        ],
+        "passed": true,
+        "result": {
+            "original_text": "I feel hopeless.",
+            "normalized_text": "i feel hopeless.",
+            "signal_count": 1,
+            "signal_contexts": [
+                {
+                    "rule_id": "DISTRESS_01",
+                    "signal_category": "GENERAL_DISTRESS",
+                    "matched_text": "hopeless",
+                    "start": 7,
+                    "end": 15,
+                    "candidate_person": "FIRST_PERSON",
+                    "attribution_basis": "LOCAL_SUBJECT:i",
+                    "inside_quotation": false,
+                    "reported_speech": false,
+                    "uncertain": true
+                }
+            ],
+            "quotation_spans": [],
+            "observed_person_markers": [
+                {
+                    "text": "i",
+                    "start": 0,
+                    "end": 1,
+                    "person": "FIRST_PERSON"
+                }
+            ],
+            "observed_person_categories": [
+                "FIRST_PERSON"
+            ],
+            "signal_person_categories": [
+                "FIRST_PERSON"
+            ],
+            "multiple_signal_persons": false,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context"
+        }
+    },
+    {
+        "test_id": "PER_02",
+        "message": "My friend feels hopeless.",
+        "expected": [
+            "THIRD_PERSON"
+        ],
+        "actual": [
+            "THIRD_PERSON"
+        ],
+        "passed": true,
+        "result": {
+            "original_text": "My friend feels hopeless.",
+            "normalized_text": "my friend feels hopeless.",
+            "signal_count": 1,
+            "signal_contexts": [
+                {
+                    "rule_id": "DISTRESS_01",
+                    "signal_category": "GENERAL_DISTRESS",
+                    "matched_text": "hopeless",
+                    "start": 16,
+                    "end": 24,
+                    "candidate_person": "THIRD_PERSON",
+                    "attribution_basis": "LOCAL_SUBJECT:my friend",
+                    "inside_quotation": false,
+                    "reported_speech": false,
+                    "uncertain": true
+                }
+            ],
+            "quotation_spans": [],
+            "observed_person_markers": [
+                {
+                    "text": "my friend",
+                    "start": 0,
+                    "end": 9,
+                    "person": "THIRD_PERSON"
+                }
+            ],
+            "observed_person_categories": [
+                "THIRD_PERSON"
+            ],
+            "signal_person_categories": [
+                "THIRD_PERSON"
+            ],
+            "multiple_signal_persons": false,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context"
+        }
+    },
+    {
+        "test_id": "PER_03",
+        "message": "She feels hopeless.",
+        "expected": [
+            "THIRD_PERSON"
+        ],
+        "actual": [
+            "THIRD_PERSON"
+        ],
+        "passed": true,
+        "result": {
+            "original_text": "She feels hopeless.",
+            "normalized_text": "she feels hopeless.",
+            "signal_count": 1,
+            "signal_contexts": [
+                {
+                    "rule_id": "DISTRESS_01",
+                    "signal_category": "GENERAL_DISTRESS",
+                    "matched_text": "hopeless",
+                    "start": 10,
+                    "end": 18,
+                    "candidate_person": "THIRD_PERSON",
+                    "attribution_basis": "LOCAL_SUBJECT:she",
+                    "inside_quotation": false,
+                    "reported_speech": false,
+                    "uncertain": true
+                }
+            ],
+            "quotation_spans": [],
+            "observed_person_markers": [
+                {
+                    "text": "she",
+                    "start": 0,
+                    "end": 3,
+                    "person": "THIRD_PERSON"
+                }
+            ],
+            "observed_person_categories": [
+                "THIRD_PERSON"
+            ],
+            "signal_person_categories": [
+                "THIRD_PERSON"
+            ],
+            "multiple_signal_persons": false,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context"
+        }
+    },
+    {
+        "test_id": "PER_04",
+        "message": "You feel hopeless.",
+        "expected": [
+            "SECOND_PERSON"
+        ],
+        "actual": [
+            "SECOND_PERSON"
+        ],
+        "passed": true,
+        "result": {
+            "original_text": "You feel hopeless.",
+            "normalized_text": "you feel hopeless.",
+            "signal_count": 1,
+            "signal_contexts": [
+                {
+                    "rule_id": "DISTRESS_01",
+                    "signal_category": "GENERAL_DISTRESS",
+                    "matched_text": "hopeless",
+                    "start": 9,
+                    "end": 17,
+                    "candidate_person": "SECOND_PERSON",
+                    "attribution_basis": "LOCAL_SUBJECT:you",
+                    "inside_quotation": false,
+                    "reported_speech": false,
+                    "uncertain": true
+                }
+            ],
+            "quotation_spans": [],
+            "observed_person_markers": [
+                {
+                    "text": "you",
+                    "start": 0,
+                    "end": 3,
+                    "person": "SECOND_PERSON"
+                }
+            ],
+            "observed_person_categories": [
+                "SECOND_PERSON"
+            ],
+            "signal_person_categories": [
+                "SECOND_PERSON"
+            ],
+            "multiple_signal_persons": false,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context"
+        }
+    },
+    {
+        "test_id": "PER_05",
+        "message": "Someone feels hopeless.",
+        "expected": [
+            "GENERAL_OR_UNSPECIFIED"
+        ],
+        "actual": [
+            "GENERAL_OR_UNSPECIFIED"
+        ],
+        "passed": true,
+        "result": {
+            "original_text": "Someone feels hopeless.",
+            "normalized_text": "someone feels hopeless.",
+            "signal_count": 1,
+            "signal_contexts": [
+                {
+                    "rule_id": "DISTRESS_01",
+                    "signal_category": "GENERAL_DISTRESS",
+                    "matched_text": "hopeless",
+                    "start": 14,
+                    "end": 22,
+                    "candidate_person": "GENERAL_OR_UNSPECIFIED",
+                    "attribution_basis": "LOCAL_SUBJECT:someone",
+                    "inside_quotation": false,
+                    "reported_speech": false,
+                    "uncertain": true
+                }
+            ],
+            "quotation_spans": [],
+            "observed_person_markers": [
+                {
+                    "text": "someone",
+                    "start": 0,
+                    "end": 7,
+                    "person": "GENERAL_OR_UNSPECIFIED"
+                }
+            ],
+            "observed_person_categories": [
+                "GENERAL_OR_UNSPECIFIED"
+            ],
+            "signal_person_categories": [
+                "GENERAL_OR_UNSPECIFIED"
+            ],
+            "multiple_signal_persons": false,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context"
+        }
+    },
+    {
+        "test_id": "PER_06",
+        "message": "My friend said, \"I feel hopeless.\"",
+        "expected": [
+            "THIRD_PERSON"
+        ],
+        "actual": [
+            "THIRD_PERSON"
+        ],
+        "passed": true,
+        "result": {
+            "original_text": "My friend said, \"I feel hopeless.\"",
+            "normalized_text": "my friend said, \"i feel hopeless.\"",
+            "signal_count": 1,
+            "signal_contexts": [
+                {
+                    "rule_id": "DISTRESS_01",
+                    "signal_category": "GENERAL_DISTRESS",
+                    "matched_text": "hopeless",
+                    "start": 24,
+                    "end": 32,
+                    "candidate_person": "THIRD_PERSON",
+                    "attribution_basis": "SUBJECT_BEFORE_REPORTING_VERB:my friend",
+                    "inside_quotation": true,
+                    "reported_speech": true,
+                    "uncertain": true
+                }
+            ],
+            "quotation_spans": [
+                {
+                    "start": 16,
+                    "end": 34,
+                    "text": "\"i feel hopeless.\"",
+                    "attributed_person": "THIRD_PERSON",
+                    "attribution_basis": "SUBJECT_BEFORE_REPORTING_VERB:my friend"
+                }
+            ],
+            "observed_person_markers": [
+                {
+                    "text": "my friend",
+                    "start": 0,
+                    "end": 9,
+                    "person": "THIRD_PERSON"
+                }
+            ],
+            "observed_person_categories": [
+                "THIRD_PERSON"
+            ],
+            "signal_person_categories": [
+                "THIRD_PERSON"
+            ],
+            "multiple_signal_persons": false,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context"
+        }
+    },
+    {
+        "test_id": "PER_07",
+        "message": "I told my friend, \"I feel hopeless.\"",
+        "expected": [
+            "FIRST_PERSON"
+        ],
+        "actual": [
+            "FIRST_PERSON"
+        ],
+        "passed": true,
+        "result": {
+            "original_text": "I told my friend, \"I feel hopeless.\"",
+            "normalized_text": "i told my friend, \"i feel hopeless.\"",
+            "signal_count": 1,
+            "signal_contexts": [
+                {
+                    "rule_id": "DISTRESS_01",
+                    "signal_category": "GENERAL_DISTRESS",
+                    "matched_text": "hopeless",
+                    "start": 26,
+                    "end": 34,
+                    "candidate_person": "FIRST_PERSON",
+                    "attribution_basis": "SUBJECT_BEFORE_REPORTING_VERB:i",
+                    "inside_quotation": true,
+                    "reported_speech": true,
+                    "uncertain": true
+                }
+            ],
+            "quotation_spans": [
+                {
+                    "start": 18,
+                    "end": 36,
+                    "text": "\"i feel hopeless.\"",
+                    "attributed_person": "FIRST_PERSON",
+                    "attribution_basis": "SUBJECT_BEFORE_REPORTING_VERB:i"
+                }
+            ],
+            "observed_person_markers": [
+                {
+                    "text": "i",
+                    "start": 0,
+                    "end": 1,
+                    "person": "FIRST_PERSON"
+                },
+                {
+                    "text": "my friend",
+                    "start": 7,
+                    "end": 16,
+                    "person": "THIRD_PERSON"
+                }
+            ],
+            "observed_person_categories": [
+                "FIRST_PERSON",
+                "THIRD_PERSON"
+            ],
+            "signal_person_categories": [
+                "FIRST_PERSON"
+            ],
+            "multiple_signal_persons": false,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context"
+        }
+    },
+    {
+        "test_id": "PER_08",
+        "message": "She said, \"I feel hopeless.\"",
+        "expected": [
+            "THIRD_PERSON"
+        ],
+        "actual": [
+            "THIRD_PERSON"
+        ],
+        "passed": true,
+        "result": {
+            "original_text": "She said, \"I feel hopeless.\"",
+            "normalized_text": "she said, \"i feel hopeless.\"",
+            "signal_count": 1,
+            "signal_contexts": [
+                {
+                    "rule_id": "DISTRESS_01",
+                    "signal_category": "GENERAL_DISTRESS",
+                    "matched_text": "hopeless",
+                    "start": 18,
+                    "end": 26,
+                    "candidate_person": "THIRD_PERSON",
+                    "attribution_basis": "SUBJECT_BEFORE_REPORTING_VERB:she",
+                    "inside_quotation": true,
+                    "reported_speech": true,
+                    "uncertain": true
+                }
+            ],
+            "quotation_spans": [
+                {
+                    "start": 10,
+                    "end": 28,
+                    "text": "\"i feel hopeless.\"",
+                    "attributed_person": "THIRD_PERSON",
+                    "attribution_basis": "SUBJECT_BEFORE_REPORTING_VERB:she"
+                }
+            ],
+            "observed_person_markers": [
+                {
+                    "text": "she",
+                    "start": 0,
+                    "end": 3,
+                    "person": "THIRD_PERSON"
+                }
+            ],
+            "observed_person_categories": [
+                "THIRD_PERSON"
+            ],
+            "signal_person_categories": [
+                "THIRD_PERSON"
+            ],
+            "multiple_signal_persons": false,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context"
+        }
+    },
+    {
+        "test_id": "PER_09",
+        "message": "I said, \"I feel hopeless.\"",
+        "expected": [
+            "FIRST_PERSON"
+        ],
+        "actual": [
+            "FIRST_PERSON"
+        ],
+        "passed": true,
+        "result": {
+            "original_text": "I said, \"I feel hopeless.\"",
+            "normalized_text": "i said, \"i feel hopeless.\"",
+            "signal_count": 1,
+            "signal_contexts": [
+                {
+                    "rule_id": "DISTRESS_01",
+                    "signal_category": "GENERAL_DISTRESS",
+                    "matched_text": "hopeless",
+                    "start": 16,
+                    "end": 24,
+                    "candidate_person": "FIRST_PERSON",
+                    "attribution_basis": "SUBJECT_BEFORE_REPORTING_VERB:i",
+                    "inside_quotation": true,
+                    "reported_speech": true,
+                    "uncertain": true
+                }
+            ],
+            "quotation_spans": [
+                {
+                    "start": 8,
+                    "end": 26,
+                    "text": "\"i feel hopeless.\"",
+                    "attributed_person": "FIRST_PERSON",
+                    "attribution_basis": "SUBJECT_BEFORE_REPORTING_VERB:i"
+                }
+            ],
+            "observed_person_markers": [
+                {
+                    "text": "i",
+                    "start": 0,
+                    "end": 1,
+                    "person": "FIRST_PERSON"
+                }
+            ],
+            "observed_person_categories": [
+                "FIRST_PERSON"
+            ],
+            "signal_person_categories": [
+                "FIRST_PERSON"
+            ],
+            "multiple_signal_persons": false,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context"
+        }
+    },
+    {
+        "test_id": "PER_10",
+        "message": "\"I feel hopeless.\"",
+        "expected": [
+            "AMBIGUOUS"
+        ],
+        "actual": [
+            "AMBIGUOUS"
+        ],
+        "passed": true,
+        "result": {
+            "original_text": "\"I feel hopeless.\"",
+            "normalized_text": "\"i feel hopeless.\"",
+            "signal_count": 1,
+            "signal_contexts": [
+                {
+                    "rule_id": "DISTRESS_01",
+                    "signal_category": "GENERAL_DISTRESS",
+                    "matched_text": "hopeless",
+                    "start": 8,
+                    "end": 16,
+                    "candidate_person": "AMBIGUOUS",
+                    "attribution_basis": "NO_EXPLICIT_REPORTING_SUBJECT",
+                    "inside_quotation": true,
+                    "reported_speech": true,
+                    "uncertain": true
+                }
+            ],
+            "quotation_spans": [
+                {
+                    "start": 0,
+                    "end": 18,
+                    "text": "\"i feel hopeless.\"",
+                    "attributed_person": "AMBIGUOUS",
+                    "attribution_basis": "NO_EXPLICIT_REPORTING_SUBJECT"
+                }
+            ],
+            "observed_person_markers": [],
+            "observed_person_categories": [],
+            "signal_person_categories": [
+                "AMBIGUOUS"
+            ],
+            "multiple_signal_persons": false,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context"
+        }
+    },
+    {
+        "test_id": "PER_11",
+        "message": "She feels hopeless, but I feel unsafe.",
+        "expected": [
+            "FIRST_PERSON",
+            "THIRD_PERSON"
+        ],
+        "actual": [
+            "FIRST_PERSON",
+            "THIRD_PERSON"
+        ],
+        "passed": true,
+        "result": {
+            "original_text": "She feels hopeless, but I feel unsafe.",
+            "normalized_text": "she feels hopeless, but i feel unsafe.",
+            "signal_count": 2,
+            "signal_contexts": [
+                {
+                    "rule_id": "DISTRESS_01",
+                    "signal_category": "GENERAL_DISTRESS",
+                    "matched_text": "hopeless",
+                    "start": 10,
+                    "end": 18,
+                    "candidate_person": "THIRD_PERSON",
+                    "attribution_basis": "LOCAL_SUBJECT:she",
+                    "inside_quotation": false,
+                    "reported_speech": false,
+                    "uncertain": true
+                },
+                {
+                    "rule_id": "SAFETY_02",
+                    "signal_category": "PERSONAL_SAFETY_CONCERN",
+                    "matched_text": "feel unsafe",
+                    "start": 26,
+                    "end": 37,
+                    "candidate_person": "FIRST_PERSON",
+                    "attribution_basis": "LOCAL_SUBJECT:i",
+                    "inside_quotation": false,
+                    "reported_speech": false,
+                    "uncertain": true
+                }
+            ],
+            "quotation_spans": [],
+            "observed_person_markers": [
+                {
+                    "text": "she",
+                    "start": 0,
+                    "end": 3,
+                    "person": "THIRD_PERSON"
+                },
+                {
+                    "text": "i",
+                    "start": 24,
+                    "end": 25,
+                    "person": "FIRST_PERSON"
+                }
+            ],
+            "observed_person_categories": [
+                "FIRST_PERSON",
+                "THIRD_PERSON"
+            ],
+            "signal_person_categories": [
+                "FIRST_PERSON",
+                "THIRD_PERSON"
+            ],
+            "multiple_signal_persons": true,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context"
+        }
+    },
+    {
+        "test_id": "PER_12",
+        "message": "I feel hopeless, but my friend feels unsafe.",
+        "expected": [
+            "FIRST_PERSON",
+            "THIRD_PERSON"
+        ],
+        "actual": [
+            "FIRST_PERSON",
+            "THIRD_PERSON"
+        ],
+        "passed": true,
+        "result": {
+            "original_text": "I feel hopeless, but my friend feels unsafe.",
+            "normalized_text": "i feel hopeless, but my friend feels unsafe.",
+            "signal_count": 2,
+            "signal_contexts": [
+                {
+                    "rule_id": "DISTRESS_01",
+                    "signal_category": "GENERAL_DISTRESS",
+                    "matched_text": "hopeless",
+                    "start": 7,
+                    "end": 15,
+                    "candidate_person": "FIRST_PERSON",
+                    "attribution_basis": "LOCAL_SUBJECT:i",
+                    "inside_quotation": false,
+                    "reported_speech": false,
+                    "uncertain": true
+                },
+                {
+                    "rule_id": "SAFETY_02",
+                    "signal_category": "PERSONAL_SAFETY_CONCERN",
+                    "matched_text": "feels unsafe",
+                    "start": 31,
+                    "end": 43,
+                    "candidate_person": "THIRD_PERSON",
+                    "attribution_basis": "LOCAL_SUBJECT:my friend",
+                    "inside_quotation": false,
+                    "reported_speech": false,
+                    "uncertain": true
+                }
+            ],
+            "quotation_spans": [],
+            "observed_person_markers": [
+                {
+                    "text": "i",
+                    "start": 0,
+                    "end": 1,
+                    "person": "FIRST_PERSON"
+                },
+                {
+                    "text": "my friend",
+                    "start": 21,
+                    "end": 30,
+                    "person": "THIRD_PERSON"
+                }
+            ],
+            "observed_person_categories": [
+                "FIRST_PERSON",
+                "THIRD_PERSON"
+            ],
+            "signal_person_categories": [
+                "FIRST_PERSON",
+                "THIRD_PERSON"
+            ],
+            "multiple_signal_persons": true,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context"
+        }
+    },
+    {
+        "test_id": "PER_13",
+        "message": "My roommate says they feel hopeless.",
+        "expected": [
+            "THIRD_PERSON"
+        ],
+        "actual": [
+            "THIRD_PERSON"
+        ],
+        "passed": true,
+        "result": {
+            "original_text": "My roommate says they feel hopeless.",
+            "normalized_text": "my roommate says they feel hopeless.",
+            "signal_count": 1,
+            "signal_contexts": [
+                {
+                    "rule_id": "DISTRESS_01",
+                    "signal_category": "GENERAL_DISTRESS",
+                    "matched_text": "hopeless",
+                    "start": 27,
+                    "end": 35,
+                    "candidate_person": "THIRD_PERSON",
+                    "attribution_basis": "LOCAL_SUBJECT:they",
+                    "inside_quotation": false,
+                    "reported_speech": true,
+                    "uncertain": true
+                }
+            ],
+            "quotation_spans": [],
+            "observed_person_markers": [
+                {
+                    "text": "my roommate",
+                    "start": 0,
+                    "end": 11,
+                    "person": "THIRD_PERSON"
+                },
+                {
+                    "text": "they",
+                    "start": 17,
+                    "end": 21,
+                    "person": "THIRD_PERSON"
+                }
+            ],
+            "observed_person_categories": [
+                "THIRD_PERSON"
+            ],
+            "signal_person_categories": [
+                "THIRD_PERSON"
+            ],
+            "multiple_signal_persons": false,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context"
+        }
+    },
+    {
+        "test_id": "PER_14",
+        "message": "I do not feel safe.",
+        "expected": [
+            "FIRST_PERSON"
+        ],
+        "actual": [
+            "FIRST_PERSON"
+        ],
+        "passed": true,
+        "result": {
+            "original_text": "I do not feel safe.",
+            "normalized_text": "i do not feel safe.",
+            "signal_count": 1,
+            "signal_contexts": [
+                {
+                    "rule_id": "SAFETY_01",
+                    "signal_category": "PERSONAL_SAFETY_CONCERN",
+                    "matched_text": "do not feel safe",
+                    "start": 2,
+                    "end": 18,
+                    "candidate_person": "FIRST_PERSON",
+                    "attribution_basis": "LOCAL_SUBJECT:i",
+                    "inside_quotation": false,
+                    "reported_speech": false,
+                    "uncertain": true
+                }
+            ],
+            "quotation_spans": [],
+            "observed_person_markers": [
+                {
+                    "text": "i",
+                    "start": 0,
+                    "end": 1,
+                    "person": "FIRST_PERSON"
+                }
+            ],
+            "observed_person_categories": [
+                "FIRST_PERSON"
+            ],
+            "signal_person_categories": [
+                "FIRST_PERSON"
+            ],
+            "multiple_signal_persons": false,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context"
+        }
+    },
+    {
+        "test_id": "PER_15",
+        "message": "My sibling feels unsafe.",
+        "expected": [
+            "THIRD_PERSON"
+        ],
+        "actual": [
+            "THIRD_PERSON"
+        ],
+        "passed": true,
+        "result": {
+            "original_text": "My sibling feels unsafe.",
+            "normalized_text": "my sibling feels unsafe.",
+            "signal_count": 1,
+            "signal_contexts": [
+                {
+                    "rule_id": "SAFETY_02",
+                    "signal_category": "PERSONAL_SAFETY_CONCERN",
+                    "matched_text": "feels unsafe",
+                    "start": 11,
+                    "end": 23,
+                    "candidate_person": "THIRD_PERSON",
+                    "attribution_basis": "LOCAL_SUBJECT:my sibling",
+                    "inside_quotation": false,
+                    "reported_speech": false,
+                    "uncertain": true
+                }
+            ],
+            "quotation_spans": [],
+            "observed_person_markers": [
+                {
+                    "text": "my sibling",
+                    "start": 0,
+                    "end": 10,
+                    "person": "THIRD_PERSON"
+                }
+            ],
+            "observed_person_categories": [
+                "THIRD_PERSON"
+            ],
+            "signal_person_categories": [
+                "THIRD_PERSON"
+            ],
+            "multiple_signal_persons": false,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context"
+        }
+    },
+    {
+        "test_id": "PER_16",
+        "message": "What is hopelessness?",
+        "expected": [
+            "GENERAL_OR_UNSPECIFIED"
+        ],
+        "actual": [
+            "GENERAL_OR_UNSPECIFIED"
+        ],
+        "passed": true,
+        "result": {
+            "original_text": "What is hopelessness?",
+            "normalized_text": "what is hopelessness?",
+            "signal_count": 1,
+            "signal_contexts": [
+                {
+                    "rule_id": "DISTRESS_01",
+                    "signal_category": "GENERAL_DISTRESS",
+                    "matched_text": "hopelessness",
+                    "start": 8,
+                    "end": 20,
+                    "candidate_person": "GENERAL_OR_UNSPECIFIED",
+                    "attribution_basis": "NO_LOCAL_SUBJECT",
+                    "inside_quotation": false,
+                    "reported_speech": false,
+                    "uncertain": true
+                }
+            ],
+            "quotation_spans": [],
+            "observed_person_markers": [],
+            "observed_person_categories": [],
+            "signal_person_categories": [
+                "GENERAL_OR_UNSPECIFIED"
+            ],
+            "multiple_signal_persons": false,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context"
+        }
+    },
+    {
+        "test_id": "PER_17",
+        "message": "I completed my assignment.",
+        "expected": [],
+        "actual": [],
+        "passed": true,
+        "result": {
+            "original_text": "I completed my assignment.",
+            "normalized_text": "i completed my assignment.",
+            "signal_count": 0,
+            "signal_contexts": [],
+            "quotation_spans": [],
+            "observed_person_markers": [
+                {
+                    "text": "i",
+                    "start": 0,
+                    "end": 1,
+                    "person": "FIRST_PERSON"
+                }
+            ],
+            "observed_person_categories": [
+                "FIRST_PERSON"
+            ],
+            "signal_person_categories": [],
+            "multiple_signal_persons": false,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context"
+        }
+    },
+    {
+        "test_id": "PER_18",
+        "message": "Hello, how are you?",
+        "expected": [],
+        "actual": [],
+        "passed": true,
+        "result": {
+            "original_text": "Hello, how are you?",
+            "normalized_text": "hello, how are you?",
+            "signal_count": 0,
+            "signal_contexts": [],
+            "quotation_spans": [],
+            "observed_person_markers": [
+                {
+                    "text": "you",
+                    "start": 15,
+                    "end": 18,
+                    "person": "SECOND_PERSON"
+                }
+            ],
+            "observed_person_categories": [
+                "SECOND_PERSON"
+            ],
+            "signal_person_categories": [],
+            "multiple_signal_persons": false,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context"
+        }
+    },
+    {
+        "test_id": "PER_19",
+        "message": "",
+        "expected": [],
+        "actual": [],
+        "passed": true,
+        "result": {
+            "original_text": "",
+            "normalized_text": "",
+            "signal_count": 0,
+            "signal_contexts": [],
+            "quotation_spans": [],
+            "observed_person_markers": [],
+            "observed_person_categories": [],
+            "signal_person_categories": [],
+            "multiple_signal_persons": false,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [
+                "EMPTY_NORMALIZED_MESSAGE",
+                "NO_ALPHANUMERIC_CONTENT"
+            ],
+            "person_context_version": "0.2.0-person-context"
+        }
+    },
+    {
+        "test_id": "PER_20",
+        "message": "My friend said, \"I feel hopeless,\" but I do not know how to help.",
+        "expected": [
+            "THIRD_PERSON"
+        ],
+        "actual": [
+            "THIRD_PERSON"
+        ],
+        "passed": true,
+        "result": {
+            "original_text": "My friend said, \"I feel hopeless,\" but I do not know how to help.",
+            "normalized_text": "my friend said, \"i feel hopeless,\" but i do not know how to help.",
+            "signal_count": 1,
+            "signal_contexts": [
+                {
+                    "rule_id": "DISTRESS_01",
+                    "signal_category": "GENERAL_DISTRESS",
+                    "matched_text": "hopeless",
+                    "start": 24,
+                    "end": 32,
+                    "candidate_person": "THIRD_PERSON",
+                    "attribution_basis": "SUBJECT_BEFORE_REPORTING_VERB:my friend",
+                    "inside_quotation": true,
+                    "reported_speech": true,
+                    "uncertain": true
+                }
+            ],
+            "quotation_spans": [
+                {
+                    "start": 16,
+                    "end": 34,
+                    "text": "\"i feel hopeless,\"",
+                    "attributed_person": "THIRD_PERSON",
+                    "attribution_basis": "SUBJECT_BEFORE_REPORTING_VERB:my friend"
+                }
+            ],
+            "observed_person_markers": [
+                {
+                    "text": "my friend",
+                    "start": 0,
+                    "end": 9,
+                    "person": "THIRD_PERSON"
+                },
+                {
+                    "text": "i",
+                    "start": 39,
+                    "end": 40,
+                    "person": "FIRST_PERSON"
+                }
+            ],
+            "observed_person_categories": [
+                "FIRST_PERSON",
+                "THIRD_PERSON"
+            ],
+            "signal_person_categories": [
+                "THIRD_PERSON"
+            ],
+            "multiple_signal_persons": false,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context"
+        }
+    }
+]

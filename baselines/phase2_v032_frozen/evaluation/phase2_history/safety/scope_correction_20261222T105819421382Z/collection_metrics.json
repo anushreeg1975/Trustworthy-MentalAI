@@ -1,0 +1,32 @@
+{
+  "ADDITIONAL_12": {
+    "total": 12,
+    "previous_passed": 12,
+    "current_passed": 12,
+    "regressions": 0
+  },
+  "BOUNDARY_12": {
+    "total": 12,
+    "previous_passed": 12,
+    "current_passed": 12,
+    "regressions": 0
+  },
+  "ORIGINAL_63": {
+    "total": 63,
+    "previous_passed": 60,
+    "current_passed": 60,
+    "regressions": 0
+  },
+  "PRELIMINARY_16": {
+    "total": 16,
+    "previous_passed": 16,
+    "current_passed": 16,
+    "regressions": 0
+  },
+  "SCOPE_24": {
+    "total": 24,
+    "previous_passed": 20,
+    "current_passed": 24,
+    "regressions": 0
+  }
+}

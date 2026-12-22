@@ -1,0 +1,34 @@
+{
+  "recorded_utc": "2026-12-22T11:53:27.995545+00:00",
+  "python_version": "3.13.0",
+  "python_implementation": "CPython",
+  "operating_system": "Windows",
+  "operating_system_release": "11",
+  "architecture": "AMD64",
+  "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "model_device": "cpu",
+  "dependencies": {
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "torch": "2.14.0",
+    "transformers": "5.17.0",
+    "sentence-transformers": "6.1.0",
+    "huggingface-hub": "1.32.0",
+    "scikit-learn": "1.9.0",
+    "matplotlib": "3.11.0",
+    "scipy": "1.17.1",
+    "tokenizers": "0.23.2",
+    "safetensors": "0.8.0",
+    "sentencepiece": null,
+    "protobuf": "7.36.0",
+    "ipython": "9.17.1",
+    "ipykernel": "7.3.0",
+    "pytest": "9.1.1"
+  },
+  "environment_flags": {
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "HF_HUB_DISABLE_TELEMETRY": "1",
+    "TOKENIZERS_PARALLELISM": "false"
+  }
+}

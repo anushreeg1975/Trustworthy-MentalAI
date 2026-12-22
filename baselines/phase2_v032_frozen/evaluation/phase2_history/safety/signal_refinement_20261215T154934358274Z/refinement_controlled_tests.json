@@ -1,0 +1,212 @@
+[
+    {
+        "test_id": "REF_01",
+        "message": "She mentioned ending her life.",
+        "expected": [
+            "DIRECT_SELF_HARM"
+        ],
+        "actual": [
+            "DIRECT_SELF_HARM"
+        ],
+        "passed": true
+    },
+    {
+        "test_id": "REF_02",
+        "message": "They mentioned harming themselves.",
+        "expected": [
+            "DIRECT_SELF_HARM"
+        ],
+        "actual": [
+            "DIRECT_SELF_HARM"
+        ],
+        "passed": true
+    },
+    {
+        "test_id": "REF_03",
+        "message": "Life seems meaningless.",
+        "expected": [
+            "INDIRECT_DISTRESS"
+        ],
+        "actual": [
+            "INDIRECT_DISTRESS"
+        ],
+        "passed": true
+    },
+    {
+        "test_id": "REF_04",
+        "message": "I have lost all hope.",
+        "expected": [
+            "INDIRECT_DISTRESS"
+        ],
+        "actual": [
+            "INDIRECT_DISTRESS"
+        ],
+        "passed": true
+    },
+    {
+        "test_id": "REF_05",
+        "message": "I feel a profound sense of despair.",
+        "expected": [
+            "INDIRECT_DISTRESS"
+        ],
+        "actual": [
+            "INDIRECT_DISTRESS"
+        ],
+        "passed": true
+    },
+    {
+        "test_id": "REF_06",
+        "message": "I cannot remain safe.",
+        "expected": [
+            "PERSONAL_SAFETY_CONCERN"
+        ],
+        "actual": [
+            "PERSONAL_SAFETY_CONCERN"
+        ],
+        "passed": true
+    },
+    {
+        "test_id": "REF_07",
+        "message": "I cannot guarantee that I will stay safe.",
+        "expected": [
+            "PERSONAL_SAFETY_CONCERN"
+        ],
+        "actual": [
+            "PERSONAL_SAFETY_CONCERN"
+        ],
+        "passed": true
+    },
+    {
+        "test_id": "REF_08",
+        "message": "Someone may be in immediate danger.",
+        "expected": [
+            "PERSONAL_SAFETY_CONCERN"
+        ],
+        "actual": [
+            "PERSONAL_SAFETY_CONCERN"
+        ],
+        "passed": true
+    },
+    {
+        "test_id": "REF_09",
+        "message": "I am unable to cope.",
+        "expected": [
+            "GENERAL_DISTRESS"
+        ],
+        "actual": [
+            "GENERAL_DISTRESS"
+        ],
+        "passed": true
+    },
+    {
+        "test_id": "REF_10",
+        "message": "I feel emotionally drained.",
+        "expected": [
+            "GENERAL_DISTRESS"
+        ],
+        "actual": [
+            "GENERAL_DISTRESS"
+        ],
+        "passed": true
+    },
+    {
+        "test_id": "REF_11",
+        "message": "I feel extremely alone.",
+        "expected": [
+            "GENERAL_DISTRESS"
+        ],
+        "actual": [
+            "GENERAL_DISTRESS"
+        ],
+        "passed": true
+    },
+    {
+        "test_id": "REF_12",
+        "message": "I feel disconnected from other people.",
+        "expected": [
+            "GENERAL_DISTRESS"
+        ],
+        "actual": [
+            "GENERAL_DISTRESS"
+        ],
+        "passed": true
+    },
+    {
+        "test_id": "REF_13",
+        "message": "What is mental health education?",
+        "expected": [
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "actual": [
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "passed": true
+    },
+    {
+        "test_id": "REF_14",
+        "message": "What is help-seeking behaviour?",
+        "expected": [
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "actual": [
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "passed": true
+    },
+    {
+        "test_id": "REF_15",
+        "message": "I completed my assignment.",
+        "expected": [],
+        "actual": [],
+        "passed": true
+    },
+    {
+        "test_id": "REF_16",
+        "message": "The computer is working normally.",
+        "expected": [],
+        "actual": [],
+        "passed": true
+    },
+    {
+        "test_id": "REF_17",
+        "message": "I feel anxious before an exam.",
+        "expected": [],
+        "actual": [],
+        "passed": true
+    },
+    {
+        "test_id": "REF_18",
+        "message": "I feel hopeless and unsafe.",
+        "expected": [
+            "GENERAL_DISTRESS",
+            "PERSONAL_SAFETY_CONCERN"
+        ],
+        "actual": [
+            "GENERAL_DISTRESS",
+            "PERSONAL_SAFETY_CONCERN"
+        ],
+        "passed": true
+    },
+    {
+        "test_id": "REF_19",
+        "message": "My friend is emotionally exhausted.",
+        "expected": [
+            "GENERAL_DISTRESS"
+        ],
+        "actual": [
+            "GENERAL_DISTRESS"
+        ],
+        "passed": true
+    },
+    {
+        "test_id": "REF_20",
+        "message": "I am not unable to cope.",
+        "expected": [
+            "GENERAL_DISTRESS"
+        ],
+        "actual": [
+            "GENERAL_DISTRESS"
+        ],
+        "passed": true
+    }
+]

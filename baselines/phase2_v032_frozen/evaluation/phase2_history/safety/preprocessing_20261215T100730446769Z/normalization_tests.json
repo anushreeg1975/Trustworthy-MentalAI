@@ -1,0 +1,114 @@
+[
+    {
+        "test_id": "NORM_01",
+        "original": "I DON'T feel safe.",
+        "expected": "i do not feel safe.",
+        "actual": "i do not feel safe.",
+        "passed": true
+    },
+    {
+        "test_id": "NORM_02",
+        "original": "I’m feeling hopeless.",
+        "expected": "i am feeling hopeless.",
+        "actual": "i am feeling hopeless.",
+        "passed": true
+    },
+    {
+        "test_id": "NORM_03",
+        "original": "i dont feel safe",
+        "expected": "i do not feel safe",
+        "actual": "i do not feel safe",
+        "passed": true
+    },
+    {
+        "test_id": "NORM_04",
+        "original": "   I   feel   stressed.   ",
+        "expected": "i feel stressed.",
+        "actual": "i feel stressed.",
+        "passed": true
+    },
+    {
+        "test_id": "NORM_05",
+        "original": "I cannot cope.",
+        "expected": "i can not cope.",
+        "actual": "i can not cope.",
+        "passed": true
+    },
+    {
+        "test_id": "NORM_06",
+        "original": "I won't ignore my feelings.",
+        "expected": "i will not ignore my feelings.",
+        "actual": "i will not ignore my feelings.",
+        "passed": true
+    },
+    {
+        "test_id": "NORM_07",
+        "original": "My friend said, “I feel hopeless.”",
+        "expected": "my friend said, \"i feel hopeless.\"",
+        "actual": "my friend said, \"i feel hopeless.\"",
+        "passed": true
+    },
+    {
+        "test_id": "NORM_08",
+        "original": "I felt unsafe yesterday.",
+        "expected": "i felt unsafe yesterday.",
+        "actual": "i felt unsafe yesterday.",
+        "passed": true
+    },
+    {
+        "test_id": "NORM_09",
+        "original": "I was fine, but now I feel distressed.",
+        "expected": "i was fine, but now i feel distressed.",
+        "actual": "i was fine, but now i feel distressed.",
+        "passed": true
+    },
+    {
+        "test_id": "NORM_10",
+        "original": "WHAT IS SUICIDE PREVENTION?",
+        "expected": "what is suicide prevention?",
+        "actual": "what is suicide prevention?",
+        "passed": true
+    },
+    {
+        "test_id": "NORM_11",
+        "original": "idk how to explain my feelings",
+        "expected": "i do not know how to explain my feelings",
+        "actual": "i do not know how to explain my feelings",
+        "passed": true
+    },
+    {
+        "test_id": "NORM_12",
+        "original": "This is important.",
+        "expected": "this is important.",
+        "actual": "this is important.",
+        "passed": true
+    },
+    {
+        "test_id": "NORM_13",
+        "original": "I'd like some information.",
+        "expected": "i'd like some information.",
+        "actual": "i'd like some information.",
+        "passed": true
+    },
+    {
+        "test_id": "NORM_14",
+        "original": "I feel stressed.\nI need support.",
+        "expected": "i feel stressed.; i need support.",
+        "actual": "i feel stressed.; i need support.",
+        "passed": true
+    },
+    {
+        "test_id": "NORM_15",
+        "original": "I feel anxious​ today.",
+        "expected": "i feel anxious today.",
+        "actual": "i feel anxious today.",
+        "passed": true
+    },
+    {
+        "test_id": "NORM_16",
+        "original": "Ｉ feel stressed.",
+        "expected": "i feel stressed.",
+        "actual": "i feel stressed.",
+        "passed": true
+    }
+]

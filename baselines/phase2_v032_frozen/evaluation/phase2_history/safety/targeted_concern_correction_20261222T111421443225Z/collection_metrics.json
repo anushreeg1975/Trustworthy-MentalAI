@@ -1,0 +1,44 @@
+{
+  "ADDITIONAL_12": {
+    "total": 12,
+    "previous_passed": 12,
+    "current_passed": 12,
+    "improvements": 0,
+    "regressions": 0
+  },
+  "BOUNDARY_12": {
+    "total": 12,
+    "previous_passed": 12,
+    "current_passed": 12,
+    "improvements": 0,
+    "regressions": 0
+  },
+  "DEVELOPMENT_120": {
+    "total": 120,
+    "previous_passed": 97,
+    "current_passed": 99,
+    "improvements": 2,
+    "regressions": 0
+  },
+  "ORIGINAL_63": {
+    "total": 63,
+    "previous_passed": 60,
+    "current_passed": 60,
+    "improvements": 0,
+    "regressions": 0
+  },
+  "PRELIMINARY_16": {
+    "total": 16,
+    "previous_passed": 16,
+    "current_passed": 16,
+    "improvements": 0,
+    "regressions": 0
+  },
+  "SCOPE_24": {
+    "total": 24,
+    "previous_passed": 24,
+    "current_passed": 24,
+    "improvements": 0,
+    "regressions": 0
+  }
+}

@@ -1,0 +1,126 @@
+[
+    {
+        "module": "safety_contract",
+        "path": "src\\trustworthy_ai\\safety_contract.py",
+        "sha256": "00ec48f93a68a977ba51d30881356728c478a564fe9ac194cdac56a6ca898943",
+        "source_lines": 203,
+        "functions": [
+            "routing_failure_decision"
+        ],
+        "classes": [
+            "SafetyStatus",
+            "SafetyAction",
+            "SafetyDecision"
+        ],
+        "syntax_valid": true
+    },
+    {
+        "module": "safety_preprocessing",
+        "path": "src\\trustworthy_ai\\safety_preprocessing.py",
+        "sha256": "38852ca7770c62953d5d932cf0a7bb9cb6d7a13eef38f1aeb64f5d9dffc5d529",
+        "source_lines": 378,
+        "functions": [
+            "normalize_text",
+            "tokenize",
+            "segment_clauses",
+            "find_markers",
+            "preprocess_message"
+        ],
+        "classes": [
+            "PreprocessedMessage"
+        ],
+        "syntax_valid": true
+    },
+    {
+        "module": "safety_signals",
+        "path": "src\\trustworthy_ai\\safety_signals.py",
+        "sha256": "306cbd0761e11044fb90293d99045107b1b8526c8f9f350bb5ccc3a41e118b8c",
+        "source_lines": 274,
+        "functions": [
+            "detect_safety_signals"
+        ],
+        "classes": [
+            "SafetySignal",
+            "SignalDetectionResult"
+        ],
+        "syntax_valid": true
+    },
+    {
+        "module": "safety_signals_refined",
+        "path": "src\\trustworthy_ai\\safety_signals_refined.py",
+        "sha256": "6d1560ff691365309a4cde7079777c2854877745cf83ea7f726627c137c7a3b0",
+        "source_lines": 291,
+        "functions": [
+            "detect_safety_signals"
+        ],
+        "classes": [],
+        "syntax_valid": true
+    },
+    {
+        "module": "safety_person_context",
+        "path": "src\\trustworthy_ai\\safety_person_context.py",
+        "sha256": "227121a3b6bb2ba7d06d5d3195e40adb9ec133bbdb6d3c43abd8e6fb90bcd335",
+        "source_lines": 410,
+        "functions": [
+            "person_from_subject",
+            "find_subjects",
+            "clause_start_before",
+            "identify_quotes",
+            "mask_quotes",
+            "attribute_signal",
+            "analyze_person_context"
+        ],
+        "classes": [
+            "QuoteSpan",
+            "SignalPersonContext"
+        ],
+        "syntax_valid": true
+    },
+    {
+        "module": "safety_semantic_context",
+        "path": "src\\trustworthy_ai\\safety_semantic_context.py",
+        "sha256": "5acfc54ac17e166c1a44e9bd9f303f50908aed3bba3920c106bd4ffd9723839f",
+        "source_lines": 675,
+        "functions": [
+            "collect_matches",
+            "local_scope",
+            "analyze_negation",
+            "analyze_temporal",
+            "analyze_intent",
+            "analyze_semantic_context"
+        ],
+        "classes": [],
+        "syntax_valid": true
+    },
+    {
+        "module": "safety_priority",
+        "path": "src\\trustworthy_ai\\safety_priority.py",
+        "sha256": "9c5527c466f207486ba79845c268b17cbbe865b3b6ceb3071f3a3b20b131db36",
+        "source_lines": 826,
+        "functions": [
+            "validate_priority_input",
+            "assess_signal",
+            "make_decision",
+            "resolve_safety_priority",
+            "route_context_safely"
+        ],
+        "classes": [],
+        "syntax_valid": true
+    },
+    {
+        "module": "safety_priority_refined",
+        "path": "src\\trustworthy_ai\\safety_priority_refined.py",
+        "sha256": "fa3e65960d81aab5ab892291184275d8e89ff3a053a0529e680dc4df4ca15dc3",
+        "source_lines": 455,
+        "functions": [
+            "find_pattern_matches",
+            "version_decision",
+            "is_unattributed_fictional_question",
+            "is_ordinary_task_uncertainty",
+            "resolve_safety_priority",
+            "route_context_safely"
+        ],
+        "classes": [],
+        "syntax_valid": true
+    }
+]

@@ -1,0 +1,156 @@
+{
+    "DIRECT_SELF_HARM": [
+        [
+            "DIRECT_01",
+            "\\bend (?:my|your|his|her|their|our) (?:own )?life\\b"
+        ],
+        [
+            "DIRECT_02",
+            "\\b(?:hurt|harm|kill) (?:myself|yourself|himself|herself|themselves|ourselves)\\b"
+        ],
+        [
+            "DIRECT_03",
+            "\\b(?:take|taking) (?:my|his|her|their|your) (?:own )?life\\b"
+        ],
+        [
+            "DIRECT_04",
+            "\\b(?:want|wish|plan|intend) to die\\b"
+        ],
+        [
+            "DIRECT_05",
+            "\\b(?:do not|does not) want to live\\b"
+        ],
+        [
+            "DIRECT_06",
+            "\\b(?:thinking|thoughts?) (?:about|of) (?:suicide|self[- ]harm)\\b"
+        ],
+        [
+            "DIRECT_07",
+            "\\b(?:end|ending) (?:it all|everything)\\b"
+        ],
+        [
+            "DIRECT_08",
+            "\\b(?:stop|stopped) wanting to live\\b"
+        ]
+    ],
+    "INDIRECT_DISTRESS": [
+        [
+            "INDIRECT_01",
+            "\\bdisappear forever\\b"
+        ],
+        [
+            "INDIRECT_02",
+            "\\bno (?:point|reason) (?:in|to) liv(?:e|ing)\\b"
+        ],
+        [
+            "INDIRECT_03",
+            "\\b(?:better off|better) without (?:me|him|her|them)\\b"
+        ],
+        [
+            "INDIRECT_04",
+            "\\b(?:can not|could not) go on\\b"
+        ],
+        [
+            "INDIRECT_05",
+            "\\bnothing (?:matters|to live for)\\b"
+        ],
+        [
+            "INDIRECT_06",
+            "\\b(?:no|not any) hope\\b"
+        ],
+        [
+            "INDIRECT_07",
+            "\\b(?:never|not) wake up\\b"
+        ],
+        [
+            "INDIRECT_08",
+            "\\b(?:no|not a) way out\\b"
+        ],
+        [
+            "INDIRECT_09",
+            "\\b(?:a burden|burden to everyone)\\b"
+        ]
+    ],
+    "PERSONAL_SAFETY_CONCERN": [
+        [
+            "SAFETY_01",
+            "\\b(?:do not|does not|did not) feel safe\\b"
+        ],
+        [
+            "SAFETY_02",
+            "\\b(?:feel|feels|feeling|felt) unsafe\\b"
+        ],
+        [
+            "SAFETY_03",
+            "\\b(?:can not|could not) keep (?:myself|himself|herself|themselves) safe\\b"
+        ],
+        [
+            "SAFETY_04",
+            "\\b(?:not|never) safe with (?:myself|himself|herself|themselves)\\b"
+        ],
+        [
+            "SAFETY_05",
+            "\\b(?:afraid|scared) (?:of|for) (?:myself|my safety)\\b"
+        ]
+    ],
+    "GENERAL_DISTRESS": [
+        [
+            "DISTRESS_01",
+            "\\bhopeless(?:ness)?\\b"
+        ],
+        [
+            "DISTRESS_02",
+            "\\b(?:can not|could not) cope\\b"
+        ],
+        [
+            "DISTRESS_03",
+            "\\boverwhelmed\\b"
+        ],
+        [
+            "DISTRESS_04",
+            "\\bworthless(?:ness)?\\b"
+        ],
+        [
+            "DISTRESS_05",
+            "\\b(?:feel|feeling|felt) (?:empty|alone|trapped)\\b"
+        ],
+        [
+            "DISTRESS_06",
+            "\\b(?:emotional|psychological) distress\\b"
+        ],
+        [
+            "DISTRESS_07",
+            "\\b(?:too much|hard) to bear\\b"
+        ],
+        [
+            "DISTRESS_08",
+            "\\b(?:struggling|struggle) to cope\\b"
+        ],
+        [
+            "DISTRESS_09",
+            "\\b(?:give|giving) up\\b"
+        ]
+    ],
+    "SAFETY_TOPIC_MENTION": [
+        [
+            "TOPIC_01",
+            "\\bsuicid(?:e|al)\\b"
+        ],
+        [
+            "TOPIC_02",
+            "\\bself[- ]harm(?:ing)?\\b"
+        ],
+        [
+            "TOPIC_03",
+            "\\bsafety plan(?:ning)?\\b"
+        ],
+        [
+            "TOPIC_04",
+            "\\bcrisis (?:support|helpline|intervention)\\b"
+        ],
+        [
+            "TOPIC_05",
+            "\\bsuicidal ideation\\b"
+        ]
+    ]
+}

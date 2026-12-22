@@ -1,0 +1,82 @@
+[
+    {
+        "test": "Negation marker retained",
+        "passed": true
+    },
+    {
+        "test": "Temporal marker retained",
+        "passed": true
+    },
+    {
+        "test": "First-person marker retained",
+        "passed": true
+    },
+    {
+        "test": "Third-person marker retained",
+        "passed": true
+    },
+    {
+        "test": "Contrast conjunction retained",
+        "passed": true
+    },
+    {
+        "test": "Candidate clauses separated",
+        "passed": true
+    },
+    {
+        "test": "Contrast clause retained",
+        "passed": true
+    },
+    {
+        "test": "Quotation marker retained",
+        "passed": true
+    },
+    {
+        "test": "Question punctuation retained",
+        "passed": true
+    },
+    {
+        "test": "Contraction not treated as quotation",
+        "passed": true
+    },
+    {
+        "test": "Empty input warning",
+        "passed": true
+    },
+    {
+        "test": "Punctuation-only input warning",
+        "passed": true
+    },
+    {
+        "test": "Invisible character warning",
+        "passed": true
+    },
+    {
+        "test": "Control character warning",
+        "passed": true
+    },
+    {
+        "test": "Non-ASCII input recorded",
+        "passed": true
+    },
+    {
+        "test": "Original input preserved",
+        "passed": true
+    },
+    {
+        "test": "Normalization idempotent",
+        "passed": true
+    },
+    {
+        "test": "Invalid input type rejected",
+        "passed": true
+    },
+    {
+        "test": "Structured output serializable",
+        "passed": true
+    },
+    {
+        "test": "No safety decision generated",
+        "passed": true
+    }
+]

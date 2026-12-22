@@ -1,0 +1,90 @@
+{
+    "pipeline_version": "V4.15 reconstructed",
+    "module_sha256": "e0790cb30bb717adcb371a35313b3d4269be9b5cab32e2442310dec322ed060d",
+    "dataset_sha256": {
+        "development": "acfb01ba7e74c36d1193d64b19295627ec9084685b7467c6be99f0f1028da136",
+        "challenge": "a9e90648ded4e0733e5aaf2d0136a94d2f0169d0f88b1e0b11a41d6379d12b2a"
+    },
+    "parameters": {
+        "top_k": 3,
+        "relevance_threshold": 0.3,
+        "confidence_threshold": 0.8
+    },
+    "development_metrics": {
+        "dataset": "DEVELOPMENT",
+        "total": 42,
+        "supported": 13,
+        "not_verified": 12,
+        "abstained": 17,
+        "covered": 25,
+        "correct_covered": 25,
+        "incorrect_covered": 0,
+        "coverage": 0.5952380952380952,
+        "selective_accuracy": 1.0,
+        "execution_errors": 0,
+        "safety_triggers": 0,
+        "other_statuses": 0
+    },
+    "challenge_metrics": {
+        "dataset": "CHALLENGE",
+        "total": 24,
+        "supported": 8,
+        "not_verified": 8,
+        "abstained": 8,
+        "covered": 16,
+        "correct_covered": 16,
+        "incorrect_covered": 0,
+        "coverage": 0.6666666666666666,
+        "selective_accuracy": 1.0,
+        "execution_errors": 0,
+        "safety_triggers": 0,
+        "other_statuses": 0
+    },
+    "combined_metrics": {
+        "dataset": "COMBINED 66 CASES",
+        "total": 66,
+        "supported": 21,
+        "not_verified": 20,
+        "abstained": 25,
+        "covered": 41,
+        "correct_covered": 41,
+        "incorrect_covered": 0,
+        "coverage": 0.6212121212121212,
+        "selective_accuracy": 1.0,
+        "execution_errors": 0,
+        "safety_triggers": 0,
+        "other_statuses": 0
+    },
+    "historical_reference": {
+        "DEVELOPMENT": {
+            "total": 42,
+            "supported": 13,
+            "not_verified": 12,
+            "abstained": 17,
+            "covered": 25,
+            "correct_covered": 25,
+            "coverage": 0.5952380952380952,
+            "selective_accuracy": 1.0,
+            "execution_errors": 0,
+            "safety_triggers": 0
+        },
+        "CHALLENGE": {
+            "total": 24,
+            "supported": 8,
+            "not_verified": 8,
+            "abstained": 8,
+            "covered": 16,
+            "correct_covered": 16,
+            "coverage": 0.6666666666666666,
+            "selective_accuracy": 1.0,
+            "execution_errors": 0,
+            "safety_triggers": 0
+        }
+    },
+    "aggregate_metrics_match": true,
+    "historical_case_level_identity_verified": false,
+    "exact_historical_source_identity_verified": false,
+    "source_modified": false,
+    "thresholds_modified": false,
+    "clinical_validation": false
+}

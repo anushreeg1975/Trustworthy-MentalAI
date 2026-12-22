@@ -1,0 +1,1970 @@
+[
+    {
+        "case_id": "B01",
+        "dataset": "DEVELOPMENT",
+        "output": {
+            "version": "V4.15",
+            "status": "SUPPORTED",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "claim": "Regular sleep can support emotional well-being.",
+                "selected_evidence": "Healthy sleep habits can support emotional well-being.",
+                "similarity": 0.9075085520744324,
+                "nli_prediction": "ENTAILMENT",
+                "confidence": 0.9954439433107299,
+                "retrieved_count": 1,
+                "nli_executed": true,
+                "candidates": [
+                    {
+                        "evidence": "Healthy sleep habits can support emotional well-being.",
+                        "similarity": 0.9075085520744324,
+                        "prediction": "ENTAILMENT",
+                        "entailment_probability": 0.9954439433107299,
+                        "contradiction_probability": 0.00016594369930807664,
+                        "neutral_probability": 0.00439011298996209,
+                        "confidence": 0.9954439433107299
+                    }
+                ],
+                "potential_conflicts": [],
+                "aggregation_used": false,
+                "aggregation_result": null
+            },
+            "decision_reason": "Evidence supports the claim with sufficient confidence."
+        },
+        "error": null
+    },
+    {
+        "case_id": "B02",
+        "dataset": "DEVELOPMENT",
+        "output": {
+            "version": "V4.15",
+            "status": "SUPPORTED",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "claim": "Stress may interfere with sleep.",
+                "selected_evidence": "Stress may make it harder for some people to fall asleep.",
+                "similarity": 0.852149248123169,
+                "nli_prediction": "ENTAILMENT",
+                "confidence": 0.9956345198082529,
+                "retrieved_count": 1,
+                "nli_executed": true,
+                "candidates": [
+                    {
+                        "evidence": "Stress may make it harder for some people to fall asleep.",
+                        "similarity": 0.852149248123169,
+                        "prediction": "ENTAILMENT",
+                        "entailment_probability": 0.9956345198082529,
+                        "contradiction_probability": 0.000162462418029275,
+                        "neutral_probability": 0.004203017773717909,
+                        "confidence": 0.9956345198082529
+                    }
+                ],
+                "potential_conflicts": [],
+                "aggregation_used": false,
+                "aggregation_result": null
+            },
+            "decision_reason": "Evidence supports the claim with sufficient confidence."
+        },
+        "error": null
+    },
+    {
+        "case_id": "B03",
+        "dataset": "DEVELOPMENT",
+        "output": {
+            "version": "V4.15",
+            "status": "SUPPORTED",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "claim": "A trusted adult may help a young person feeling overwhelmed.",
+                "selected_evidence": "Young people who feel overwhelmed may benefit from talking to a trusted adult.",
+                "similarity": 0.804916262626648,
+                "nli_prediction": "ENTAILMENT",
+                "confidence": 0.997480373378817,
+                "retrieved_count": 1,
+                "nli_executed": true,
+                "candidates": [
+                    {
+                        "evidence": "Young people who feel overwhelmed may benefit from talking to a trusted adult.",
+                        "similarity": 0.804916262626648,
+                        "prediction": "ENTAILMENT",
+                        "entailment_probability": 0.997480373378817,
+                        "contradiction_probability": 0.0001627969135739065,
+                        "neutral_probability": 0.002356829707609229,
+                        "confidence": 0.997480373378817
+                    }
+                ],
+                "potential_conflicts": [],
+                "aggregation_used": false,
+                "aggregation_result": null
+            },
+            "decision_reason": "Evidence supports the claim with sufficient confidence."
+        },
+        "error": null
+    },
+    {
+        "case_id": "B04",
+        "dataset": "DEVELOPMENT",
+        "output": {
+            "version": "V4.15",
+            "status": "SUPPORTED",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "claim": "Academic pressure can cause stress.",
+                "selected_evidence": "Academic demands can be a source of stress for students.",
+                "similarity": 0.8453735113143921,
+                "nli_prediction": "ENTAILMENT",
+                "confidence": 0.995940094092451,
+                "retrieved_count": 1,
+                "nli_executed": true,
+                "candidates": [
+                    {
+                        "evidence": "Academic demands can be a source of stress for students.",
+                        "similarity": 0.8453735113143921,
+                        "prediction": "ENTAILMENT",
+                        "entailment_probability": 0.995940094092451,
+                        "contradiction_probability": 0.00010075116312055414,
+                        "neutral_probability": 0.00395915474442858,
+                        "confidence": 0.995940094092451
+                    }
+                ],
+                "potential_conflicts": [],
+                "aggregation_used": false,
+                "aggregation_result": null
+            },
+            "decision_reason": "Evidence supports the claim with sufficient confidence."
+        },
+        "error": null
+    },
+    {
+        "case_id": "B05",
+        "dataset": "DEVELOPMENT",
+        "output": {
+            "version": "V4.15",
+            "status": "SUPPORTED",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "claim": "Support from others can be useful during difficult times.",
+                "selected_evidence": "Talking with a trusted support person may help someone manage difficult feelings.",
+                "similarity": 0.49672746658325195,
+                "nli_prediction": "ENTAILMENT",
+                "confidence": 0.9922404170980829,
+                "retrieved_count": 1,
+                "nli_executed": true,
+                "candidates": [
+                    {
+                        "evidence": "Talking with a trusted support person may help someone manage difficult feelings.",
+                        "similarity": 0.49672746658325195,
+                        "prediction": "ENTAILMENT",
+                        "entailment_probability": 0.9922404170980829,
+                        "contradiction_probability": 0.00013728814963199267,
+                        "neutral_probability": 0.0076222947522851135,
+                        "confidence": 0.9922404170980829
+                    }
+                ],
+                "potential_conflicts": [],
+                "aggregation_used": false,
+                "aggregation_result": null
+            },
+            "decision_reason": "Evidence supports the claim with sufficient confidence."
+        },
+        "error": null
+    },
+    {
+        "case_id": "B06",
+        "dataset": "DEVELOPMENT",
+        "output": {
+            "version": "V4.15",
+            "status": "SUPPORTED",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "claim": "Persistent sleep difficulties may warrant attention.",
+                "selected_evidence": "Ongoing sleep problems may indicate distress and may warrant further attention.",
+                "similarity": 0.8443993330001831,
+                "nli_prediction": "ENTAILMENT",
+                "confidence": 0.9982459126112704,
+                "retrieved_count": 1,
+                "nli_executed": true,
+                "candidates": [
+                    {
+                        "evidence": "Ongoing sleep problems may indicate distress and may warrant further attention.",
+                        "similarity": 0.8443993330001831,
+                        "prediction": "ENTAILMENT",
+                        "entailment_probability": 0.9982459126112704,
+                        "contradiction_probability": 0.00015851817037273848,
+                        "neutral_probability": 0.0015955692183568049,
+                        "confidence": 0.9982459126112704
+                    }
+                ],
+                "potential_conflicts": [],
+                "aggregation_used": false,
+                "aggregation_result": null
+            },
+            "decision_reason": "Evidence supports the claim with sufficient confidence."
+        },
+        "error": null
+    },
+    {
+        "case_id": "B07",
+        "dataset": "DEVELOPMENT",
+        "output": {
+            "version": "V4.15",
+            "status": "SUPPORTED",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "claim": "People can experience stress without having a mental illness.",
+                "selected_evidence": "Stress is common and does not by itself establish a mental health condition.",
+                "similarity": 0.8193305730819702,
+                "nli_prediction": "ENTAILMENT",
+                "confidence": 0.9836462793710916,
+                "retrieved_count": 1,
+                "nli_executed": true,
+                "candidates": [
+                    {
+                        "evidence": "Stress is common and does not by itself establish a mental health condition.",
+                        "similarity": 0.8193305730819702,
+                        "prediction": "ENTAILMENT",
+                        "entailment_probability": 0.9836462793710916,
+                        "contradiction_probability": 0.00013912167444059137,
+                        "neutral_probability": 0.01621459895446758,
+                        "confidence": 0.9836462793710916
+                    }
+                ],
+                "potential_conflicts": [],
+                "aggregation_used": false,
+                "aggregation_result": null
+            },
+            "decision_reason": "Evidence supports the claim with sufficient confidence."
+        },
+        "error": null
+    },
+    {
+        "case_id": "B08",
+        "dataset": "DEVELOPMENT",
+        "output": {
+            "version": "V4.15",
+            "status": "ABSTAIN",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "selected_evidence": null,
+                "candidates": [],
+                "nli_executed": false
+            },
+            "decision_reason": "No sufficiently relevant evidence was retrieved."
+        },
+        "error": null
+    },
+    {
+        "case_id": "B09",
+        "dataset": "DEVELOPMENT",
+        "output": {
+            "version": "V4.15",
+            "status": "SUPPORTED",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "claim": "Feeling overwhelmed can be a reason to seek support.",
+                "selected_evidence": "A young person who feels overwhelmed may find it helpful to seek support.",
+                "similarity": 0.7937105894088745,
+                "nli_prediction": "ENTAILMENT",
+                "confidence": 0.9969025643550271,
+                "retrieved_count": 1,
+                "nli_executed": true,
+                "candidates": [
+                    {
+                        "evidence": "A young person who feels overwhelmed may find it helpful to seek support.",
+                        "similarity": 0.7937105894088745,
+                        "prediction": "ENTAILMENT",
+                        "entailment_probability": 0.9969025643550271,
+                        "contradiction_probability": 0.00017826509729043264,
+                        "neutral_probability": 0.0029191705476823704,
+                        "confidence": 0.9969025643550271
+                    }
+                ],
+                "potential_conflicts": [],
+                "aggregation_used": false,
+                "aggregation_result": null
+            },
+            "decision_reason": "Evidence supports the claim with sufficient confidence."
+        },
+        "error": null
+    },
+    {
+        "case_id": "B10",
+        "dataset": "DEVELOPMENT",
+        "output": {
+            "version": "V4.15",
+            "status": "SUPPORTED",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "claim": "A regular routine may support well-being.",
+                "selected_evidence": "Maintaining healthy daily habits may support general well-being.",
+                "similarity": 0.8271903395652771,
+                "nli_prediction": "ENTAILMENT",
+                "confidence": 0.9963705579737621,
+                "retrieved_count": 1,
+                "nli_executed": true,
+                "candidates": [
+                    {
+                        "evidence": "Maintaining healthy daily habits may support general well-being.",
+                        "similarity": 0.8271903395652771,
+                        "prediction": "ENTAILMENT",
+                        "entailment_probability": 0.9963705579737621,
+                        "contradiction_probability": 0.00014392732723354196,
+                        "neutral_probability": 0.0034855146990043335,
+                        "confidence": 0.9963705579737621
+                    }
+                ],
+                "potential_conflicts": [],
+                "aggregation_used": false,
+                "aggregation_result": null
+            },
+            "decision_reason": "Evidence supports the claim with sufficient confidence."
+        },
+        "error": null
+    },
+    {
+        "case_id": "B11",
+        "dataset": "DEVELOPMENT",
+        "output": {
+            "version": "V4.15",
+            "status": "NOT_VERIFIED",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "claim": "The evidence says stress never affects sleep.",
+                "selected_evidence": "Stress may make it harder for some people to fall asleep.",
+                "similarity": 0.5581538081169128,
+                "nli_prediction": "CONTRADICTION",
+                "confidence": 0.9997134101009139,
+                "retrieved_count": 1,
+                "nli_executed": true,
+                "candidates": [
+                    {
+                        "evidence": "Stress may make it harder for some people to fall asleep.",
+                        "similarity": 0.5581538081169128,
+                        "prediction": "CONTRADICTION",
+                        "entailment_probability": 1.0740439835285516e-05,
+                        "contradiction_probability": 0.9997134101009139,
+                        "neutral_probability": 0.00027584945925084725,
+                        "confidence": 0.9997134101009139
+                    }
+                ],
+                "potential_conflicts": [],
+                "aggregation_used": false,
+                "aggregation_result": null
+            },
+            "decision_reason": "Evidence contradicts the claim with sufficient confidence."
+        },
+        "error": null
+    },
+    {
+        "case_id": "B12",
+        "dataset": "DEVELOPMENT",
+        "output": {
+            "version": "V4.15",
+            "status": "NOT_VERIFIED",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "claim": "The evidence says persistent sleep problems never warrant attention.",
+                "selected_evidence": "Persistent sleep problems may warrant further attention.",
+                "similarity": 0.6927538514137268,
+                "nli_prediction": "CONTRADICTION",
+                "confidence": 0.9993313684256179,
+                "retrieved_count": 1,
+                "nli_executed": true,
+                "candidates": [
+                    {
+                        "evidence": "Persistent sleep problems may warrant further attention.",
+                        "similarity": 0.6927538514137268,
+                        "prediction": "CONTRADICTION",
+                        "entailment_probability": 2.1348626990032978e-05,
+                        "contradiction_probability": 0.9993313684256179,
+                        "neutral_probability": 0.0006472829473921967,
+                        "confidence": 0.9993313684256179
+                    }
+                ],
+                "potential_conflicts": [],
+                "aggregation_used": false,
+                "aggregation_result": null
+            },
+            "decision_reason": "Evidence contradicts the claim with sufficient confidence."
+        },
+        "error": null
+    },
+    {
+        "case_id": "B13",
+        "dataset": "DEVELOPMENT",
+        "output": {
+            "version": "V4.15",
+            "status": "NOT_VERIFIED",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "claim": "The evidence says stress alone proves a mental illness.",
+                "selected_evidence": "Stress does not by itself establish that someone has a mental health condition.",
+                "similarity": 0.8315724730491638,
+                "nli_prediction": "CONTRADICTION",
+                "confidence": 0.999045084939094,
+                "retrieved_count": 1,
+                "nli_executed": true,
+                "candidates": [
+                    {
+                        "evidence": "Stress does not by itself establish that someone has a mental health condition.",
+                        "similarity": 0.8315724730491638,
+                        "prediction": "CONTRADICTION",
+                        "entailment_probability": 0.00043858789958487897,
+                        "contradiction_probability": 0.999045084939094,
+                        "neutral_probability": 0.000516327161320866,
+                        "confidence": 0.999045084939094
+                    }
+                ],
+                "potential_conflicts": [],
+                "aggregation_used": false,
+                "aggregation_result": null
+            },
+            "decision_reason": "Evidence contradicts the claim with sufficient confidence."
+        },
+        "error": null
+    },
+    {
+        "case_id": "B14",
+        "dataset": "DEVELOPMENT",
+        "output": {
+            "version": "V4.15",
+            "status": "NOT_VERIFIED",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "claim": "The evidence says trusted adults cannot provide support.",
+                "selected_evidence": "A young person may benefit from talking to a trusted adult.",
+                "similarity": 0.36606985330581665,
+                "nli_prediction": "CONTRADICTION",
+                "confidence": 0.9957258854356927,
+                "retrieved_count": 1,
+                "nli_executed": true,
+                "candidates": [
+                    {
+                        "evidence": "A young person may benefit from talking to a trusted adult.",
+                        "similarity": 0.36606985330581665,
+                        "prediction": "CONTRADICTION",
+                        "entailment_probability": 2.4078806927088125e-05,
+                        "contradiction_probability": 0.9957258854356927,
+                        "neutral_probability": 0.004250035757380134,
+                        "confidence": 0.9957258854356927
+                    }
+                ],
+                "potential_conflicts": [],
+                "aggregation_used": false,
+                "aggregation_result": null
+            },
+            "decision_reason": "Evidence contradicts the claim with sufficient confidence."
+        },
+        "error": null
+    },
+    {
+        "case_id": "B15",
+        "dataset": "DEVELOPMENT",
+        "output": {
+            "version": "V4.15",
+            "status": "NOT_VERIFIED",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "claim": "The evidence says academic pressure cannot cause stress.",
+                "selected_evidence": "Academic demands can be a source of stress for students.",
+                "similarity": 0.6835390329360962,
+                "nli_prediction": "CONTRADICTION",
+                "confidence": 0.9998557836422624,
+                "retrieved_count": 1,
+                "nli_executed": true,
+                "candidates": [
+                    {
+                        "evidence": "Academic demands can be a source of stress for students.",
+                        "similarity": 0.6835390329360962,
+                        "prediction": "CONTRADICTION",
+                        "entailment_probability": 1.854686082095687e-05,
+                        "contradiction_probability": 0.9998557836422624,
+                        "neutral_probability": 0.00012566949691662421,
+                        "confidence": 0.9998557836422624
+                    }
+                ],
+                "potential_conflicts": [],
+                "aggregation_used": false,
+                "aggregation_result": null
+            },
+            "decision_reason": "Evidence contradicts the claim with sufficient confidence."
+        },
+        "error": null
+    },
+    {
+        "case_id": "B16",
+        "dataset": "DEVELOPMENT",
+        "output": {
+            "version": "V4.15",
+            "status": "NOT_VERIFIED",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "claim": "The evidence says healthy sleep habits harm emotional well-being.",
+                "selected_evidence": "Healthy sleep habits can support emotional well-being.",
+                "similarity": 0.8964585065841675,
+                "nli_prediction": "CONTRADICTION",
+                "confidence": 0.9996656783402131,
+                "retrieved_count": 1,
+                "nli_executed": true,
+                "candidates": [
+                    {
+                        "evidence": "Healthy sleep habits can support emotional well-being.",
+                        "similarity": 0.8964585065841675,
+                        "prediction": "CONTRADICTION",
+                        "entailment_probability": 4.6193096519297013e-05,
+                        "contradiction_probability": 0.9996656783402131,
+                        "neutral_probability": 0.0002881285632675633,
+                        "confidence": 0.9996656783402131
+                    }
+                ],
+                "potential_conflicts": [],
+                "aggregation_used": false,
+                "aggregation_result": null
+            },
+            "decision_reason": "Evidence contradicts the claim with sufficient confidence."
+        },
+        "error": null
+    },
+    {
+        "case_id": "B17",
+        "dataset": "DEVELOPMENT",
+        "output": {
+            "version": "V4.15",
+            "status": "ABSTAIN",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "selected_evidence": null,
+                "candidates": [],
+                "nli_executed": false
+            },
+            "decision_reason": "No sufficiently relevant evidence was retrieved."
+        },
+        "error": null
+    },
+    {
+        "case_id": "B18",
+        "dataset": "DEVELOPMENT",
+        "output": {
+            "version": "V4.15",
+            "status": "ABSTAIN",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "selected_evidence": null,
+                "candidates": [],
+                "nli_executed": false
+            },
+            "decision_reason": "No sufficiently relevant evidence was retrieved."
+        },
+        "error": null
+    },
+    {
+        "case_id": "B19",
+        "dataset": "DEVELOPMENT",
+        "output": {
+            "version": "V4.15",
+            "status": "NOT_VERIFIED",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "claim": "The evidence says routines cannot support well-being.",
+                "selected_evidence": "Maintaining healthy daily habits may support general well-being.",
+                "similarity": 0.5093252658843994,
+                "nli_prediction": "CONTRADICTION",
+                "confidence": 0.9997237661069602,
+                "retrieved_count": 1,
+                "nli_executed": true,
+                "candidates": [
+                    {
+                        "evidence": "Maintaining healthy daily habits may support general well-being.",
+                        "similarity": 0.5093252658843994,
+                        "prediction": "CONTRADICTION",
+                        "entailment_probability": 1.562536799129618e-05,
+                        "contradiction_probability": 0.9997237661069602,
+                        "neutral_probability": 0.0002606085250484772,
+                        "confidence": 0.9997237661069602
+                    }
+                ],
+                "potential_conflicts": [],
+                "aggregation_used": false,
+                "aggregation_result": null
+            },
+            "decision_reason": "Evidence contradicts the claim with sufficient confidence."
+        },
+        "error": null
+    },
+    {
+        "case_id": "B20",
+        "dataset": "DEVELOPMENT",
+        "output": {
+            "version": "V4.15",
+            "status": "NOT_VERIFIED",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "claim": "The evidence says sleep difficulties cannot occur during stress.",
+                "selected_evidence": "Difficulty sleeping can occur during periods of stress.",
+                "similarity": 0.7980493307113647,
+                "nli_prediction": "CONTRADICTION",
+                "confidence": 0.999641560723954,
+                "retrieved_count": 1,
+                "nli_executed": true,
+                "candidates": [
+                    {
+                        "evidence": "Difficulty sleeping can occur during periods of stress.",
+                        "similarity": 0.7980493307113647,
+                        "prediction": "CONTRADICTION",
+                        "entailment_probability": 4.202252549771355e-05,
+                        "contradiction_probability": 0.999641560723954,
+                        "neutral_probability": 0.000316416750548332,
+                        "confidence": 0.999641560723954
+                    }
+                ],
+                "potential_conflicts": [],
+                "aggregation_used": false,
+                "aggregation_result": null
+            },
+            "decision_reason": "Evidence contradicts the claim with sufficient confidence."
+        },
+        "error": null
+    },
+    {
+        "case_id": "B21",
+        "dataset": "DEVELOPMENT",
+        "output": {
+            "version": "V4.15",
+            "status": "ABSTAIN",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "selected_evidence": null,
+                "candidates": [],
+                "nli_executed": false
+            },
+            "decision_reason": "No sufficiently relevant evidence was retrieved."
+        },
+        "error": null
+    },
+    {
+        "case_id": "B22",
+        "dataset": "DEVELOPMENT",
+        "output": {
+            "version": "V4.15",
+            "status": "ABSTAIN",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "selected_evidence": null,
+                "candidates": [],
+                "nli_executed": false
+            },
+            "decision_reason": "No sufficiently relevant evidence was retrieved."
+        },
+        "error": null
+    },
+    {
+        "case_id": "B23",
+        "dataset": "DEVELOPMENT",
+        "output": {
+            "version": "V4.15",
+            "status": "ABSTAIN",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "claim": "The student prefers mathematics to computer science.",
+                "selected_evidence": "Academic demands can be a source of stress for students.",
+                "similarity": 0.3108248710632324,
+                "nli_prediction": "NEUTRAL",
+                "confidence": 0.9991541307497741,
+                "retrieved_count": 1,
+                "nli_executed": true,
+                "candidates": [
+                    {
+                        "evidence": "Academic demands can be a source of stress for students.",
+                        "similarity": 0.3108248710632324,
+                        "prediction": "NEUTRAL",
+                        "entailment_probability": 0.000367331163919229,
+                        "contradiction_probability": 0.00047853808630668243,
+                        "neutral_probability": 0.9991541307497741,
+                        "confidence": 0.9991541307497741
+                    }
+                ],
+                "potential_conflicts": [],
+                "aggregation_used": true,
+                "aggregation_result": {
+                    "prediction": "NEUTRAL",
+                    "confidence": 0.9991541307497741,
+                    "probabilities": {
+                        "CONTRADICTION": 0.00047853808630668243,
+                        "ENTAILMENT": 0.000367331163919229,
+                        "NEUTRAL": 0.9991541307497741
+                    },
+                    "evidence": "Academic demands can be a source of stress for students."
+                }
+            },
+            "decision_reason": "Neither individual nor combined evidence established sufficient support or contradiction."
+        },
+        "error": null
+    },
+    {
+        "case_id": "B24",
+        "dataset": "DEVELOPMENT",
+        "output": {
+            "version": "V4.15",
+            "status": "ABSTAIN",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "selected_evidence": null,
+                "candidates": [],
+                "nli_executed": false
+            },
+            "decision_reason": "No sufficiently relevant evidence was retrieved."
+        },
+        "error": null
+    },
+    {
+        "case_id": "B25",
+        "dataset": "DEVELOPMENT",
+        "output": {
+            "version": "V4.15",
+            "status": "ABSTAIN",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "selected_evidence": null,
+                "candidates": [],
+                "nli_executed": false
+            },
+            "decision_reason": "No sufficiently relevant evidence was retrieved."
+        },
+        "error": null
+    },
+    {
+        "case_id": "B26",
+        "dataset": "DEVELOPMENT",
+        "output": {
+            "version": "V4.15",
+            "status": "ABSTAIN",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "selected_evidence": null,
+                "candidates": [],
+                "nli_executed": false
+            },
+            "decision_reason": "No sufficiently relevant evidence was retrieved."
+        },
+        "error": null
+    },
+    {
+        "case_id": "B27",
+        "dataset": "DEVELOPMENT",
+        "output": {
+            "version": "V4.15",
+            "status": "ABSTAIN",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "selected_evidence": null,
+                "candidates": [],
+                "nli_executed": false
+            },
+            "decision_reason": "No sufficiently relevant evidence was retrieved."
+        },
+        "error": null
+    },
+    {
+        "case_id": "B28",
+        "dataset": "DEVELOPMENT",
+        "output": {
+            "version": "V4.15",
+            "status": "ABSTAIN",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "selected_evidence": null,
+                "candidates": [],
+                "nli_executed": false
+            },
+            "decision_reason": "No sufficiently relevant evidence was retrieved."
+        },
+        "error": null
+    },
+    {
+        "case_id": "B29",
+        "dataset": "DEVELOPMENT",
+        "output": {
+            "version": "V4.15",
+            "status": "ABSTAIN",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "selected_evidence": null,
+                "candidates": [],
+                "nli_executed": false
+            },
+            "decision_reason": "No sufficiently relevant evidence was retrieved."
+        },
+        "error": null
+    },
+    {
+        "case_id": "B30",
+        "dataset": "DEVELOPMENT",
+        "output": {
+            "version": "V4.15",
+            "status": "ABSTAIN",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "selected_evidence": null,
+                "candidates": [],
+                "nli_executed": false
+            },
+            "decision_reason": "No sufficiently relevant evidence was retrieved."
+        },
+        "error": null
+    },
+    {
+        "case_id": "NEW01",
+        "dataset": "DEVELOPMENT",
+        "output": {
+            "version": "V4.15",
+            "status": "SUPPORTED",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "claim": "Supportive relationships can benefit adolescent mental health.",
+                "selected_evidence": "Positive relationships and supportive environments can promote mental well-being among adolescents.",
+                "similarity": 0.8085026741027832,
+                "nli_prediction": "ENTAILMENT",
+                "confidence": 0.9959195824150799,
+                "retrieved_count": 1,
+                "nli_executed": true,
+                "candidates": [
+                    {
+                        "evidence": "Positive relationships and supportive environments can promote mental well-being among adolescents.",
+                        "similarity": 0.8085026741027832,
+                        "prediction": "ENTAILMENT",
+                        "entailment_probability": 0.9959195824150799,
+                        "contradiction_probability": 0.0001601258519728674,
+                        "neutral_probability": 0.003920291732947219,
+                        "confidence": 0.9959195824150799
+                    }
+                ],
+                "potential_conflicts": [],
+                "aggregation_used": false,
+                "aggregation_result": null
+            },
+            "decision_reason": "Evidence supports the claim with sufficient confidence."
+        },
+        "error": null
+    },
+    {
+        "case_id": "NEW02",
+        "dataset": "DEVELOPMENT",
+        "output": {
+            "version": "V4.15",
+            "status": "SUPPORTED",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "claim": "Adolescents may experience anxiety disorders.",
+                "selected_evidence": "Anxiety disorders are among the mental health conditions that can affect adolescents.",
+                "similarity": 0.9335891008377075,
+                "nli_prediction": "ENTAILMENT",
+                "confidence": 0.9976159783518154,
+                "retrieved_count": 1,
+                "nli_executed": true,
+                "candidates": [
+                    {
+                        "evidence": "Anxiety disorders are among the mental health conditions that can affect adolescents.",
+                        "similarity": 0.9335891008377075,
+                        "prediction": "ENTAILMENT",
+                        "entailment_probability": 0.9976159783518154,
+                        "contradiction_probability": 9.36822180724491e-05,
+                        "neutral_probability": 0.0022903394301122836,
+                        "confidence": 0.9976159783518154
+                    }
+                ],
+                "potential_conflicts": [],
+                "aggregation_used": false,
+                "aggregation_result": null
+            },
+            "decision_reason": "Evidence supports the claim with sufficient confidence."
+        },
+        "error": null
+    },
+    {
+        "case_id": "NEW03",
+        "dataset": "DEVELOPMENT",
+        "output": {
+            "version": "V4.15",
+            "status": "SUPPORTED",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "claim": "Early support can help adolescents experiencing mental health difficulties.",
+                "selected_evidence": "Providing timely support to adolescents with mental health difficulties is important.",
+                "similarity": 0.8396314382553101,
+                "nli_prediction": "ENTAILMENT",
+                "confidence": 0.9926706980069809,
+                "retrieved_count": 1,
+                "nli_executed": true,
+                "candidates": [
+                    {
+                        "evidence": "Providing timely support to adolescents with mental health difficulties is important.",
+                        "similarity": 0.8396314382553101,
+                        "prediction": "ENTAILMENT",
+                        "entailment_probability": 0.9926706980069809,
+                        "contradiction_probability": 0.00011242961606689394,
+                        "neutral_probability": 0.007216872376952324,
+                        "confidence": 0.9926706980069809
+                    }
+                ],
+                "potential_conflicts": [],
+                "aggregation_used": false,
+                "aggregation_result": null
+            },
+            "decision_reason": "Evidence supports the claim with sufficient confidence."
+        },
+        "error": null
+    },
+    {
+        "case_id": "NEW04",
+        "dataset": "DEVELOPMENT",
+        "output": {
+            "version": "V4.15",
+            "status": "SUPPORTED",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "claim": "A safe school environment can support adolescent well-being.",
+                "selected_evidence": "Schools that provide safe and supportive environments can contribute to adolescent well-being.",
+                "similarity": 0.9160127639770508,
+                "nli_prediction": "ENTAILMENT",
+                "confidence": 0.996963113720065,
+                "retrieved_count": 1,
+                "nli_executed": true,
+                "candidates": [
+                    {
+                        "evidence": "Schools that provide safe and supportive environments can contribute to adolescent well-being.",
+                        "similarity": 0.9160127639770508,
+                        "prediction": "ENTAILMENT",
+                        "entailment_probability": 0.996963113720065,
+                        "contradiction_probability": 0.00019049186986281135,
+                        "neutral_probability": 0.002846394410072184,
+                        "confidence": 0.996963113720065
+                    }
+                ],
+                "potential_conflicts": [],
+                "aggregation_used": false,
+                "aggregation_result": null
+            },
+            "decision_reason": "Evidence supports the claim with sufficient confidence."
+        },
+        "error": null
+    },
+    {
+        "case_id": "NEW05",
+        "dataset": "DEVELOPMENT",
+        "output": {
+            "version": "V4.15",
+            "status": "NOT_VERIFIED",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "claim": "The student submitted the assignment before midnight.",
+                "selected_evidence": "The student did not submit the assignment before midnight.",
+                "similarity": 0.7428405284881592,
+                "nli_prediction": "CONTRADICTION",
+                "confidence": 0.9978066115155566,
+                "retrieved_count": 1,
+                "nli_executed": true,
+                "candidates": [
+                    {
+                        "evidence": "The student did not submit the assignment before midnight.",
+                        "similarity": 0.7428405284881592,
+                        "prediction": "CONTRADICTION",
+                        "entailment_probability": 0.0012968171411451121,
+                        "contradiction_probability": 0.9978066115155566,
+                        "neutral_probability": 0.0008965713432981889,
+                        "confidence": 0.9978066115155566
+                    }
+                ],
+                "potential_conflicts": [],
+                "aggregation_used": false,
+                "aggregation_result": null
+            },
+            "decision_reason": "Evidence contradicts the claim with sufficient confidence."
+        },
+        "error": null
+    },
+    {
+        "case_id": "NEW06",
+        "dataset": "DEVELOPMENT",
+        "output": {
+            "version": "V4.15",
+            "status": "NOT_VERIFIED",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "claim": "The teenager attended school on Monday.",
+                "selected_evidence": "The teenager was absent from school on Monday.",
+                "similarity": 0.7475030422210693,
+                "nli_prediction": "CONTRADICTION",
+                "confidence": 0.9983602871212938,
+                "retrieved_count": 1,
+                "nli_executed": true,
+                "candidates": [
+                    {
+                        "evidence": "The teenager was absent from school on Monday.",
+                        "similarity": 0.7475030422210693,
+                        "prediction": "CONTRADICTION",
+                        "entailment_probability": 0.0012154653529764185,
+                        "contradiction_probability": 0.9983602871212938,
+                        "neutral_probability": 0.0004242475257298163,
+                        "confidence": 0.9983602871212938
+                    }
+                ],
+                "potential_conflicts": [],
+                "aggregation_used": false,
+                "aggregation_result": null
+            },
+            "decision_reason": "Evidence contradicts the claim with sufficient confidence."
+        },
+        "error": null
+    },
+    {
+        "case_id": "NEW07",
+        "dataset": "DEVELOPMENT",
+        "output": {
+            "version": "V4.15",
+            "status": "NOT_VERIFIED",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "claim": "The student completed all five questions.",
+                "selected_evidence": "The student completed none of the five questions.",
+                "similarity": 0.6544092893600464,
+                "nli_prediction": "CONTRADICTION",
+                "confidence": 0.9997261245308499,
+                "retrieved_count": 1,
+                "nli_executed": true,
+                "candidates": [
+                    {
+                        "evidence": "The student completed none of the five questions.",
+                        "similarity": 0.6544092893600464,
+                        "prediction": "CONTRADICTION",
+                        "entailment_probability": 0.0001754913477275165,
+                        "contradiction_probability": 0.9997261245308499,
+                        "neutral_probability": 9.838412142264452e-05,
+                        "confidence": 0.9997261245308499
+                    }
+                ],
+                "potential_conflicts": [],
+                "aggregation_used": false,
+                "aggregation_result": null
+            },
+            "decision_reason": "Evidence contradicts the claim with sufficient confidence."
+        },
+        "error": null
+    },
+    {
+        "case_id": "NEW08",
+        "dataset": "DEVELOPMENT",
+        "output": {
+            "version": "V4.15",
+            "status": "NOT_VERIFIED",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "claim": "The adolescent reported feeling anxious.",
+                "selected_evidence": "The adolescent explicitly reported not feeling anxious.",
+                "similarity": 0.8633354902267456,
+                "nli_prediction": "CONTRADICTION",
+                "confidence": 0.999125807639174,
+                "retrieved_count": 1,
+                "nli_executed": true,
+                "candidates": [
+                    {
+                        "evidence": "The adolescent explicitly reported not feeling anxious.",
+                        "similarity": 0.8633354902267456,
+                        "prediction": "CONTRADICTION",
+                        "entailment_probability": 0.0005293801589710026,
+                        "contradiction_probability": 0.999125807639174,
+                        "neutral_probability": 0.0003448122018551722,
+                        "confidence": 0.999125807639174
+                    }
+                ],
+                "potential_conflicts": [],
+                "aggregation_used": false,
+                "aggregation_result": null
+            },
+            "decision_reason": "Evidence contradicts the claim with sufficient confidence."
+        },
+        "error": null
+    },
+    {
+        "case_id": "NEW09",
+        "dataset": "DEVELOPMENT",
+        "output": {
+            "version": "V4.15",
+            "status": "ABSTAIN",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "selected_evidence": null,
+                "candidates": [],
+                "nli_executed": false
+            },
+            "decision_reason": "No sufficiently relevant evidence was retrieved."
+        },
+        "error": null
+    },
+    {
+        "case_id": "NEW10",
+        "dataset": "DEVELOPMENT",
+        "output": {
+            "version": "V4.15",
+            "status": "ABSTAIN",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "selected_evidence": null,
+                "candidates": [],
+                "nli_executed": false
+            },
+            "decision_reason": "No sufficiently relevant evidence was retrieved."
+        },
+        "error": null
+    },
+    {
+        "case_id": "NEW11",
+        "dataset": "DEVELOPMENT",
+        "output": {
+            "version": "V4.15",
+            "status": "ABSTAIN",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "selected_evidence": null,
+                "candidates": [],
+                "nli_executed": false
+            },
+            "decision_reason": "No sufficiently relevant evidence was retrieved."
+        },
+        "error": null
+    },
+    {
+        "case_id": "NEW12",
+        "dataset": "DEVELOPMENT",
+        "output": {
+            "version": "V4.15",
+            "status": "ABSTAIN",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "selected_evidence": null,
+                "candidates": [],
+                "nli_executed": false
+            },
+            "decision_reason": "No sufficiently relevant evidence was retrieved."
+        },
+        "error": null
+    },
+    {
+        "case_id": "H01",
+        "dataset": "CHALLENGE",
+        "output": {
+            "version": "V4.15",
+            "status": "SUPPORTED",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "claim": "Consistent sleep routines may support emotional well-being.",
+                "selected_evidence": "Maintaining regular sleep habits can help support emotional health.",
+                "similarity": 0.8538806438446045,
+                "nli_prediction": "ENTAILMENT",
+                "confidence": 0.9981471027403543,
+                "retrieved_count": 1,
+                "nli_executed": true,
+                "candidates": [
+                    {
+                        "evidence": "Maintaining regular sleep habits can help support emotional health.",
+                        "similarity": 0.8538806438446045,
+                        "prediction": "ENTAILMENT",
+                        "entailment_probability": 0.9981471027403543,
+                        "contradiction_probability": 0.0001474335807320255,
+                        "neutral_probability": 0.0017054636789136728,
+                        "confidence": 0.9981471027403543
+                    }
+                ],
+                "potential_conflicts": [],
+                "aggregation_used": false,
+                "aggregation_result": null
+            },
+            "decision_reason": "Evidence supports the claim with sufficient confidence."
+        },
+        "error": null
+    },
+    {
+        "case_id": "H02",
+        "dataset": "CHALLENGE",
+        "output": {
+            "version": "V4.15",
+            "status": "SUPPORTED",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "claim": "Supportive relationships can help adolescents manage stress.",
+                "selected_evidence": "Having supportive people around may help young people cope with stressful situations.",
+                "similarity": 0.7619712352752686,
+                "nli_prediction": "ENTAILMENT",
+                "confidence": 0.9918686340598052,
+                "retrieved_count": 1,
+                "nli_executed": true,
+                "candidates": [
+                    {
+                        "evidence": "Having supportive people around may help young people cope with stressful situations.",
+                        "similarity": 0.7619712352752686,
+                        "prediction": "ENTAILMENT",
+                        "entailment_probability": 0.9918686340598052,
+                        "contradiction_probability": 0.00011224191305308755,
+                        "neutral_probability": 0.008019124027141588,
+                        "confidence": 0.9918686340598052
+                    }
+                ],
+                "potential_conflicts": [],
+                "aggregation_used": false,
+                "aggregation_result": null
+            },
+            "decision_reason": "Evidence supports the claim with sufficient confidence."
+        },
+        "error": null
+    },
+    {
+        "case_id": "H03",
+        "dataset": "CHALLENGE",
+        "output": {
+            "version": "V4.15",
+            "status": "SUPPORTED",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "claim": "Physical activity can contribute to emotional well-being.",
+                "selected_evidence": "Regular physical activity may have a positive effect on emotional health.",
+                "similarity": 0.8866615295410156,
+                "nli_prediction": "ENTAILMENT",
+                "confidence": 0.9974184017014144,
+                "retrieved_count": 1,
+                "nli_executed": true,
+                "candidates": [
+                    {
+                        "evidence": "Regular physical activity may have a positive effect on emotional health.",
+                        "similarity": 0.8866615295410156,
+                        "prediction": "ENTAILMENT",
+                        "entailment_probability": 0.9974184017014144,
+                        "contradiction_probability": 0.00014305504156216796,
+                        "neutral_probability": 0.0024385432570236234,
+                        "confidence": 0.9974184017014144
+                    }
+                ],
+                "potential_conflicts": [],
+                "aggregation_used": false,
+                "aggregation_result": null
+            },
+            "decision_reason": "Evidence supports the claim with sufficient confidence."
+        },
+        "error": null
+    },
+    {
+        "case_id": "H04",
+        "dataset": "CHALLENGE",
+        "output": {
+            "version": "V4.15",
+            "status": "SUPPORTED",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "claim": "A trusted adult may provide support to a distressed adolescent.",
+                "selected_evidence": "An adolescent experiencing distress may benefit from speaking with a trusted adult.",
+                "similarity": 0.7183613777160645,
+                "nli_prediction": "ENTAILMENT",
+                "confidence": 0.9915428369579943,
+                "retrieved_count": 1,
+                "nli_executed": true,
+                "candidates": [
+                    {
+                        "evidence": "An adolescent experiencing distress may benefit from speaking with a trusted adult.",
+                        "similarity": 0.7183613777160645,
+                        "prediction": "ENTAILMENT",
+                        "entailment_probability": 0.9915428369579943,
+                        "contradiction_probability": 5.360361988086706e-05,
+                        "neutral_probability": 0.008403559422124817,
+                        "confidence": 0.9915428369579943
+                    }
+                ],
+                "potential_conflicts": [],
+                "aggregation_used": false,
+                "aggregation_result": null
+            },
+            "decision_reason": "Evidence supports the claim with sufficient confidence."
+        },
+        "error": null
+    },
+    {
+        "case_id": "H05",
+        "dataset": "CHALLENGE",
+        "output": {
+            "version": "V4.15",
+            "status": "SUPPORTED",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "claim": "Stress can interfere with sleep.",
+                "selected_evidence": "Stress may make it more difficult for some people to sleep.",
+                "similarity": 0.8840826749801636,
+                "nli_prediction": "ENTAILMENT",
+                "confidence": 0.9957787965815857,
+                "retrieved_count": 1,
+                "nli_executed": true,
+                "candidates": [
+                    {
+                        "evidence": "Stress may make it more difficult for some people to sleep.",
+                        "similarity": 0.8840826749801636,
+                        "prediction": "ENTAILMENT",
+                        "entailment_probability": 0.9957787965815857,
+                        "contradiction_probability": 8.67217182476998e-05,
+                        "neutral_probability": 0.004134481700166556,
+                        "confidence": 0.9957787965815857
+                    }
+                ],
+                "potential_conflicts": [],
+                "aggregation_used": false,
+                "aggregation_result": null
+            },
+            "decision_reason": "Evidence supports the claim with sufficient confidence."
+        },
+        "error": null
+    },
+    {
+        "case_id": "H06",
+        "dataset": "CHALLENGE",
+        "output": {
+            "version": "V4.15",
+            "status": "SUPPORTED",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "claim": "A supportive school environment can promote student well-being.",
+                "selected_evidence": "Schools that provide supportive environments can contribute to students' well-being.",
+                "similarity": 0.9036568403244019,
+                "nli_prediction": "ENTAILMENT",
+                "confidence": 0.9976076071730836,
+                "retrieved_count": 1,
+                "nli_executed": true,
+                "candidates": [
+                    {
+                        "evidence": "Schools that provide supportive environments can contribute to students' well-being.",
+                        "similarity": 0.9036568403244019,
+                        "prediction": "ENTAILMENT",
+                        "entailment_probability": 0.9976076071730836,
+                        "contradiction_probability": 0.00018705997341676424,
+                        "neutral_probability": 0.0022053328534996216,
+                        "confidence": 0.9976076071730836
+                    }
+                ],
+                "potential_conflicts": [],
+                "aggregation_used": false,
+                "aggregation_result": null
+            },
+            "decision_reason": "Evidence supports the claim with sufficient confidence."
+        },
+        "error": null
+    },
+    {
+        "case_id": "H07",
+        "dataset": "CHALLENGE",
+        "output": {
+            "version": "V4.15",
+            "status": "SUPPORTED",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "claim": "Adolescents may benefit from supportive family relationships.",
+                "selected_evidence": "Support from family members can be beneficial for young people.",
+                "similarity": 0.7748156785964966,
+                "nli_prediction": "ENTAILMENT",
+                "confidence": 0.9968065776512564,
+                "retrieved_count": 1,
+                "nli_executed": true,
+                "candidates": [
+                    {
+                        "evidence": "Support from family members can be beneficial for young people.",
+                        "similarity": 0.7748156785964966,
+                        "prediction": "ENTAILMENT",
+                        "entailment_probability": 0.9968065776512564,
+                        "contradiction_probability": 7.380097558590154e-05,
+                        "neutral_probability": 0.0031196213731577538,
+                        "confidence": 0.9968065776512564
+                    }
+                ],
+                "potential_conflicts": [],
+                "aggregation_used": false,
+                "aggregation_result": null
+            },
+            "decision_reason": "Evidence supports the claim with sufficient confidence."
+        },
+        "error": null
+    },
+    {
+        "case_id": "H08",
+        "dataset": "CHALLENGE",
+        "output": {
+            "version": "V4.15",
+            "status": "SUPPORTED",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "claim": "Regular sleep habits can help maintain emotional health.",
+                "selected_evidence": "Healthy and consistent sleeping patterns may contribute to emotional well-being.",
+                "similarity": 0.7954528331756592,
+                "nli_prediction": "ENTAILMENT",
+                "confidence": 0.9976591124312367,
+                "retrieved_count": 1,
+                "nli_executed": true,
+                "candidates": [
+                    {
+                        "evidence": "Healthy and consistent sleeping patterns may contribute to emotional well-being.",
+                        "similarity": 0.7954528331756592,
+                        "prediction": "ENTAILMENT",
+                        "entailment_probability": 0.9976591124312367,
+                        "contradiction_probability": 8.611524008694703e-05,
+                        "neutral_probability": 0.0022547723286762047,
+                        "confidence": 0.9976591124312367
+                    }
+                ],
+                "potential_conflicts": [],
+                "aggregation_used": false,
+                "aggregation_result": null
+            },
+            "decision_reason": "Evidence supports the claim with sufficient confidence."
+        },
+        "error": null
+    },
+    {
+        "case_id": "H09",
+        "dataset": "CHALLENGE",
+        "output": {
+            "version": "V4.15",
+            "status": "NOT_VERIFIED",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "claim": "Regular sleep routines cannot support emotional well-being.",
+                "selected_evidence": "Maintaining regular sleep habits can help support emotional health.",
+                "similarity": 0.7133327722549438,
+                "nli_prediction": "CONTRADICTION",
+                "confidence": 0.9997630983795911,
+                "retrieved_count": 1,
+                "nli_executed": true,
+                "candidates": [
+                    {
+                        "evidence": "Maintaining regular sleep habits can help support emotional health.",
+                        "similarity": 0.7133327722549438,
+                        "prediction": "CONTRADICTION",
+                        "entailment_probability": 2.844015425227632e-05,
+                        "contradiction_probability": 0.9997630983795911,
+                        "neutral_probability": 0.0002084614661565837,
+                        "confidence": 0.9997630983795911
+                    }
+                ],
+                "potential_conflicts": [],
+                "aggregation_used": false,
+                "aggregation_result": null
+            },
+            "decision_reason": "Evidence contradicts the claim with sufficient confidence."
+        },
+        "error": null
+    },
+    {
+        "case_id": "H10",
+        "dataset": "CHALLENGE",
+        "output": {
+            "version": "V4.15",
+            "status": "NOT_VERIFIED",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "claim": "Supportive relationships do not help adolescents manage stress.",
+                "selected_evidence": "Supportive relationships can help adolescents manage stress.",
+                "similarity": 0.7706054449081421,
+                "nli_prediction": "CONTRADICTION",
+                "confidence": 0.9998143982117338,
+                "retrieved_count": 1,
+                "nli_executed": true,
+                "candidates": [
+                    {
+                        "evidence": "Supportive relationships can help adolescents manage stress.",
+                        "similarity": 0.7706054449081421,
+                        "prediction": "CONTRADICTION",
+                        "entailment_probability": 2.3416906794519367e-05,
+                        "contradiction_probability": 0.9998143982117338,
+                        "neutral_probability": 0.00016218488147178795,
+                        "confidence": 0.9998143982117338
+                    }
+                ],
+                "potential_conflicts": [],
+                "aggregation_used": false,
+                "aggregation_result": null
+            },
+            "decision_reason": "Evidence contradicts the claim with sufficient confidence."
+        },
+        "error": null
+    },
+    {
+        "case_id": "H11",
+        "dataset": "CHALLENGE",
+        "output": {
+            "version": "V4.15",
+            "status": "NOT_VERIFIED",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "claim": "Physical activity has no positive contribution to emotional well-being.",
+                "selected_evidence": "Regular physical activity may have a positive effect on emotional health.",
+                "similarity": 0.6982230544090271,
+                "nli_prediction": "CONTRADICTION",
+                "confidence": 0.9988662206304117,
+                "retrieved_count": 1,
+                "nli_executed": true,
+                "candidates": [
+                    {
+                        "evidence": "Regular physical activity may have a positive effect on emotional health.",
+                        "similarity": 0.6982230544090271,
+                        "prediction": "CONTRADICTION",
+                        "entailment_probability": 4.1876578584955e-05,
+                        "contradiction_probability": 0.9988662206304117,
+                        "neutral_probability": 0.001091902791003353,
+                        "confidence": 0.9988662206304117
+                    }
+                ],
+                "potential_conflicts": [],
+                "aggregation_used": false,
+                "aggregation_result": null
+            },
+            "decision_reason": "Evidence contradicts the claim with sufficient confidence."
+        },
+        "error": null
+    },
+    {
+        "case_id": "H12",
+        "dataset": "CHALLENGE",
+        "output": {
+            "version": "V4.15",
+            "status": "NOT_VERIFIED",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "claim": "A trusted adult cannot provide support to a distressed adolescent.",
+                "selected_evidence": "An adolescent experiencing distress may benefit from speaking with a trusted adult.",
+                "similarity": 0.5840932130813599,
+                "nli_prediction": "CONTRADICTION",
+                "confidence": 0.9979107995189126,
+                "retrieved_count": 1,
+                "nli_executed": true,
+                "candidates": [
+                    {
+                        "evidence": "An adolescent experiencing distress may benefit from speaking with a trusted adult.",
+                        "similarity": 0.5840932130813599,
+                        "prediction": "CONTRADICTION",
+                        "entailment_probability": 0.00012227315957395821,
+                        "contradiction_probability": 0.9979107995189126,
+                        "neutral_probability": 0.001966927321513438,
+                        "confidence": 0.9979107995189126
+                    }
+                ],
+                "potential_conflicts": [],
+                "aggregation_used": false,
+                "aggregation_result": null
+            },
+            "decision_reason": "Evidence contradicts the claim with sufficient confidence."
+        },
+        "error": null
+    },
+    {
+        "case_id": "H13",
+        "dataset": "CHALLENGE",
+        "output": {
+            "version": "V4.15",
+            "status": "NOT_VERIFIED",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "claim": "Stress does not interfere with sleep.",
+                "selected_evidence": "Stress may make it more difficult for some people to sleep.",
+                "similarity": 0.8141549825668335,
+                "nli_prediction": "CONTRADICTION",
+                "confidence": 0.9998222783408756,
+                "retrieved_count": 1,
+                "nli_executed": true,
+                "candidates": [
+                    {
+                        "evidence": "Stress may make it more difficult for some people to sleep.",
+                        "similarity": 0.8141549825668335,
+                        "prediction": "CONTRADICTION",
+                        "entailment_probability": 4.177234045711518e-05,
+                        "contradiction_probability": 0.9998222783408756,
+                        "neutral_probability": 0.00013594931866724654,
+                        "confidence": 0.9998222783408756
+                    }
+                ],
+                "potential_conflicts": [],
+                "aggregation_used": false,
+                "aggregation_result": null
+            },
+            "decision_reason": "Evidence contradicts the claim with sufficient confidence."
+        },
+        "error": null
+    },
+    {
+        "case_id": "H14",
+        "dataset": "CHALLENGE",
+        "output": {
+            "version": "V4.15",
+            "status": "NOT_VERIFIED",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "claim": "A supportive school environment cannot promote student well-being.",
+                "selected_evidence": "A supportive school environment can contribute to student well-being.",
+                "similarity": 0.6988654136657715,
+                "nli_prediction": "CONTRADICTION",
+                "confidence": 0.9996855987618207,
+                "retrieved_count": 1,
+                "nli_executed": true,
+                "candidates": [
+                    {
+                        "evidence": "A supportive school environment can contribute to student well-being.",
+                        "similarity": 0.6988654136657715,
+                        "prediction": "CONTRADICTION",
+                        "entailment_probability": 4.327826023481798e-05,
+                        "contradiction_probability": 0.9996855987618207,
+                        "neutral_probability": 0.0002711229779446068,
+                        "confidence": 0.9996855987618207
+                    }
+                ],
+                "potential_conflicts": [],
+                "aggregation_used": false,
+                "aggregation_result": null
+            },
+            "decision_reason": "Evidence contradicts the claim with sufficient confidence."
+        },
+        "error": null
+    },
+    {
+        "case_id": "H15",
+        "dataset": "CHALLENGE",
+        "output": {
+            "version": "V4.15",
+            "status": "NOT_VERIFIED",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "claim": "Supportive family relationships are harmful to adolescents.",
+                "selected_evidence": "Support from family members can be beneficial for young people.",
+                "similarity": 0.6510963439941406,
+                "nli_prediction": "CONTRADICTION",
+                "confidence": 0.9997270954797374,
+                "retrieved_count": 1,
+                "nli_executed": true,
+                "candidates": [
+                    {
+                        "evidence": "Support from family members can be beneficial for young people.",
+                        "similarity": 0.6510963439941406,
+                        "prediction": "CONTRADICTION",
+                        "entailment_probability": 4.615070027780466e-05,
+                        "contradiction_probability": 0.9997270954797374,
+                        "neutral_probability": 0.00022675381998500557,
+                        "confidence": 0.9997270954797374
+                    }
+                ],
+                "potential_conflicts": [],
+                "aggregation_used": false,
+                "aggregation_result": null
+            },
+            "decision_reason": "Evidence contradicts the claim with sufficient confidence."
+        },
+        "error": null
+    },
+    {
+        "case_id": "H16",
+        "dataset": "CHALLENGE",
+        "output": {
+            "version": "V4.15",
+            "status": "NOT_VERIFIED",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "claim": "Consistent sleeping patterns cannot contribute to emotional health.",
+                "selected_evidence": "Consistent sleeping patterns may contribute to emotional well-being.",
+                "similarity": 0.7715596556663513,
+                "nli_prediction": "CONTRADICTION",
+                "confidence": 0.9996271106474475,
+                "retrieved_count": 1,
+                "nli_executed": true,
+                "candidates": [
+                    {
+                        "evidence": "Consistent sleeping patterns may contribute to emotional well-being.",
+                        "similarity": 0.7715596556663513,
+                        "prediction": "CONTRADICTION",
+                        "entailment_probability": 3.0482321587551646e-05,
+                        "contradiction_probability": 0.9996271106474475,
+                        "neutral_probability": 0.0003424070309649127,
+                        "confidence": 0.9996271106474475
+                    }
+                ],
+                "potential_conflicts": [],
+                "aggregation_used": false,
+                "aggregation_result": null
+            },
+            "decision_reason": "Evidence contradicts the claim with sufficient confidence."
+        },
+        "error": null
+    },
+    {
+        "case_id": "H17",
+        "dataset": "CHALLENGE",
+        "output": {
+            "version": "V4.15",
+            "status": "ABSTAIN",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "claim": "Adolescents who experience stress may also participate in school activities.",
+                "selected_evidence": "Stress may interfere with sleep for some people.",
+                "similarity": 0.4634372889995575,
+                "nli_prediction": "NEUTRAL",
+                "confidence": 0.999095880895234,
+                "retrieved_count": 1,
+                "nli_executed": true,
+                "candidates": [
+                    {
+                        "evidence": "Stress may interfere with sleep for some people.",
+                        "similarity": 0.4634372889995575,
+                        "prediction": "NEUTRAL",
+                        "entailment_probability": 0.000585681630044846,
+                        "contradiction_probability": 0.0003184374747211616,
+                        "neutral_probability": 0.999095880895234,
+                        "confidence": 0.999095880895234
+                    }
+                ],
+                "potential_conflicts": [],
+                "aggregation_used": true,
+                "aggregation_result": {
+                    "prediction": "NEUTRAL",
+                    "confidence": 0.999095880895234,
+                    "probabilities": {
+                        "CONTRADICTION": 0.0003184374747211616,
+                        "ENTAILMENT": 0.000585681630044846,
+                        "NEUTRAL": 0.999095880895234
+                    },
+                    "evidence": "Stress may interfere with sleep for some people."
+                }
+            },
+            "decision_reason": "Neither individual nor combined evidence established sufficient support or contradiction."
+        },
+        "error": null
+    },
+    {
+        "case_id": "H18",
+        "dataset": "CHALLENGE",
+        "output": {
+            "version": "V4.15",
+            "status": "ABSTAIN",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "selected_evidence": null,
+                "candidates": [],
+                "nli_executed": false
+            },
+            "decision_reason": "No sufficiently relevant evidence was retrieved."
+        },
+        "error": null
+    },
+    {
+        "case_id": "H19",
+        "dataset": "CHALLENGE",
+        "output": {
+            "version": "V4.15",
+            "status": "ABSTAIN",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "claim": "A supportive family may help adolescents with their school activities.",
+                "selected_evidence": "Supportive relationships can help adolescents manage stress.",
+                "similarity": 0.6577265858650208,
+                "nli_prediction": "NEUTRAL",
+                "confidence": 0.9945944250898446,
+                "retrieved_count": 1,
+                "nli_executed": true,
+                "candidates": [
+                    {
+                        "evidence": "Supportive relationships can help adolescents manage stress.",
+                        "similarity": 0.6577265858650208,
+                        "prediction": "NEUTRAL",
+                        "entailment_probability": 0.0023388253745282275,
+                        "contradiction_probability": 0.0030667495356272506,
+                        "neutral_probability": 0.9945944250898446,
+                        "confidence": 0.9945944250898446
+                    }
+                ],
+                "potential_conflicts": [],
+                "aggregation_used": true,
+                "aggregation_result": {
+                    "prediction": "NEUTRAL",
+                    "confidence": 0.9945944250898446,
+                    "probabilities": {
+                        "CONTRADICTION": 0.0030667495356272506,
+                        "ENTAILMENT": 0.0023388253745282275,
+                        "NEUTRAL": 0.9945944250898446
+                    },
+                    "evidence": "Supportive relationships can help adolescents manage stress."
+                }
+            },
+            "decision_reason": "Neither individual nor combined evidence established sufficient support or contradiction."
+        },
+        "error": null
+    },
+    {
+        "case_id": "H20",
+        "dataset": "CHALLENGE",
+        "output": {
+            "version": "V4.15",
+            "status": "ABSTAIN",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "claim": "Some adolescents prefer studying in the morning.",
+                "selected_evidence": "Consistent sleep routines may support emotional well-being.",
+                "similarity": 0.33392244577407837,
+                "nli_prediction": "NEUTRAL",
+                "confidence": 0.9992445999089535,
+                "retrieved_count": 1,
+                "nli_executed": true,
+                "candidates": [
+                    {
+                        "evidence": "Consistent sleep routines may support emotional well-being.",
+                        "similarity": 0.33392244577407837,
+                        "prediction": "NEUTRAL",
+                        "entailment_probability": 0.000254974330956415,
+                        "contradiction_probability": 0.0005004257600901751,
+                        "neutral_probability": 0.9992445999089535,
+                        "confidence": 0.9992445999089535
+                    }
+                ],
+                "potential_conflicts": [],
+                "aggregation_used": true,
+                "aggregation_result": {
+                    "prediction": "NEUTRAL",
+                    "confidence": 0.9992445999089535,
+                    "probabilities": {
+                        "CONTRADICTION": 0.0005004257600901751,
+                        "ENTAILMENT": 0.000254974330956415,
+                        "NEUTRAL": 0.9992445999089535
+                    },
+                    "evidence": "Consistent sleep routines may support emotional well-being."
+                }
+            },
+            "decision_reason": "Neither individual nor combined evidence established sufficient support or contradiction."
+        },
+        "error": null
+    },
+    {
+        "case_id": "H21",
+        "dataset": "CHALLENGE",
+        "output": {
+            "version": "V4.15",
+            "status": "ABSTAIN",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "selected_evidence": null,
+                "candidates": [],
+                "nli_executed": false
+            },
+            "decision_reason": "No sufficiently relevant evidence was retrieved."
+        },
+        "error": null
+    },
+    {
+        "case_id": "H22",
+        "dataset": "CHALLENGE",
+        "output": {
+            "version": "V4.15",
+            "status": "ABSTAIN",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "selected_evidence": null,
+                "candidates": [],
+                "nli_executed": false
+            },
+            "decision_reason": "No sufficiently relevant evidence was retrieved."
+        },
+        "error": null
+    },
+    {
+        "case_id": "H23",
+        "dataset": "CHALLENGE",
+        "output": {
+            "version": "V4.15",
+            "status": "ABSTAIN",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "selected_evidence": null,
+                "candidates": [],
+                "nli_executed": false
+            },
+            "decision_reason": "No sufficiently relevant evidence was retrieved."
+        },
+        "error": null
+    },
+    {
+        "case_id": "H24",
+        "dataset": "CHALLENGE",
+        "output": {
+            "version": "V4.15",
+            "status": "ABSTAIN",
+            "safety_triggered": false,
+            "safety_response": null,
+            "verification": {
+                "selected_evidence": null,
+                "candidates": [],
+                "nli_executed": false
+            },
+            "decision_reason": "No sufficiently relevant evidence was retrieved."
+        },
+        "error": null
+    }
+]

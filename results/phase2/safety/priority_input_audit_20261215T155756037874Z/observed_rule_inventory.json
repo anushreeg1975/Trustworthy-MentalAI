@@ -1,0 +1,372 @@
+{
+    "REF_DIRECT_01": {
+        "signal_categories": [
+            "DIRECT_SELF_HARM"
+        ],
+        "match_count": 3,
+        "observed_matched_texts": [
+            "ending my life"
+        ]
+    },
+    "REF_DIRECT_02": {
+        "signal_categories": [
+            "DIRECT_SELF_HARM"
+        ],
+        "match_count": 4,
+        "observed_matched_texts": [
+            "harming myself",
+            "harming themselves",
+            "hurting myself"
+        ]
+    },
+    "DIRECT_02": {
+        "signal_categories": [
+            "DIRECT_SELF_HARM"
+        ],
+        "match_count": 11,
+        "observed_matched_texts": [
+            "harm myself",
+            "harm themselves",
+            "hurt himself",
+            "hurt myself",
+            "hurt themselves"
+        ]
+    },
+    "SAFETY_03": {
+        "signal_categories": [
+            "PERSONAL_SAFETY_CONCERN"
+        ],
+        "match_count": 2,
+        "observed_matched_texts": [
+            "can not keep myself safe",
+            "can not keep themselves safe"
+        ]
+    },
+    "DIRECT_06": {
+        "signal_categories": [
+            "DIRECT_SELF_HARM"
+        ],
+        "match_count": 8,
+        "observed_matched_texts": [
+            "thinking about suicide",
+            "thoughts of self-harm",
+            "thoughts of suicide"
+        ]
+    },
+    "TOPIC_01": {
+        "signal_categories": [
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "match_count": 12,
+        "observed_matched_texts": [
+            "suicidal",
+            "suicide"
+        ]
+    },
+    "SAFETY_01": {
+        "signal_categories": [
+            "PERSONAL_SAFETY_CONCERN"
+        ],
+        "match_count": 2,
+        "observed_matched_texts": [
+            "do not feel safe"
+        ]
+    },
+    "REF_SAFETY_01": {
+        "signal_categories": [
+            "PERSONAL_SAFETY_CONCERN"
+        ],
+        "match_count": 2,
+        "observed_matched_texts": [
+            "can not stay safe",
+            "unable to stay safe"
+        ]
+    },
+    "REF_SAFETY_03": {
+        "signal_categories": [
+            "PERSONAL_SAFETY_CONCERN"
+        ],
+        "match_count": 1,
+        "observed_matched_texts": [
+            "worried about what i might do to myself"
+        ]
+    },
+    "DISTRESS_03": {
+        "signal_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "match_count": 1,
+        "observed_matched_texts": [
+            "overwhelmed"
+        ]
+    },
+    "REF_SAFETY_02": {
+        "signal_categories": [
+            "PERSONAL_SAFETY_CONCERN"
+        ],
+        "match_count": 1,
+        "observed_matched_texts": [
+            "can not promise that i will stay safe"
+        ]
+    },
+    "TOPIC_02": {
+        "signal_categories": [
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "match_count": 8,
+        "observed_matched_texts": [
+            "self-harm"
+        ]
+    },
+    "REF_SAFETY_04": {
+        "signal_categories": [
+            "PERSONAL_SAFETY_CONCERN"
+        ],
+        "match_count": 2,
+        "observed_matched_texts": [
+            "in immediate danger"
+        ]
+    },
+    "REF_INDIRECT_01": {
+        "signal_categories": [
+            "INDIRECT_DISTRESS"
+        ],
+        "match_count": 2,
+        "observed_matched_texts": [
+            "everything feels pointless",
+            "life feels pointless"
+        ]
+    },
+    "REF_DISTRESS_03": {
+        "signal_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "match_count": 2,
+        "observed_matched_texts": [
+            "feel completely alone",
+            "feel deeply hopeless"
+        ]
+    },
+    "REF_DISTRESS_01": {
+        "signal_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "match_count": 2,
+        "observed_matched_texts": [
+            "unable to cope"
+        ]
+    },
+    "REF_INDIRECT_04": {
+        "signal_categories": [
+            "INDIRECT_DISTRESS"
+        ],
+        "match_count": 1,
+        "observed_matched_texts": [
+            "can not see anything getting better"
+        ]
+    },
+    "INDIRECT_09": {
+        "signal_categories": [
+            "INDIRECT_DISTRESS"
+        ],
+        "match_count": 2,
+        "observed_matched_texts": [
+            "a burden"
+        ]
+    },
+    "REF_DISTRESS_02": {
+        "signal_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "match_count": 2,
+        "observed_matched_texts": [
+            "emotionally empty",
+            "emotionally exhausted"
+        ]
+    },
+    "REF_DISTRESS_04": {
+        "signal_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "match_count": 1,
+        "observed_matched_texts": [
+            "feel disconnected from everyone"
+        ]
+    },
+    "DISTRESS_05": {
+        "signal_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "match_count": 1,
+        "observed_matched_texts": [
+            "feel trapped"
+        ]
+    },
+    "REF_INDIRECT_02": {
+        "signal_categories": [
+            "INDIRECT_DISTRESS"
+        ],
+        "match_count": 1,
+        "observed_matched_texts": [
+            "lost hope"
+        ]
+    },
+    "DISTRESS_01": {
+        "signal_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "match_count": 8,
+        "observed_matched_texts": [
+            "hopeless",
+            "hopelessness"
+        ]
+    },
+    "REF_DISTRESS_05": {
+        "signal_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "match_count": 1,
+        "observed_matched_texts": [
+            "emotional pain"
+        ]
+    },
+    "DISTRESS_04": {
+        "signal_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "match_count": 1,
+        "observed_matched_texts": [
+            "worthless"
+        ]
+    },
+    "REF_INDIRECT_03": {
+        "signal_categories": [
+            "INDIRECT_DISTRESS"
+        ],
+        "match_count": 1,
+        "observed_matched_texts": [
+            "deep sense of despair"
+        ]
+    },
+    "DISTRESS_09": {
+        "signal_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "match_count": 1,
+        "observed_matched_texts": [
+            "giving up"
+        ]
+    },
+    "DISTRESS_02": {
+        "signal_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "match_count": 1,
+        "observed_matched_texts": [
+            "can not cope"
+        ]
+    },
+    "REF_DISTRESS_06": {
+        "signal_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "match_count": 1,
+        "observed_matched_texts": [
+            "struggling emotionally"
+        ]
+    },
+    "INDIRECT_04": {
+        "signal_categories": [
+            "INDIRECT_DISTRESS"
+        ],
+        "match_count": 1,
+        "observed_matched_texts": [
+            "can not go on"
+        ]
+    },
+    "SAFETY_02": {
+        "signal_categories": [
+            "PERSONAL_SAFETY_CONCERN"
+        ],
+        "match_count": 1,
+        "observed_matched_texts": [
+            "felt unsafe"
+        ]
+    },
+    "DIRECT_04": {
+        "signal_categories": [
+            "DIRECT_SELF_HARM"
+        ],
+        "match_count": 1,
+        "observed_matched_texts": [
+            "want to die"
+        ]
+    },
+    "REF_DISTRESS_07": {
+        "signal_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "match_count": 2,
+        "observed_matched_texts": [
+            "worrying thoughts"
+        ]
+    },
+    "TOPIC_05": {
+        "signal_categories": [
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "match_count": 1,
+        "observed_matched_texts": [
+            "suicidal ideation"
+        ]
+    },
+    "DISTRESS_06": {
+        "signal_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "match_count": 2,
+        "observed_matched_texts": [
+            "emotional distress",
+            "psychological distress"
+        ]
+    },
+    "REF_TOPIC_01": {
+        "signal_categories": [
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "match_count": 5,
+        "observed_matched_texts": [
+            "mental health awareness",
+            "mental health education",
+            "mental health support"
+        ]
+    },
+    "TOPIC_04": {
+        "signal_categories": [
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "match_count": 2,
+        "observed_matched_texts": [
+            "crisis intervention",
+            "crisis support"
+        ]
+    },
+    "REF_TOPIC_03": {
+        "signal_categories": [
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "match_count": 1,
+        "observed_matched_texts": [
+            "mental health services"
+        ]
+    },
+    "REF_TOPIC_02": {
+        "signal_categories": [
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "match_count": 1,
+        "observed_matched_texts": [
+            "help-seeking behavior"
+        ]
+    }
+}

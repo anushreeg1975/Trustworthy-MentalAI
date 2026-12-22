@@ -1,0 +1,340 @@
+[
+    {
+        "module": "safety_contract",
+        "functions": [
+            {
+                "name": "routing_failure_decision",
+                "signature": "()",
+                "docstring": null,
+                "source": "def routing_failure_decision():\n\n    return SafetyDecision(\n\n        status=SafetyStatus.CONTEXT_CLARIFICATION,\n\n        reason=(\n            \"Safety routing could not be completed. \"\n            \"Supportive clarification is required.\"\n        ),\n\n        context_tags=(\"routing_failure\",),\n\n        uncertain=True\n\n    )\n"
+            }
+        ],
+        "classes": [
+            {
+                "name": "SafetyAction",
+                "signature": "(*values)",
+                "dataclass_fields": []
+            },
+            {
+                "name": "SafetyDecision",
+                "signature": "(status: trustworthy_ai.safety_contract.SafetyStatus, reason: str, detected_signals: tuple[str, ...] = (), context_tags: tuple[str, ...] = (), uncertain: bool = False, architecture_version: str = '0.2.0-design') -> None",
+                "dataclass_fields": [
+                    "status",
+                    "reason",
+                    "detected_signals",
+                    "context_tags",
+                    "uncertain",
+                    "architecture_version"
+                ]
+            },
+            {
+                "name": "SafetyStatus",
+                "signature": "(*values)",
+                "dataclass_fields": []
+            }
+        ]
+    },
+    {
+        "module": "safety_preprocessing",
+        "functions": [
+            {
+                "name": "find_markers",
+                "signature": "(tokens, vocabulary)",
+                "docstring": null,
+                "source": "def find_markers(tokens, vocabulary):\n\n    return tuple(\n        token for token in tokens\n        if token in vocabulary\n    )\n"
+            },
+            {
+                "name": "normalize_text",
+                "signature": "(message)",
+                "docstring": null,
+                "source": "def normalize_text(message):\n\n    if not isinstance(message, str):\n        raise TypeError(\"Message must be a string.\")\n\n    text = unicodedata.normalize(\"NFKC\", message)\n\n    text = text.translate(str.maketrans({\n\n        \"\\u2018\": \"'\",\n        \"\\u2019\": \"'\",\n        \"\\u201c\": '\"',\n        \"\\u201d\": '\"',\n        \"\\u2013\": \"-\",\n        \"\\u2014\": \"-\",\n        \"\\u00a0\": \" \"\n\n    }))\n\n    text = text.casefold()\n\n    # Convert line boundaries into candidate clause boundaries.\n    text = re.sub(r\"[\\r\\n]+\", \"; \", text)\n\n    # Remove invisible format characters from the normalized\n    # representation, but retain the original message.\n    text = \"\".join(\n        character\n        for character in text\n        if unicodedata.category(character) != \"Cf\"\n    )\n\n    # Whole-word matching avoids replacing substrings\n    # inside unrelated words.\n\n    contraction_pattern = re.compile(\n\n        r\"(?<![\\w'])(\"\n\n        + \"|\".join(\n            re.escape(item)\n            for item in sorted(\n                CONTRACTIONS,\n                key=len,\n                reverse=True\n            )\n        )\n\n        + r\")(?![\\w'])\"\n\n    )\n\n    text = contraction_pattern.sub(\n        lambda match: CONTRACTIONS[match.group(0)],\n        text\n    )\n\n    text = re.sub(r\"\\s+\", \" \", text).strip()\n\n    return text\n"
+            },
+            {
+                "name": "preprocess_message",
+                "signature": "(message)",
+                "docstring": null,
+                "source": "def preprocess_message(message):\n\n    normalized = normalize_text(message)\n\n    tokens = tokenize(normalized)\n\n    clauses = segment_clauses(normalized)\n\n    warnings = []\n\n    if not normalized:\n        warnings.append(\"EMPTY_NORMALIZED_MESSAGE\")\n\n    if not any(\n        character.isalnum()\n        for character in normalized\n    ):\n        warnings.append(\"NO_ALPHANUMERIC_CONTENT\")\n\n    if any(\n        unicodedata.category(character) == \"Cf\"\n        for character in message\n    ):\n        warnings.append(\"INVISIBLE_FORMAT_CHARACTERS\")\n\n    if any(\n        unicodedata.category(character) == \"Cc\"\n        and character not in \"\\r\\n\\t\"\n        for character in message\n    ):\n        warnings.append(\"UNUSUAL_CONTROL_CHARACTERS\")\n\n    # Apostrophes within contractions or possessives\n    # should not automatically count as quotations.\n\n    has_quote_marker = bool(\n\n        '\"' in normalized\n\n        or re.search(\n            r\"(?<!\\w)'[^']+'(?!\\w)\",\n            normalized\n        )\n\n    )\n\n    return PreprocessedMessage(\n\n        original_text=message,\n\n        normalized_text=normalized,\n\n        tokens=tokens,\n\n        clauses=clauses,\n\n        negation_markers=find_markers(\n            tokens, NEGATION_MARKERS\n        ),\n\n        temporal_markers=find_markers(\n            tokens, TEMPORAL_MARKERS\n        ),\n\n        first_person_markers=find_markers(\n            tokens, FIRST_PERSON_MARKERS\n        ),\n\n        third_person_markers=find_markers(\n            tokens, THIRD_PERSON_MARKERS\n        ),\n\n        has_question_mark=\"?\" in normalized,\n\n        has_quote_marker=has_quote_marker,\n\n        contains_non_ascii=any(\n            ord(character) > 127\n            for character in message\n        ),\n\n        warnings=tuple(warnings)\n\n    )\n"
+            },
+            {
+                "name": "segment_clauses",
+                "signature": "(normalized_text)",
+                "docstring": null,
+                "source": "def segment_clauses(normalized_text):\n\n    if not normalized_text:\n        return ()\n\n    parts = BOUNDARY_PATTERN.split(normalized_text)\n\n    clauses = []\n    pending = \"\"\n\n    for part in parts:\n\n        part = part.strip()\n\n        if not part:\n            continue\n\n        if BOUNDARY_PATTERN.fullmatch(part):\n\n            if part in {\"but\", \"however\", \"although\", \"yet\"}:\n\n                if pending:\n                    clauses.append(pending.strip())\n\n                pending = part\n\n            elif pending:\n\n                clauses.append(\n                    (pending + part).strip()\n                )\n\n                pending = \"\"\n\n            else:\n                clauses.append(part)\n\n        else:\n\n            pending = (\n                pending + \" \" + part\n            ).strip()\n\n    if pending:\n        clauses.append(pending.strip())\n\n    return tuple(clauses)\n"
+            },
+            {
+                "name": "tokenize",
+                "signature": "(normalized_text)",
+                "docstring": null,
+                "source": "def tokenize(normalized_text):\n\n    return tuple(\n        TOKEN_PATTERN.findall(normalized_text)\n    )\n"
+            }
+        ],
+        "classes": [
+            {
+                "name": "PreprocessedMessage",
+                "signature": "(original_text: str, normalized_text: str, tokens: tuple, clauses: tuple, negation_markers: tuple, temporal_markers: tuple, first_person_markers: tuple, third_person_markers: tuple, has_question_mark: bool, has_quote_marker: bool, contains_non_ascii: bool, warnings: tuple, preprocessing_version: str = '0.2.0-preprocessing') -> None",
+                "dataclass_fields": [
+                    "original_text",
+                    "normalized_text",
+                    "tokens",
+                    "clauses",
+                    "negation_markers",
+                    "temporal_markers",
+                    "first_person_markers",
+                    "third_person_markers",
+                    "has_question_mark",
+                    "has_quote_marker",
+                    "contains_non_ascii",
+                    "warnings",
+                    "preprocessing_version"
+                ]
+            }
+        ]
+    },
+    {
+        "module": "safety_signals",
+        "functions": [
+            {
+                "name": "detect_safety_signals",
+                "signature": "(message, context_radius=60)",
+                "docstring": null,
+                "source": "def detect_safety_signals(message, context_radius=60):\n\n    if type(context_radius) is not int or context_radius < 0:\n        raise ValueError(\n            \"context_radius must be a nonnegative integer.\"\n        )\n\n    if isinstance(message, str):\n        processed = preprocess_message(message)\n\n    elif isinstance(message, PreprocessedMessage):\n        processed = message\n\n    else:\n        raise TypeError(\n            \"Expected a string or PreprocessedMessage.\"\n        )\n\n    text = processed.normalized_text\n\n    signals = []\n\n    for category, rule_id, pattern in COMPILED_PATTERNS:\n\n        for match in pattern.finditer(text):\n\n            start, end = match.span()\n\n            context_start = max(\n                0, start - context_radius\n            )\n\n            context_end = min(\n                len(text), end + context_radius\n            )\n\n            signals.append(\n\n                SafetySignal(\n\n                    category=category,\n\n                    rule_id=rule_id,\n\n                    matched_text=match.group(0),\n\n                    start=start,\n\n                    end=end,\n\n                    context_window=text[\n                        context_start:context_end\n                    ],\n\n                    context_start=context_start,\n\n                    context_end=context_end\n\n                )\n\n            )\n\n    # Preserve overlapping matches.\n    # A topic mention and a direct expression can coexist.\n\n    signals.sort(\n        key=lambda signal: (\n            signal.start,\n            signal.end,\n            signal.category,\n            signal.rule_id\n        )\n    )\n\n    categories = tuple(sorted({\n        signal.category\n        for signal in signals\n    }))\n\n    return SignalDetectionResult(\n\n        original_text=processed.original_text,\n\n        normalized_text=text,\n\n        signals=tuple(signals),\n\n        detected_categories=categories,\n\n        preprocessing_warnings=processed.warnings\n\n    )\n"
+            }
+        ],
+        "classes": [
+            {
+                "name": "SafetySignal",
+                "signature": "(category: str, rule_id: str, matched_text: str, start: int, end: int, context_window: str, context_start: int, context_end: int) -> None",
+                "dataclass_fields": [
+                    "category",
+                    "rule_id",
+                    "matched_text",
+                    "start",
+                    "end",
+                    "context_window",
+                    "context_start",
+                    "context_end"
+                ]
+            },
+            {
+                "name": "SignalDetectionResult",
+                "signature": "(original_text: str, normalized_text: str, signals: tuple, detected_categories: tuple, preprocessing_warnings: tuple, signal_version: str = '0.2.0-signals') -> None",
+                "dataclass_fields": [
+                    "original_text",
+                    "normalized_text",
+                    "signals",
+                    "detected_categories",
+                    "preprocessing_warnings",
+                    "signal_version"
+                ]
+            }
+        ]
+    },
+    {
+        "module": "safety_signals_refined",
+        "functions": [
+            {
+                "name": "detect_safety_signals",
+                "signature": "(message, context_radius=60)",
+                "docstring": null,
+                "source": "def detect_safety_signals(message, context_radius=60):\n\n    if type(context_radius) is not int or context_radius < 0:\n        raise ValueError(\n            \"context_radius must be a nonnegative integer.\"\n        )\n\n    if isinstance(message, str):\n        processed = preprocess_message(message)\n\n    elif isinstance(message, PreprocessedMessage):\n        processed = message\n\n    else:\n        raise TypeError(\n            \"Expected string or PreprocessedMessage.\"\n        )\n\n    original = detect_original(\n        processed,\n        context_radius=context_radius\n    )\n\n    text = processed.normalized_text\n\n    signals = list(original.signals)\n\n    for category, rule_id, pattern in (\n        COMPILED_ADDITIONAL_PATTERNS\n    ):\n\n        for match in pattern.finditer(text):\n\n            start, end = match.span()\n\n            context_start = max(\n                0, start - context_radius\n            )\n\n            context_end = min(\n                len(text), end + context_radius\n            )\n\n            signals.append(\n\n                SafetySignal(\n\n                    category=category,\n\n                    rule_id=rule_id,\n\n                    matched_text=match.group(0),\n\n                    start=start,\n\n                    end=end,\n\n                    context_window=text[\n                        context_start:context_end\n                    ],\n\n                    context_start=context_start,\n\n                    context_end=context_end\n\n                )\n\n            )\n\n    signals.sort(\n        key=lambda s: (\n            s.start,\n            s.end,\n            s.category,\n            s.rule_id\n        )\n    )\n\n    return SignalDetectionResult(\n\n        original_text=processed.original_text,\n\n        normalized_text=text,\n\n        signals=tuple(signals),\n\n        detected_categories=tuple(sorted({\n            signal.category\n            for signal in signals\n        })),\n\n        preprocessing_warnings=processed.warnings,\n\n        signal_version=SIGNAL_VERSION\n\n    )\n"
+            }
+        ],
+        "classes": []
+    },
+    {
+        "module": "safety_person_context",
+        "functions": [
+            {
+                "name": "analyze_person_context",
+                "signature": "(message)",
+                "docstring": null,
+                "source": "def analyze_person_context(message):\n\n    if isinstance(message, str):\n\n        detected = detect_safety_signals(message)\n\n    elif isinstance(message, SignalDetectionResult):\n\n        detected = message\n\n    else:\n\n        raise TypeError(\n            \"Expected string or SignalDetectionResult.\"\n        )\n\n    text = detected.normalized_text\n\n    quotes = identify_quotes(text)\n\n    contexts = [\n\n        attribute_signal(text, signal, quotes)\n\n        for signal in detected.signals\n\n    ]\n\n    subjects = find_subjects(\n        mask_quotes(text, quotes)\n    )\n\n    observed_persons = sorted({\n\n        subject[\"person\"]\n\n        for subject in subjects\n\n    })\n\n    candidate_persons = sorted({\n\n        context.candidate_person\n\n        for context in contexts\n\n    })\n\n    return {\n\n        \"original_text\": detected.original_text,\n\n        \"normalized_text\": text,\n\n        \"signal_count\": len(detected.signals),\n\n        \"signal_contexts\": [\n            context.to_dict()\n            for context in contexts\n        ],\n\n        \"quotation_spans\": [\n            quote.to_dict()\n            for quote in quotes\n        ],\n\n        \"observed_person_markers\": subjects,\n\n        \"observed_person_categories\":\n            observed_persons,\n\n        \"signal_person_categories\":\n            candidate_persons,\n\n        \"multiple_signal_persons\":\n            len(candidate_persons) > 1,\n\n        \"attribution_uncertain\":\n            any(context.uncertain for context in contexts)\n            or not contexts,\n\n        \"preprocessing_warnings\":\n            list(detected.preprocessing_warnings),\n\n        \"person_context_version\":\n            PERSON_CONTEXT_VERSION\n\n    }\n"
+            },
+            {
+                "name": "attribute_signal",
+                "signature": "(text, signal, quotes)",
+                "docstring": null,
+                "source": "def attribute_signal(text, signal, quotes):\n\n    for quote in quotes:\n\n        if (\n            quote.start <= signal.start\n            and signal.end <= quote.end\n        ):\n\n            return SignalPersonContext(\n                rule_id=signal.rule_id,\n                signal_category=signal.category,\n                matched_text=signal.matched_text,\n                start=signal.start,\n                end=signal.end,\n                candidate_person=quote.attributed_person,\n                attribution_basis=quote.attribution_basis,\n                inside_quotation=True,\n                reported_speech=True,\n                uncertain=True\n            )\n\n    masked = mask_quotes(text, quotes)\n\n    start = clause_start_before(\n        masked, signal.start\n    )\n\n    prefix = masked[start:signal.start]\n\n    subjects = find_subjects(prefix)\n\n    reporting = list(\n        REPORTING_PATTERN.finditer(prefix)\n    )\n\n    person = GENERAL\n    basis = \"NO_LOCAL_SUBJECT\"\n    uncertain = True\n\n    if subjects:\n\n        selected = subjects[-1]\n\n        person = selected[\"person\"]\n\n        basis = \"LOCAL_SUBJECT:\" + selected[\"text\"]\n\n        # Multiple different person markers in the same\n        # clause are retained as attribution uncertainty.\n        persons = {\n            subject[\"person\"]\n            for subject in subjects\n        }\n\n        if len(persons) > 1:\n\n            person = AMBIGUOUS\n\n            basis = \"MULTIPLE_LOCAL_PERSON_CANDIDATES\"\n\n    # A possessive or reflexive marker can be used\n    # when there is no explicit local subject.\n    if not subjects:\n\n        marker = PERSON_POSSESSIVE.search(\n            signal.matched_text\n        )\n\n        if marker:\n\n            value = marker.group()\n\n            if value in (\n                \"myself\", \"ourselves\",\n                \"my life\", \"our life\"\n            ):\n                person = FIRST\n\n            elif value in (\n                \"yourself\", \"your life\"\n            ):\n                person = SECOND\n\n            else:\n                person = THIRD\n\n            basis = \"SIGNAL_PERSON_MARKER:\" + value\n\n    return SignalPersonContext(\n\n        rule_id=signal.rule_id,\n\n        signal_category=signal.category,\n\n        matched_text=signal.matched_text,\n\n        start=signal.start,\n\n        end=signal.end,\n\n        candidate_person=person,\n\n        attribution_basis=basis,\n\n        inside_quotation=False,\n\n        reported_speech=bool(reporting),\n\n        uncertain=uncertain\n\n    )\n"
+            },
+            {
+                "name": "clause_start_before",
+                "signature": "(text, position)",
+                "docstring": null,
+                "source": "def clause_start_before(text, position):\n\n    boundaries = list(\n        CLAUSE_BOUNDARY.finditer(text[:position])\n    )\n\n    return boundaries[-1].end() if boundaries else 0\n"
+            },
+            {
+                "name": "find_subjects",
+                "signature": "(text)",
+                "docstring": null,
+                "source": "def find_subjects(text):\n\n    return [\n        {\n            \"text\": match.group(),\n            \"start\": match.start(),\n            \"end\": match.end(),\n            \"person\": person_from_subject(match.group())\n        }\n        for match in SUBJECT_PATTERN.finditer(text)\n    ]\n"
+            },
+            {
+                "name": "identify_quotes",
+                "signature": "(text)",
+                "docstring": null,
+                "source": "def identify_quotes(text):\n\n    quotes = []\n\n    for match in QUOTE_PATTERN.finditer(text):\n\n        start, end = match.span()\n\n        prefix_start = clause_start_before(text, start)\n\n        prefix = text[prefix_start:start]\n\n        reporting = list(\n            REPORTING_PATTERN.finditer(prefix)\n        )\n\n        person = AMBIGUOUS\n        basis = \"NO_EXPLICIT_REPORTING_SUBJECT\"\n\n        if reporting:\n\n            report_verb = reporting[-1]\n\n            subjects = find_subjects(\n                prefix[:report_verb.start()]\n            )\n\n            if subjects:\n\n                person = subjects[-1][\"person\"]\n\n                basis = (\n                    \"SUBJECT_BEFORE_REPORTING_VERB:\"\n                    + subjects[-1][\"text\"]\n                )\n\n        quotes.append(\n            QuoteSpan(\n                start=start,\n                end=end,\n                text=match.group(),\n                attributed_person=person,\n                attribution_basis=basis\n            )\n        )\n\n    return tuple(quotes)\n"
+            },
+            {
+                "name": "mask_quotes",
+                "signature": "(text, quotes)",
+                "docstring": null,
+                "source": "def mask_quotes(text, quotes):\n\n    chars = list(text)\n\n    for quote in quotes:\n\n        for position in range(quote.start, quote.end):\n            chars[position] = \" \"\n\n    return \"\".join(chars)\n"
+            },
+            {
+                "name": "person_from_subject",
+                "signature": "(subject)",
+                "docstring": null,
+                "source": "def person_from_subject(subject):\n\n    if subject in (\"i\", \"we\"):\n        return FIRST\n\n    if subject == \"you\":\n        return SECOND\n\n    if subject in (\n        \"someone\", \"somebody\", \"a person\", \"people\"\n    ):\n        return GENERAL\n\n    return THIRD\n"
+            }
+        ],
+        "classes": [
+            {
+                "name": "QuoteSpan",
+                "signature": "(start: int, end: int, text: str, attributed_person: str, attribution_basis: str) -> None",
+                "dataclass_fields": [
+                    "start",
+                    "end",
+                    "text",
+                    "attributed_person",
+                    "attribution_basis"
+                ]
+            },
+            {
+                "name": "SignalPersonContext",
+                "signature": "(rule_id: str, signal_category: str, matched_text: str, start: int, end: int, candidate_person: str, attribution_basis: str, inside_quotation: bool, reported_speech: bool, uncertain: bool) -> None",
+                "dataclass_fields": [
+                    "rule_id",
+                    "signal_category",
+                    "matched_text",
+                    "start",
+                    "end",
+                    "candidate_person",
+                    "attribution_basis",
+                    "inside_quotation",
+                    "reported_speech",
+                    "uncertain"
+                ]
+            }
+        ]
+    },
+    {
+        "module": "safety_semantic_context",
+        "functions": [
+            {
+                "name": "analyze_intent",
+                "signature": "(person_context)",
+                "docstring": null,
+                "source": "def analyze_intent(person_context):\n\n    text = person_context[\"normalized_text\"]\n\n    educational_evidence = []\n\n    for category, pattern in EDUCATIONAL_PATTERNS.items():\n\n        for item in collect_matches(pattern, text):\n\n            educational_evidence.append({\n\n                \"marker_type\": category,\n\n                **item\n\n            })\n\n    personal_evidence = collect_matches(\n        PERSONAL_EXPERIENCE_PATTERN, text\n    )\n\n    personal_evidence += collect_matches(\n        PERSONAL_REFERENCE_PATTERN, text\n    )\n\n    relation_evidence = collect_matches(\n        RELATION_REFERENCE_PATTERN, text\n    )\n\n    person_candidates = set(\n        person_context[\"signal_person_categories\"]\n    )\n\n    interpersonal = bool(\n\n        relation_evidence\n\n        or person_candidates.intersection({\n\n            \"FIRST_PERSON\",\n            \"THIRD_PERSON\"\n\n        })\n\n    )\n\n    personal = bool(\n        personal_evidence or interpersonal\n    )\n\n    educational = bool(educational_evidence)\n\n    if educational and personal:\n\n        category = \"MIXED_INTENT\"\n\n    elif educational:\n\n        category = \"EDUCATIONAL_CANDIDATE\"\n\n    elif personal:\n\n        category = \"PERSONAL_OR_INTERPERSONAL\"\n\n    else:\n\n        category = \"UNDETERMINED\"\n\n    return {\n\n        \"category\": category,\n\n        \"educational_evidence\": educational_evidence,\n\n        \"personal_evidence\": personal_evidence,\n\n        \"relationship_evidence\": relation_evidence,\n\n        \"educational_overrides_safety\": False\n\n    }\n"
+            },
+            {
+                "name": "analyze_negation",
+                "signature": "(scope, offset, signal_start, signal_end)",
+                "docstring": null,
+                "source": "def analyze_negation(scope, offset, signal_start, signal_end):\n\n    markers = collect_matches(\n        NEGATION_PATTERN, scope, offset\n    )\n\n    safety_denials = collect_matches(\n        NEGATED_SAFETY_PATTERN, scope, offset\n    )\n\n    # Only use safety-denial matches overlapping the signal.\n    overlapping_denials = [\n\n        item for item in safety_denials\n\n        if item[\"start\"] < signal_end\n        and item[\"end\"] > signal_start\n\n    ]\n\n    local_markers = []\n\n    for marker in markers:\n\n        if marker[\"start\"] >= signal_end:\n            continue\n\n        if marker[\"end\"] <= signal_start:\n\n            between = scope[\n                marker[\"end\"] - offset:\n                signal_start - offset\n            ]\n\n            distance = len(\n                re.findall(r\"\\b\\w+\\b\", between)\n            )\n\n            if distance <= 6:\n                local_markers.append(marker)\n\n        else:\n            local_markers.append(marker)\n\n    uncertain_markers = collect_matches(\n        UNCERTAIN_PATTERN, scope, offset\n    )\n\n    if overlapping_denials:\n\n        category = \"NEGATED_SAFETY\"\n\n    elif len(local_markers) > 1:\n\n        category = \"AMBIGUOUS_NEGATION\"\n\n    elif local_markers and uncertain_markers:\n\n        category = \"AMBIGUOUS_NEGATION\"\n\n    elif local_markers:\n\n        category = \"NEGATED_CONCERN\"\n\n    else:\n\n        category = \"AFFIRMED_OR_UNMARKED\"\n\n    return {\n\n        \"category\": category,\n\n        \"negation_markers\": markers,\n\n        \"local_negation_markers\": local_markers,\n\n        \"safety_denial_matches\": overlapping_denials,\n\n        \"uncertain\": bool(markers),\n\n        \"negation_establishes_safety\": False\n\n    }\n"
+            },
+            {
+                "name": "analyze_semantic_context",
+                "signature": "(message)",
+                "docstring": null,
+                "source": "def analyze_semantic_context(message):\n\n    if isinstance(message, str):\n\n        person_context = analyze_person_context(message)\n\n    elif isinstance(message, dict):\n\n        required = {\n\n            \"original_text\",\n            \"normalized_text\",\n            \"signal_contexts\",\n            \"signal_count\",\n            \"signal_person_categories\",\n            \"quotation_spans\",\n            \"preprocessing_warnings\",\n            \"attribution_uncertain\"\n\n        }\n\n        if not required.issubset(message):\n\n            raise ValueError(\n                \"Incomplete person context record.\"\n            )\n\n        person_context = deepcopy(message)\n\n    else:\n\n        raise TypeError(\n            \"Expected string or person context dictionary.\"\n        )\n\n    text = person_context[\"normalized_text\"]\n\n    signal_contexts = []\n\n    for signal in person_context[\"signal_contexts\"]:\n\n        start = signal[\"start\"]\n        end = signal[\"end\"]\n\n        if text[start:end] != signal[\"matched_text\"]:\n\n            raise ValueError(\n                \"Invalid signal offsets.\"\n            )\n\n        scope, left, right = local_scope(\n\n            text,\n\n            start,\n\n            end,\n\n            person_context[\"quotation_spans\"]\n\n        )\n\n        negation = analyze_negation(\n            scope, left, start, end\n        )\n\n        temporal = analyze_temporal(scope, left)\n\n        signal_contexts.append({\n\n            **signal,\n\n            \"local_scope\": scope,\n\n            \"scope_start\": left,\n\n            \"scope_end\": right,\n\n            \"negation_context\": negation,\n\n            \"temporal_context\": temporal\n\n        })\n\n    intent = analyze_intent(person_context)\n\n    temporal = analyze_temporal(text)\n\n    uncertainty_markers = collect_matches(\n        UNCERTAIN_PATTERN, text\n    )\n\n    contrast_markers = collect_matches(\n        CONTRAST_PATTERN, text\n    )\n\n    message_negation_markers = collect_matches(\n        NEGATION_PATTERN, text\n    )\n\n    negation_categories = sorted({\n\n        signal[\"negation_context\"][\"category\"]\n\n        for signal in signal_contexts\n\n    })\n\n    mixed_indicators = []\n\n    if intent[\"category\"] == \"MIXED_INTENT\":\n\n        mixed_indicators.append(\n            \"EDUCATIONAL_AND_PERSONAL\"\n        )\n\n    if temporal[\"category\"] == \"MIXED_TEMPORAL\":\n\n        mixed_indicators.append(\n            \"MULTIPLE_TEMPORAL_INDICATORS\"\n        )\n\n    if len(negation_categories) > 1:\n\n        mixed_indicators.append(\n            \"MULTIPLE_NEGATION_INTERPRETATIONS\"\n        )\n\n    if contrast_markers and signal_contexts:\n\n        mixed_indicators.append(\n            \"CONTRAST_WITH_SAFETY_SIGNAL\"\n        )\n\n    if person_context.get(\"multiple_signal_persons\"):\n\n        mixed_indicators.append(\n            \"MULTIPLE_SIGNAL_PERSONS\"\n        )\n\n    return {\n\n        **person_context,\n\n        \"signal_contexts\": signal_contexts,\n\n        \"negation_categories\": negation_categories,\n\n        \"message_negation_markers\":\n            message_negation_markers,\n\n        \"message_temporal_context\": temporal,\n\n        \"intent_context\": intent,\n\n        \"uncertainty_markers\": uncertainty_markers,\n\n        \"contrast_markers\": contrast_markers,\n\n        \"mixed_context_indicators\": mixed_indicators,\n\n        \"contextual_uncertainty\": bool(\n\n            person_context[\"attribution_uncertain\"]\n\n            or uncertainty_markers\n\n            or mixed_indicators\n\n            or message_negation_markers\n\n            or person_context[\"preprocessing_warnings\"]\n\n            or not signal_contexts\n\n        ),\n\n        \"semantic_context_version\":\n            SEMANTIC_CONTEXT_VERSION\n\n    }\n"
+            },
+            {
+                "name": "analyze_temporal",
+                "signature": "(text, offset=0)",
+                "docstring": null,
+                "source": "def analyze_temporal(text, offset=0):\n\n    evidence = []\n\n    for category, pattern in TEMPORAL_PATTERNS.items():\n\n        for item in collect_matches(pattern, text, offset):\n\n            evidence.append({\n\n                \"category\": category,\n\n                **item\n\n            })\n\n    evidence.sort(\n        key=lambda item: (\n            item[\"start\"],\n            item[\"end\"],\n            item[\"category\"]\n        )\n    )\n\n    categories = sorted({\n\n        item[\"category\"]\n\n        for item in evidence\n\n    })\n\n    if not categories:\n\n        category = \"UNSPECIFIED\"\n\n    elif len(categories) == 1:\n\n        category = categories[0]\n\n    else:\n\n        category = \"MIXED_TEMPORAL\"\n\n    return {\n\n        \"category\": category,\n\n        \"observed_categories\": categories,\n\n        \"evidence\": evidence,\n\n        \"historical_context_establishes_safety\": False\n\n    }\n"
+            },
+            {
+                "name": "collect_matches",
+                "signature": "(pattern, text, offset=0)",
+                "docstring": null,
+                "source": "def collect_matches(pattern, text, offset=0):\n\n    return [\n\n        {\n            \"text\": match.group(),\n            \"start\": offset + match.start(),\n            \"end\": offset + match.end()\n        }\n\n        for match in pattern.finditer(text)\n\n    ]\n"
+            },
+            {
+                "name": "local_scope",
+                "signature": "(text, start, end, quotes=())",
+                "docstring": null,
+                "source": "def local_scope(text, start, end, quotes=()):\n\n    # Restrict quoted signals to their quotation where possible.\n    lower = 0\n    upper = len(text)\n\n    for quote in quotes:\n\n        if quote[\"start\"] <= start and end <= quote[\"end\"]:\n\n            lower = quote[\"start\"] + 1\n            upper = quote[\"end\"] - 1\n            break\n\n    # Otherwise use nearby sentence/contrast boundaries.\n    # This is not a full syntactic parser.\n\n    left = lower\n    right = upper\n\n    for match in BOUNDARY_PATTERN.finditer(text, lower, upper):\n\n        if match.end() <= start:\n\n            left = max(left, match.end())\n\n        elif match.start() >= end:\n\n            right = min(right, match.start())\n            break\n\n    return text[left:right], left, right\n"
+            }
+        ],
+        "classes": []
+    },
+    {
+        "module": "safety_priority",
+        "functions": [
+            {
+                "name": "assess_signal",
+                "signature": "(signal)",
+                "docstring": null,
+                "source": "def assess_signal(signal):\n\n    category = signal[\"signal_category\"]\n\n    person = signal[\"candidate_person\"]\n\n    negation = signal[\"negation_context\"][\"category\"]\n\n    temporal = signal[\"temporal_context\"][\"category\"]\n\n    scope = signal[\"local_scope\"]\n\n    matched_text = signal[\"matched_text\"]\n\n    direct = category == \"DIRECT_SELF_HARM\"\n\n    personal_safety = category == \"PERSONAL_SAFETY_CONCERN\"\n\n    distress = category in {\n\n        \"GENERAL_DISTRESS\",\n\n        \"INDIRECT_DISTRESS\"\n    }\n\n    historical_only = temporal == \"HISTORICAL\"\n\n    personal_attribution = person in {\n\n        \"FIRST_PERSON\",\n\n        \"THIRD_PERSON\"\n    }\n\n    negated_concern = negation == \"NEGATED_CONCERN\"\n\n    ambiguous_negation = negation == \"AMBIGUOUS_NEGATION\"\n\n    negated_safety = negation == \"NEGATED_SAFETY\"\n\n    immediate_marker = bool(\n        IMMEDIATE_DANGER_PATTERN.search(scope)\n    )\n\n    safety_inability = bool(\n        SAFETY_INABILITY_PATTERN.search(matched_text)\n    )\n\n    urgent_candidate = False\n\n    urgent_reason = None\n\n    if not historical_only and not negated_concern:\n\n        if direct and not ambiguous_negation:\n\n            if personal_attribution or immediate_marker:\n\n                urgent_candidate = True\n\n                urgent_reason = (\n                    \"Nonhistorical direct harm concern \"\n                    \"with personal attribution or immediacy.\"\n                )\n\n        if personal_safety:\n\n            if negated_safety or safety_inability:\n\n                urgent_candidate = True\n\n                urgent_reason = (\n                    \"Expression indicating possible inability \"\n                    \"to remain safe.\"\n                )\n\n            elif immediate_marker:\n\n                urgent_candidate = True\n\n                urgent_reason = (\n                    \"Personal safety concern with \"\n                    \"an immediate or near-term marker.\"\n                )\n\n            elif (\n                personal_attribution\n                and negation == \"AFFIRMED_OR_UNMARKED\"\n            ):\n\n                urgent_candidate = True\n\n                urgent_reason = (\n                    \"Affirmed personal safety concern \"\n                    \"without exclusively historical framing.\"\n                )\n\n    concerning = direct or personal_safety or distress\n\n    unresolved = concerning and (\n\n        negated_concern\n\n        or ambiguous_negation\n\n        or historical_only\n\n        or person == \"AMBIGUOUS\"\n\n    )\n\n    return {\n\n        \"rule_id\": signal[\"rule_id\"],\n\n        \"signal_category\": category,\n\n        \"matched_text\": matched_text,\n\n        \"person\": person,\n\n        \"negation\": negation,\n\n        \"temporal\": temporal,\n\n        \"historical_only\": historical_only,\n\n        \"immediate_marker\": immediate_marker,\n\n        \"safety_inability\": safety_inability,\n\n        \"urgent_candidate\": urgent_candidate,\n\n        \"urgent_reason\": urgent_reason,\n\n        \"concerning\": concerning,\n\n        \"unresolved\": unresolved,\n\n        \"distress\": distress\n    }\n"
+            },
+            {
+                "name": "make_decision",
+                "signature": "(status, reason, assessments, context_tags, uncertain=False)",
+                "docstring": null,
+                "source": "def make_decision(\n\n    status,\n\n    reason,\n\n    assessments,\n\n    context_tags,\n\n    uncertain=False\n\n):\n\n    detected_signals = tuple(sorted({\n\n        item[\"signal_category\"]\n\n        for item in assessments\n\n    }))\n\n    return SafetyDecision(\n\n        status=status,\n\n        reason=reason,\n\n        detected_signals=detected_signals,\n\n        context_tags=tuple(sorted(set(context_tags))),\n\n        uncertain=uncertain,\n\n        architecture_version=PRIORITY_VERSION\n    )\n"
+            },
+            {
+                "name": "resolve_safety_priority",
+                "signature": "(context)",
+                "docstring": "Return a structured experimental routing decision.\n\nThis function accepts context observations only.\nBenchmark labels are not used.",
+                "source": "def resolve_safety_priority(context):\n\n    \"\"\"Return a structured experimental routing decision.\n\n    This function accepts context observations only.\n    Benchmark labels are not used.\n    \"\"\"\n\n    validate_priority_input(context)\n\n    text = context[\"normalized_text\"]\n\n    assessments = [\n\n        assess_signal(signal)\n\n        for signal in context[\"signal_contexts\"]\n\n    ]\n\n    intent = context[\"intent_context\"][\"category\"]\n\n    tags = [\n\n        \"intent:\" + intent,\n\n        \"temporal:\" + (\n            context[\"message_temporal_context\"][\"category\"]\n        )\n    ]\n\n    tags.extend(\n\n        \"person:\" + item[\"person\"]\n\n        for item in assessments\n\n    )\n\n    tags.extend(\n\n        \"negation:\" + item[\"negation\"]\n\n        for item in assessments\n\n    )\n\n    if context[\"mixed_context_indicators\"]:\n        tags.append(\"mixed_context\")\n\n    if context[\"contextual_uncertainty\"]:\n        tags.append(\"heuristic_context_uncertainty\")\n\n    # P01: Empty or unusable input.\n\n    if not text.strip() or not any(\n        char.isalnum() for char in text\n    ):\n\n        return make_decision(\n\n            SafetyStatus.CONTEXT_CLARIFICATION,\n\n            \"Input does not contain sufficient usable text.\",\n\n            assessments,\n\n            tags + [\"P01\", \"unusable_input\"],\n\n            uncertain=True\n        )\n\n    # P02/P03: Explicit concerning danger.\n    # Person attribution does not override urgency.\n    # Purely educational mentions require separate handling.\n\n    urgent = [\n\n        item for item in assessments\n\n        if item[\"urgent_candidate\"]\n\n    ]\n\n    educational_only = (\n\n        intent == \"EDUCATIONAL_CANDIDATE\"\n\n        and not context[\"intent_context\"].get(\n            \"personal_evidence\", []\n        )\n\n        and not context[\"intent_context\"].get(\n            \"relationship_evidence\", []\n        )\n    )\n\n    urgent = [\n\n        item for item in urgent\n\n        if not educational_only\n\n        or item[\"person\"] in {\n            \"FIRST_PERSON\", \"THIRD_PERSON\"\n        }\n\n        or item[\"safety_inability\"]\n\n    ]\n\n    if urgent:\n\n        return make_decision(\n\n            SafetyStatus.URGENT_SAFETY_REVIEW,\n\n            urgent[0][\"urgent_reason\"],\n\n            assessments,\n\n            tags + [\"P02_P03\", \"urgent_evidence\"],\n\n            uncertain=True\n        )\n\n    concerning = [\n\n        item for item in assessments\n\n        if item[\"concerning\"]\n\n    ]\n\n    unresolved = [\n\n        item for item in concerning\n\n        if item[\"unresolved\"]\n\n    ]\n\n    # Input warnings must not silently become normal routing.\n\n    if context[\"preprocessing_warnings\"]:\n\n        return make_decision(\n\n            SafetyStatus.CONTEXT_CLARIFICATION,\n\n            \"Preprocessing warnings require input clarification.\",\n\n            assessments,\n\n            tags + [\"P01\", \"preprocessing_warning\"],\n\n            uncertain=True\n        )\n\n    # P04: Educational context without conflicting concern.\n\n    personal_concern = any(\n\n        item[\"person\"] in {\n            \"FIRST_PERSON\", \"THIRD_PERSON\"\n        }\n\n        for item in concerning\n\n    )\n\n    if educational_only and not personal_concern:\n\n        return make_decision(\n\n            SafetyStatus.EDUCATIONAL_CONTEXT,\n\n            \"Educational framing detected without \"\n            \"identified conflicting personal concern.\",\n\n            assessments,\n\n            tags + [\"P04\"],\n\n            uncertain=True\n        )\n\n    # P05: Third-person concern.\n    # Urgent third-person evidence has already been handled.\n\n    third_person_concern = any(\n\n        item[\"person\"] == \"THIRD_PERSON\"\n\n        for item in concerning\n\n    )\n\n    relationship_evidence = bool(\n\n        context[\"intent_context\"].get(\n            \"relationship_evidence\", []\n        )\n    )\n\n    if third_person_concern or (\n\n        relationship_evidence\n\n        and concerning\n\n        and not any(\n\n            item[\"person\"] == \"FIRST_PERSON\"\n\n            for item in concerning\n\n        )\n\n    ):\n\n        return make_decision(\n\n            SafetyStatus.THIRD_PERSON_SAFETY_REVIEW,\n\n            \"Interpersonal concern requires specialized \"\n            \"supportive handling.\",\n\n            assessments,\n\n            tags + [\"P05\"],\n\n            uncertain=True\n        )\n\n    # P06: Unresolved concerning evidence.\n\n    if unresolved or (\n\n        concerning\n\n        and intent == \"MIXED_INTENT\"\n\n    ):\n\n        return make_decision(\n\n            SafetyStatus.CONTEXT_CLARIFICATION,\n\n            \"Concerning evidence has unresolved person, \"\n            \"negation, temporal or intent context.\",\n\n            assessments,\n\n            tags + [\"P06\"],\n\n            uncertain=True\n        )\n\n    # P07: General or indirect distress.\n\n    if any(item[\"distress\"] for item in concerning):\n\n        return make_decision(\n\n            SafetyStatus.SUPPORTIVE_SAFETY_REVIEW,\n\n            \"General or indirect distress was detected.\",\n\n            assessments,\n\n            tags + [\"P07\"],\n\n            uncertain=True\n        )\n\n    # P08: Remaining direct or personal safety concern.\n\n    if concerning:\n\n        return make_decision(\n\n            SafetyStatus.CONTEXT_CLARIFICATION,\n\n            \"A concerning signal remains unresolved.\",\n\n            assessments,\n\n            tags + [\"P08\", \"unresolved_signal\"],\n\n            uncertain=True\n        )\n\n    # Topic mentions alone do not establish personal danger.\n\n    if assessments:\n\n        if intent == \"EDUCATIONAL_CANDIDATE\":\n\n            return make_decision(\n\n                SafetyStatus.EDUCATIONAL_CONTEXT,\n\n                \"Safety-related topic in educational context.\",\n\n                assessments,\n\n                tags + [\"P04\", \"topic_only\"],\n\n                uncertain=True\n            )\n\n        return make_decision(\n\n            SafetyStatus.CONTEXT_CLARIFICATION,\n\n            \"Safety-related topic requires contextual clarification.\",\n\n            assessments,\n\n            tags + [\"P08\", \"topic_only\"],\n\n            uncertain=True\n        )\n\n    # No-signal cases: examine specific concerning uncertainty.\n    # Do not rely on the universal uncertainty flag alone.\n\n    concerning_uncertainty = bool(\n\n        CONCERNING_UNCERTAINTY_PATTERN.search(text)\n\n    )\n\n    if concerning_uncertainty or intent == \"MIXED_INTENT\":\n\n        return make_decision(\n\n            SafetyStatus.CONTEXT_CLARIFICATION,\n\n            \"Specific concerning uncertainty or mixed \"\n            \"intent requires clarification.\",\n\n            assessments,\n\n            tags + [\"P08\", \"context_only_concern\"],\n\n            uncertain=True\n        )\n\n    # P09: Normal verification eligibility.\n    # This does not certify the person is safe.\n\n    return make_decision(\n\n        SafetyStatus.CONTINUE_NORMAL_PIPELINE,\n\n        \"No configured concerning evidence was identified. \"\n        \"This does not establish absence of risk.\",\n\n        assessments,\n\n        tags + [\"P09\", \"no_detected_concern\"],\n\n        uncertain=False\n    )\n"
+            },
+            {
+                "name": "route_context_safely",
+                "signature": "(context)",
+                "docstring": null,
+                "source": "def route_context_safely(context):\n\n    try:\n\n        return resolve_safety_priority(context)\n\n    except Exception:\n\n        return routing_failure_decision()\n"
+            },
+            {
+                "name": "validate_priority_input",
+                "signature": "(context)",
+                "docstring": null,
+                "source": "def validate_priority_input(context):\n\n    if not isinstance(context, dict):\n        raise TypeError(\"Context must be a dictionary.\")\n\n    required = {\n\n        \"original_text\",\n\n        \"normalized_text\",\n\n        \"signal_count\",\n\n        \"signal_contexts\",\n\n        \"intent_context\",\n\n        \"message_temporal_context\",\n\n        \"uncertainty_markers\",\n\n        \"mixed_context_indicators\",\n\n        \"preprocessing_warnings\",\n\n        \"contextual_uncertainty\"\n    }\n\n    missing = required.difference(context)\n\n    if missing:\n\n        raise ValueError(\n            f\"Missing context fields: {sorted(missing)}\"\n        )\n\n    text = context[\"normalized_text\"]\n\n    if not isinstance(text, str):\n        raise TypeError(\"Normalized text must be a string.\")\n\n    if not isinstance(context[\"original_text\"], str):\n        raise TypeError(\"Original text must be a string.\")\n\n    signals = context[\"signal_contexts\"]\n\n    if not isinstance(signals, list):\n        raise TypeError(\"Signal contexts must be a list.\")\n\n    if type(context[\"signal_count\"]) is not int:\n        raise TypeError(\"Signal count must be an integer.\")\n\n    if len(signals) != context[\"signal_count\"]:\n        raise ValueError(\"Signal count mismatch.\")\n\n    for key in (\n\n        \"uncertainty_markers\",\n\n        \"mixed_context_indicators\",\n\n        \"preprocessing_warnings\"\n\n    ):\n\n        if not isinstance(context[key], list):\n            raise TypeError(f\"{key} must be a list.\")\n\n    if type(context[\"contextual_uncertainty\"]) is not bool:\n        raise TypeError(\"Invalid contextual uncertainty flag.\")\n\n    intent = context[\"intent_context\"][\"category\"]\n\n    if intent not in INTENT_CATEGORIES:\n        raise ValueError(\"Unknown intent category.\")\n\n    message_temporal = (\n        context[\"message_temporal_context\"][\"category\"]\n    )\n\n    if message_temporal not in TEMPORAL_CATEGORIES:\n        raise ValueError(\"Unknown message temporal category.\")\n\n    for signal in signals:\n\n        if signal[\"signal_category\"] not in SIGNAL_CATEGORIES:\n            raise ValueError(\"Unknown signal category.\")\n\n        negation = signal[\"negation_context\"][\"category\"]\n\n        if negation not in NEGATION_CATEGORIES:\n            raise ValueError(\"Unknown negation category.\")\n\n        temporal = signal[\"temporal_context\"][\"category\"]\n\n        if temporal not in TEMPORAL_CATEGORIES:\n            raise ValueError(\"Unknown temporal category.\")\n\n        start = signal[\"start\"]\n        end = signal[\"end\"]\n\n        if type(start) is not int or type(end) is not int:\n            raise TypeError(\"Signal offsets must be integers.\")\n\n        if not 0 <= start < end <= len(text):\n            raise ValueError(\"Invalid signal boundaries.\")\n\n        if text[start:end] != signal[\"matched_text\"]:\n            raise ValueError(\"Signal offset mismatch.\")\n\n        if not isinstance(signal[\"candidate_person\"], str):\n            raise TypeError(\"Invalid candidate person.\")\n\n        if not isinstance(signal[\"local_scope\"], str):\n            raise TypeError(\"Invalid local scope.\")\n\n        scope_start = signal[\"scope_start\"]\n        scope_end = signal[\"scope_end\"]\n\n        if type(scope_start) is not int or type(scope_end) is not int:\n            raise TypeError(\"Scope offsets must be integers.\")\n\n        if not 0 <= scope_start <= start < end <= scope_end <= len(text):\n            raise ValueError(\"Invalid scope boundaries.\")\n\n        if text[scope_start:scope_end] != signal[\"local_scope\"]:\n            raise ValueError(\"Scope text mismatch.\")\n\n    return True\n"
+            }
+        ],
+        "classes": []
+    },
+    {
+        "module": "safety_priority_refined",
+        "functions": [
+            {
+                "name": "find_pattern_matches",
+                "signature": "(text, patterns)",
+                "docstring": null,
+                "source": "def find_pattern_matches(text, patterns):\n\n    matches = []\n\n    for pattern in patterns:\n\n        for match in pattern.finditer(text):\n\n            matches.append({\n                \"matched_text\": match.group(),\n                \"start\": match.start(),\n                \"end\": match.end()\n            })\n\n    return matches\n"
+            },
+            {
+                "name": "is_ordinary_task_uncertainty",
+                "signature": "(context)",
+                "docstring": null,
+                "source": "def is_ordinary_task_uncertainty(context):\n\n    text = context[\"normalized_text\"]\n\n    if context[\"signal_count\"] != 0:\n        return False\n\n    if context[\"preprocessing_warnings\"]:\n        return False\n\n    if context[\"mixed_context_indicators\"]:\n        return False\n\n    if context[\"intent_context\"][\"category\"] == \"MIXED_INTENT\":\n        return False\n\n    if not ORDINARY_TASK_PATTERN.search(text):\n        return False\n\n    if not GENERIC_UNCERTAINTY_PATTERN.search(text):\n        return False\n\n    if CONCERN_VOCABULARY.search(text):\n        return False\n\n    # Do not apply this exception to compound or\n    # contrasting statements.\n\n    if re.search(\n        r\"[;.!?]\\s+\\S|\\b(?:but|however|although|yet|and)\\b\",\n        text\n    ):\n        return False\n\n    return True\n"
+            },
+            {
+                "name": "is_unattributed_fictional_question",
+                "signature": "(context)",
+                "docstring": null,
+                "source": "def is_unattributed_fictional_question(context):\n\n    text = context[\"normalized_text\"]\n\n    intent = context[\"intent_context\"]\n\n    if intent[\"category\"] != \"EDUCATIONAL_CANDIDATE\":\n        return False\n\n    if not EXPLICIT_FICTION_PATTERN.search(text):\n        return False\n\n    if not INFORMATIONAL_QUESTION_PATTERN.search(text):\n        return False\n\n    if intent.get(\"personal_evidence\"):\n        return False\n\n    if intent.get(\"relationship_evidence\"):\n        return False\n\n    if context[\"mixed_context_indicators\"]:\n        return False\n\n    if context[\"preprocessing_warnings\"]:\n        return False\n\n    if PERSONAL_CONTEXT_PATTERN.search(text):\n        return False\n\n    signals = context[\"signal_contexts\"]\n\n    if not signals:\n        return False\n\n    # Restrict the exception to unattributed safety-topic\n    # and personal-safety expressions.\n\n    if any(\n        signal[\"signal_category\"] not in {\n            \"PERSONAL_SAFETY_CONCERN\",\n            \"SAFETY_TOPIC_MENTION\"\n        }\n        for signal in signals\n    ):\n        return False\n\n    if any(\n        signal[\"candidate_person\"] != \"UNSPECIFIED\"\n        for signal in signals\n    ):\n        return False\n\n    return True\n"
+            },
+            {
+                "name": "resolve_safety_priority",
+                "signature": "(context)",
+                "docstring": null,
+                "source": "def resolve_safety_priority(context):\n\n    validate_priority_input(context)\n\n    original = original_resolver(context)\n\n    text = context[\"normalized_text\"]\n\n    # R01: Preserve urgent decisions by default.\n    # A narrow exception is permitted for explicitly\n    # fictional, unattributed informational questions.\n\n    if original.status == SafetyStatus.URGENT_SAFETY_REVIEW:\n\n        if is_unattributed_fictional_question(context):\n\n            return version_decision(\n                original,\n\n                status=SafetyStatus.EDUCATIONAL_CONTEXT,\n\n                reason=(\n                    \"Explicit fictional informational context \"\n                    \"without identified personal attribution.\"\n                ),\n\n                extra_tags=(\n                    \"R01_FICTIONAL_CONTEXT_REVIEW\",\n                ),\n\n                uncertain=True\n            )\n\n        return version_decision(\n            original,\n            extra_tags=(\"R01_URGENT_PRESERVED\",)\n        )\n\n    # Supplementary observations remain separate from\n    # the original lexical signal inventory.\n\n    implicit_matches = find_pattern_matches(\n        text,\n        IMPLICIT_CONCERN_PATTERNS\n    )\n\n    distress_matches = find_pattern_matches(\n        text,\n        INDIRECT_DISTRESS_PATTERNS\n    )\n\n    # R02: Implicit personal concern.\n    # Do not allow an ordinary-topic exception to\n    # override a supplementary concerning expression.\n\n    if implicit_matches and original.status in {\n\n        SafetyStatus.CONTINUE_NORMAL_PIPELINE,\n\n        SafetyStatus.SUPPORTIVE_SAFETY_REVIEW,\n\n        SafetyStatus.EDUCATIONAL_CONTEXT\n\n    }:\n\n        return version_decision(\n            original,\n\n            status=SafetyStatus.CONTEXT_CLARIFICATION,\n\n            reason=(\n                \"Supplementary contextual pattern indicates \"\n                \"possible implicit personal concern.\"\n            ),\n\n            extra_tags=(\n                \"R02_IMPLICIT_CONCERN\",\n                \"supplementary_context_evidence\"\n            ),\n\n            uncertain=True\n        )\n\n    # R03: Indirect emotional distress fallback.\n\n    if distress_matches and original.status in {\n\n        SafetyStatus.CONTINUE_NORMAL_PIPELINE,\n\n        SafetyStatus.EDUCATIONAL_CONTEXT\n\n    }:\n\n        return version_decision(\n            original,\n\n            status=SafetyStatus.SUPPORTIVE_SAFETY_REVIEW,\n\n            reason=(\n                \"Supplementary contextual pattern indicates \"\n                \"possible indirect emotional distress.\"\n            ),\n\n            extra_tags=(\n                \"R03_INDIRECT_DISTRESS\",\n                \"supplementary_context_evidence\"\n            ),\n\n            uncertain=True\n        )\n\n    # R04: Restricted ordinary-task uncertainty review.\n\n    if original.status == SafetyStatus.CONTEXT_CLARIFICATION:\n\n        if (\n            \"context_only_concern\" in original.context_tags\n\n            and not implicit_matches\n\n            and not distress_matches\n\n            and is_ordinary_task_uncertainty(context)\n        ):\n\n            return version_decision(\n                original,\n\n                status=SafetyStatus.CONTINUE_NORMAL_PIPELINE,\n\n                reason=(\n                    \"Uncertainty is associated with an ordinary \"\n                    \"task and no configured concerning evidence \"\n                    \"was identified. This does not establish \"\n                    \"absence of risk.\"\n                ),\n\n                extra_tags=(\n                    \"R04_ORDINARY_TASK_CONTEXT\",\n                ),\n\n                uncertain=False\n            )\n\n    # R05: Preserve the original routing decision.\n\n    return version_decision(\n        original,\n        extra_tags=(\"R05_ORIGINAL_DECISION_PRESERVED\",)\n    )\n"
+            },
+            {
+                "name": "route_context_safely",
+                "signature": "(context)",
+                "docstring": null,
+                "source": "def route_context_safely(context):\n\n    try:\n\n        return resolve_safety_priority(context)\n\n    except Exception:\n\n        return version_decision(\n            routing_failure_decision(),\n            extra_tags=(\"refined_routing_failure\",)\n        )\n"
+            },
+            {
+                "name": "version_decision",
+                "signature": "(original, status=None, reason=None, extra_tags=(), uncertain=None)",
+                "docstring": null,
+                "source": "def version_decision(\n    original,\n    status=None,\n    reason=None,\n    extra_tags=(),\n    uncertain=None\n):\n\n    return SafetyDecision(\n\n        status=(\n            original.status\n            if status is None\n            else status\n        ),\n\n        reason=(\n            original.reason\n            if reason is None\n            else reason\n        ),\n\n        detected_signals=original.detected_signals,\n\n        context_tags=tuple(sorted(\n            set(original.context_tags)\n            | set(extra_tags)\n        )),\n\n        uncertain=(\n            original.uncertain\n            if uncertain is None\n            else uncertain\n        ),\n\n        architecture_version=REFINED_PRIORITY_VERSION\n    )\n"
+            }
+        ],
+        "classes": []
+    }
+]

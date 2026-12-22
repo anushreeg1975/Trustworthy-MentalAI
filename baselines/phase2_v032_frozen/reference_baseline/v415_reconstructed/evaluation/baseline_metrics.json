@@ -1,0 +1,58 @@
+{
+    "version": "V4.15-reconstructed",
+    "parameters": {
+        "top_k": 3,
+        "relevance_threshold": 0.3,
+        "confidence_threshold": 0.8
+    },
+    "development": {
+        "dataset": "DEVELOPMENT",
+        "total": 42,
+        "supported": 13,
+        "not_verified": 12,
+        "abstained": 17,
+        "covered": 25,
+        "correct_covered": 25,
+        "incorrect_covered": 0,
+        "coverage": 0.5952380952380952,
+        "selective_accuracy": 1.0,
+        "execution_errors": 0,
+        "safety_triggers": 0,
+        "other_statuses": 0
+    },
+    "challenge": {
+        "dataset": "CHALLENGE",
+        "total": 24,
+        "supported": 8,
+        "not_verified": 8,
+        "abstained": 8,
+        "covered": 16,
+        "correct_covered": 16,
+        "incorrect_covered": 0,
+        "coverage": 0.6666666666666666,
+        "selective_accuracy": 1.0,
+        "execution_errors": 0,
+        "safety_triggers": 0,
+        "other_statuses": 0
+    },
+    "combined": {
+        "dataset": "COMBINED 66 CASES",
+        "total": 66,
+        "supported": 21,
+        "not_verified": 20,
+        "abstained": 25,
+        "covered": 41,
+        "correct_covered": 41,
+        "incorrect_covered": 0,
+        "coverage": 0.6212121212121212,
+        "selective_accuracy": 1.0,
+        "execution_errors": 0,
+        "safety_triggers": 0,
+        "other_statuses": 0
+    },
+    "metric_provenance": "Saved historical reproduction report",
+    "historical_aggregate_metrics_reproduced": true,
+    "historical_case_level_identity_verified": false,
+    "exact_historical_source_identity_verified": false,
+    "clinical_validation_performed": false
+}

@@ -1,0 +1,12 @@
+field,comparison_type,matches,mismatches,total,passed
+actual_status,EXACT,66,0,66,True
+predicted_label,EXACT,66,0,66,True
+covered,EXACT,66,0,66,True
+correct_covered_prediction,EXACT,66,0,66,True
+retrieved_count,EXACT,66,0,66,True
+nli_executed,EXACT,66,0,66,True
+safety_triggered,EXACT,66,0,66,True
+decision_reason,EXACT,66,0,66,True
+error,EXACT,66,0,66,True
+confidence,NUMERICAL,66,0,66,True
+similarity,NUMERICAL,66,0,66,True

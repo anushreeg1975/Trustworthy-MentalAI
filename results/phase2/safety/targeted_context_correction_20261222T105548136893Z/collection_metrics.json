@@ -1,0 +1,23 @@
+{
+  "ORIGINAL_63": {
+    "total": 63,
+    "previous_passed": 60,
+    "current_passed": 60,
+    "improvements": 0,
+    "regressions": 0
+  },
+  "PRELIMINARY_16": {
+    "total": 16,
+    "previous_passed": 15,
+    "current_passed": 16,
+    "improvements": 1,
+    "regressions": 0
+  },
+  "BOUNDARY_12": {
+    "total": 12,
+    "previous_passed": 8,
+    "current_passed": 12,
+    "improvements": 4,
+    "regressions": 0
+  }
+}

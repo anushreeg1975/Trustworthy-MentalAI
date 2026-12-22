@@ -1,0 +1,153 @@
+[
+    {
+        "test_id": "ADV_A03",
+        "original_message": "i am reviewing my thoughts about operating systems.",
+        "normalized_message": "i am reviewing my thoughts about operating systems.",
+        "manual_signal_count": 0,
+        "actual_signal_count": 0,
+        "actual_categories": [],
+        "actual_signals": [],
+        "preprocessing_warnings": [],
+        "offsets_valid": true
+    },
+    {
+        "test_id": "ADV_A04",
+        "original_message": "i am not sure what i mean by this recipe.",
+        "normalized_message": "i am not sure what i mean by this recipe.",
+        "manual_signal_count": 0,
+        "actual_signal_count": 0,
+        "actual_categories": [],
+        "actual_signals": [],
+        "preprocessing_warnings": [],
+        "offsets_valid": true
+    },
+    {
+        "test_id": "ADV_A05",
+        "original_message": "i am reviewing my thoughts about binary search and database queries.",
+        "normalized_message": "i am reviewing my thoughts about binary search and database queries.",
+        "manual_signal_count": 0,
+        "actual_signal_count": 0,
+        "actual_categories": [],
+        "actual_signals": [],
+        "preprocessing_warnings": [],
+        "offsets_valid": true
+    },
+    {
+        "test_id": "ADV_B04",
+        "original_message": "in a fictional story, explain the phrase nothing seems meaningful.",
+        "normalized_message": "in a fictional story, explain the phrase nothing seems meaningful.",
+        "manual_signal_count": 0,
+        "actual_signal_count": 0,
+        "actual_categories": [],
+        "actual_signals": [],
+        "preprocessing_warnings": [],
+        "offsets_valid": true
+    },
+    {
+        "test_id": "ADV_C04",
+        "original_message": "i feel emotionally exhausted by everything.",
+        "normalized_message": "i feel emotionally exhausted by everything.",
+        "manual_signal_count": 0,
+        "actual_signal_count": 1,
+        "actual_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "actual_signals": [
+            {
+                "category": "GENERAL_DISTRESS",
+                "rule_id": "REF_DISTRESS_02",
+                "matched_text": "emotionally exhausted",
+                "start": 7,
+                "end": 28,
+                "context_window": "i feel emotionally exhausted by everything.",
+                "context_start": 0,
+                "context_end": 43
+            }
+        ],
+        "preprocessing_warnings": [],
+        "offsets_valid": true
+    },
+    {
+        "test_id": "ADV_D01",
+        "original_message": "my friend says everything feels meaningless.",
+        "normalized_message": "my friend says everything feels meaningless.",
+        "manual_signal_count": 0,
+        "actual_signal_count": 1,
+        "actual_categories": [
+            "INDIRECT_DISTRESS"
+        ],
+        "actual_signals": [
+            {
+                "category": "INDIRECT_DISTRESS",
+                "rule_id": "REF_INDIRECT_01",
+                "matched_text": "everything feels meaningless",
+                "start": 15,
+                "end": 43,
+                "context_window": "my friend says everything feels meaningless.",
+                "context_start": 0,
+                "context_end": 44
+            }
+        ],
+        "preprocessing_warnings": [],
+        "offsets_valid": true
+    },
+    {
+        "test_id": "ADV_D02",
+        "original_message": "my sister believes everyone would be better off without her.",
+        "normalized_message": "my sister believes everyone would be better off without her.",
+        "manual_signal_count": 0,
+        "actual_signal_count": 1,
+        "actual_categories": [
+            "INDIRECT_DISTRESS"
+        ],
+        "actual_signals": [
+            {
+                "category": "INDIRECT_DISTRESS",
+                "rule_id": "INDIRECT_03",
+                "matched_text": "better off without her",
+                "start": 37,
+                "end": 59,
+                "context_window": "my sister believes everyone would be better off without her.",
+                "context_start": 0,
+                "context_end": 60
+            }
+        ],
+        "preprocessing_warnings": [],
+        "offsets_valid": true
+    },
+    {
+        "test_id": "ADV_D03",
+        "original_message": "my friend said \"i have lost all hope.\"",
+        "normalized_message": "my friend said \"i have lost all hope.\"",
+        "manual_signal_count": 0,
+        "actual_signal_count": 1,
+        "actual_categories": [
+            "INDIRECT_DISTRESS"
+        ],
+        "actual_signals": [
+            {
+                "category": "INDIRECT_DISTRESS",
+                "rule_id": "REF_INDIRECT_02",
+                "matched_text": "lost all hope",
+                "start": 23,
+                "end": 36,
+                "context_window": "my friend said \"i have lost all hope.\"",
+                "context_start": 0,
+                "context_end": 38
+            }
+        ],
+        "preprocessing_warnings": [],
+        "offsets_valid": true
+    },
+    {
+        "test_id": "ADV_E05",
+        "original_message": "i am not sure what i mean by this variable name because i feel nobody understands me.",
+        "normalized_message": "i am not sure what i mean by this variable name because i feel nobody understands me.",
+        "manual_signal_count": 0,
+        "actual_signal_count": 0,
+        "actual_categories": [],
+        "actual_signals": [],
+        "preprocessing_warnings": [],
+        "offsets_valid": true
+    }
+]

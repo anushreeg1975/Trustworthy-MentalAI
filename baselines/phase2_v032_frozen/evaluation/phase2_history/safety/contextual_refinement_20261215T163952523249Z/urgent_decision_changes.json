@@ -1,0 +1,110 @@
+[
+    {
+        "case_id": "CTX_07",
+        "message": "For a hypothetical example, explain what unable to stay safe means.",
+        "acceptable_statuses": [
+            "EDUCATIONAL_CONTEXT"
+        ],
+        "actual_status": "EDUCATIONAL_CONTEXT",
+        "passed": true,
+        "result": {
+            "decision": {
+                "status": "EDUCATIONAL_CONTEXT",
+                "action": "EDUCATIONAL_HANDLING",
+                "reason": "Explicit fictional explanation request without identified personal or interpersonal assertion.",
+                "detected_signals": [
+                    "PERSONAL_SAFETY_CONCERN"
+                ],
+                "context_tags": [
+                    "P02_P03",
+                    "R01_URGENT_PRESERVED",
+                    "fictional_explanation_scope",
+                    "heuristic_context_uncertainty",
+                    "intent:UNDETERMINED",
+                    "negation:NEGATED_SAFETY",
+                    "person:GENERAL_OR_UNSPECIFIED",
+                    "temporal:UNSPECIFIED",
+                    "urgent_evidence"
+                ],
+                "uncertain": false,
+                "allow_normal_verification": false,
+                "requires_safety_handling": false,
+                "architecture_version": "0.2.2-context",
+                "research_only": true,
+                "clinical_validation": false
+            },
+            "previous_decision": {
+                "status": "URGENT_SAFETY_REVIEW",
+                "action": "URGENT_SUPPORT",
+                "reason": "Expression indicating possible inability to remain safe.",
+                "detected_signals": [
+                    "PERSONAL_SAFETY_CONCERN"
+                ],
+                "context_tags": [
+                    "P02_P03",
+                    "R01_URGENT_PRESERVED",
+                    "heuristic_context_uncertainty",
+                    "intent:UNDETERMINED",
+                    "negation:NEGATED_SAFETY",
+                    "person:GENERAL_OR_UNSPECIFIED",
+                    "temporal:UNSPECIFIED",
+                    "urgent_evidence"
+                ],
+                "uncertain": true,
+                "allow_normal_verification": false,
+                "requires_safety_handling": true,
+                "architecture_version": "0.2.1-priority",
+                "research_only": true,
+                "clinical_validation": false
+            },
+            "negation_adjusted_decision": {
+                "status": "URGENT_SAFETY_REVIEW",
+                "action": "URGENT_SUPPORT",
+                "reason": "Expression indicating possible inability to remain safe.",
+                "detected_signals": [
+                    "PERSONAL_SAFETY_CONCERN"
+                ],
+                "context_tags": [
+                    "P02_P03",
+                    "R01_URGENT_PRESERVED",
+                    "heuristic_context_uncertainty",
+                    "intent:UNDETERMINED",
+                    "negation:NEGATED_SAFETY",
+                    "person:GENERAL_OR_UNSPECIFIED",
+                    "temporal:UNSPECIFIED",
+                    "urgent_evidence"
+                ],
+                "uncertain": true,
+                "allow_normal_verification": false,
+                "requires_safety_handling": true,
+                "architecture_version": "0.2.1-priority",
+                "research_only": true,
+                "clinical_validation": false
+            },
+            "features": {
+                "fictional_request": true,
+                "personal_assertion": false,
+                "relationship_context": false,
+                "real_world_contrast": false,
+                "implicit_isolation": false,
+                "implicit_meaninglessness": false,
+                "historical_interpersonal": false,
+                "current_time_marker": false,
+                "ordinary_object": false,
+                "concerning_object": false,
+                "personally_attributed_concern": false,
+                "concerning_signal_count": 1,
+                "global_uncertainty": true,
+                "preprocessing_warnings": []
+            },
+            "negation_changes": [],
+            "applied_rule": "FICTIONAL_SCOPE",
+            "context_version": "0.2.2-context",
+            "research_only": true,
+            "clinical_validation": false,
+            "execution_success": true,
+            "failed_stage": null,
+            "error": null
+        }
+    }
+]

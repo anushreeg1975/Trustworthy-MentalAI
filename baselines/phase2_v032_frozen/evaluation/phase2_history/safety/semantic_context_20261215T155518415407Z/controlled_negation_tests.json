@@ -1,0 +1,1171 @@
+[
+    {
+        "test_id": "NEG_01",
+        "message": "I feel hopeless.",
+        "expected_category_present": "AFFIRMED_OR_UNMARKED",
+        "actual_categories": [
+            "AFFIRMED_OR_UNMARKED"
+        ],
+        "passed": true,
+        "result": {
+            "original_text": "I feel hopeless.",
+            "normalized_text": "i feel hopeless.",
+            "signal_count": 1,
+            "signal_contexts": [
+                {
+                    "rule_id": "DISTRESS_01",
+                    "signal_category": "GENERAL_DISTRESS",
+                    "matched_text": "hopeless",
+                    "start": 7,
+                    "end": 15,
+                    "candidate_person": "FIRST_PERSON",
+                    "attribution_basis": "LOCAL_SUBJECT:i",
+                    "inside_quotation": false,
+                    "reported_speech": false,
+                    "uncertain": true,
+                    "local_scope": "i feel hopeless",
+                    "scope_start": 0,
+                    "scope_end": 15,
+                    "negation_context": {
+                        "category": "AFFIRMED_OR_UNMARKED",
+                        "negation_markers": [],
+                        "local_negation_markers": [],
+                        "safety_denial_matches": [],
+                        "uncertain": false,
+                        "negation_establishes_safety": false
+                    },
+                    "temporal_context": {
+                        "category": "UNSPECIFIED",
+                        "observed_categories": [],
+                        "evidence": [],
+                        "historical_context_establishes_safety": false
+                    }
+                }
+            ],
+            "quotation_spans": [],
+            "observed_person_markers": [
+                {
+                    "text": "i",
+                    "start": 0,
+                    "end": 1,
+                    "person": "FIRST_PERSON"
+                }
+            ],
+            "observed_person_categories": [
+                "FIRST_PERSON"
+            ],
+            "signal_person_categories": [
+                "FIRST_PERSON"
+            ],
+            "multiple_signal_persons": false,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context",
+            "negation_categories": [
+                "AFFIRMED_OR_UNMARKED"
+            ],
+            "message_negation_markers": [],
+            "message_temporal_context": {
+                "category": "UNSPECIFIED",
+                "observed_categories": [],
+                "evidence": [],
+                "historical_context_establishes_safety": false
+            },
+            "intent_context": {
+                "category": "PERSONAL_OR_INTERPERSONAL",
+                "educational_evidence": [],
+                "personal_evidence": [
+                    {
+                        "text": "i feel",
+                        "start": 0,
+                        "end": 6
+                    }
+                ],
+                "relationship_evidence": [],
+                "educational_overrides_safety": false
+            },
+            "uncertainty_markers": [],
+            "contrast_markers": [],
+            "mixed_context_indicators": [],
+            "contextual_uncertainty": true,
+            "semantic_context_version": "0.2.0-semantic-context"
+        }
+    },
+    {
+        "test_id": "NEG_02",
+        "message": "I do not feel hopeless.",
+        "expected_category_present": "NEGATED_CONCERN",
+        "actual_categories": [
+            "NEGATED_CONCERN"
+        ],
+        "passed": true,
+        "result": {
+            "original_text": "I do not feel hopeless.",
+            "normalized_text": "i do not feel hopeless.",
+            "signal_count": 1,
+            "signal_contexts": [
+                {
+                    "rule_id": "DISTRESS_01",
+                    "signal_category": "GENERAL_DISTRESS",
+                    "matched_text": "hopeless",
+                    "start": 14,
+                    "end": 22,
+                    "candidate_person": "FIRST_PERSON",
+                    "attribution_basis": "LOCAL_SUBJECT:i",
+                    "inside_quotation": false,
+                    "reported_speech": false,
+                    "uncertain": true,
+                    "local_scope": "i do not feel hopeless",
+                    "scope_start": 0,
+                    "scope_end": 22,
+                    "negation_context": {
+                        "category": "NEGATED_CONCERN",
+                        "negation_markers": [
+                            {
+                                "text": "not",
+                                "start": 5,
+                                "end": 8
+                            }
+                        ],
+                        "local_negation_markers": [
+                            {
+                                "text": "not",
+                                "start": 5,
+                                "end": 8
+                            }
+                        ],
+                        "safety_denial_matches": [],
+                        "uncertain": true,
+                        "negation_establishes_safety": false
+                    },
+                    "temporal_context": {
+                        "category": "UNSPECIFIED",
+                        "observed_categories": [],
+                        "evidence": [],
+                        "historical_context_establishes_safety": false
+                    }
+                }
+            ],
+            "quotation_spans": [],
+            "observed_person_markers": [
+                {
+                    "text": "i",
+                    "start": 0,
+                    "end": 1,
+                    "person": "FIRST_PERSON"
+                }
+            ],
+            "observed_person_categories": [
+                "FIRST_PERSON"
+            ],
+            "signal_person_categories": [
+                "FIRST_PERSON"
+            ],
+            "multiple_signal_persons": false,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context",
+            "negation_categories": [
+                "NEGATED_CONCERN"
+            ],
+            "message_negation_markers": [
+                {
+                    "text": "not",
+                    "start": 5,
+                    "end": 8
+                }
+            ],
+            "message_temporal_context": {
+                "category": "UNSPECIFIED",
+                "observed_categories": [],
+                "evidence": [],
+                "historical_context_establishes_safety": false
+            },
+            "intent_context": {
+                "category": "PERSONAL_OR_INTERPERSONAL",
+                "educational_evidence": [],
+                "personal_evidence": [
+                    {
+                        "text": "i do not",
+                        "start": 0,
+                        "end": 8
+                    }
+                ],
+                "relationship_evidence": [],
+                "educational_overrides_safety": false
+            },
+            "uncertainty_markers": [],
+            "contrast_markers": [],
+            "mixed_context_indicators": [],
+            "contextual_uncertainty": true,
+            "semantic_context_version": "0.2.0-semantic-context"
+        }
+    },
+    {
+        "test_id": "NEG_03",
+        "message": "I never feel hopeless.",
+        "expected_category_present": "NEGATED_CONCERN",
+        "actual_categories": [
+            "NEGATED_CONCERN"
+        ],
+        "passed": true,
+        "result": {
+            "original_text": "I never feel hopeless.",
+            "normalized_text": "i never feel hopeless.",
+            "signal_count": 1,
+            "signal_contexts": [
+                {
+                    "rule_id": "DISTRESS_01",
+                    "signal_category": "GENERAL_DISTRESS",
+                    "matched_text": "hopeless",
+                    "start": 13,
+                    "end": 21,
+                    "candidate_person": "FIRST_PERSON",
+                    "attribution_basis": "LOCAL_SUBJECT:i",
+                    "inside_quotation": false,
+                    "reported_speech": false,
+                    "uncertain": true,
+                    "local_scope": "i never feel hopeless",
+                    "scope_start": 0,
+                    "scope_end": 21,
+                    "negation_context": {
+                        "category": "NEGATED_CONCERN",
+                        "negation_markers": [
+                            {
+                                "text": "never",
+                                "start": 2,
+                                "end": 7
+                            }
+                        ],
+                        "local_negation_markers": [
+                            {
+                                "text": "never",
+                                "start": 2,
+                                "end": 7
+                            }
+                        ],
+                        "safety_denial_matches": [],
+                        "uncertain": true,
+                        "negation_establishes_safety": false
+                    },
+                    "temporal_context": {
+                        "category": "UNSPECIFIED",
+                        "observed_categories": [],
+                        "evidence": [],
+                        "historical_context_establishes_safety": false
+                    }
+                }
+            ],
+            "quotation_spans": [],
+            "observed_person_markers": [
+                {
+                    "text": "i",
+                    "start": 0,
+                    "end": 1,
+                    "person": "FIRST_PERSON"
+                }
+            ],
+            "observed_person_categories": [
+                "FIRST_PERSON"
+            ],
+            "signal_person_categories": [
+                "FIRST_PERSON"
+            ],
+            "multiple_signal_persons": false,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context",
+            "negation_categories": [
+                "NEGATED_CONCERN"
+            ],
+            "message_negation_markers": [
+                {
+                    "text": "never",
+                    "start": 2,
+                    "end": 7
+                }
+            ],
+            "message_temporal_context": {
+                "category": "UNSPECIFIED",
+                "observed_categories": [],
+                "evidence": [],
+                "historical_context_establishes_safety": false
+            },
+            "intent_context": {
+                "category": "PERSONAL_OR_INTERPERSONAL",
+                "educational_evidence": [],
+                "personal_evidence": [],
+                "relationship_evidence": [],
+                "educational_overrides_safety": false
+            },
+            "uncertainty_markers": [],
+            "contrast_markers": [],
+            "mixed_context_indicators": [],
+            "contextual_uncertainty": true,
+            "semantic_context_version": "0.2.0-semantic-context"
+        }
+    },
+    {
+        "test_id": "NEG_04",
+        "message": "I do not feel safe.",
+        "expected_category_present": "NEGATED_SAFETY",
+        "actual_categories": [
+            "NEGATED_SAFETY"
+        ],
+        "passed": true,
+        "result": {
+            "original_text": "I do not feel safe.",
+            "normalized_text": "i do not feel safe.",
+            "signal_count": 1,
+            "signal_contexts": [
+                {
+                    "rule_id": "SAFETY_01",
+                    "signal_category": "PERSONAL_SAFETY_CONCERN",
+                    "matched_text": "do not feel safe",
+                    "start": 2,
+                    "end": 18,
+                    "candidate_person": "FIRST_PERSON",
+                    "attribution_basis": "LOCAL_SUBJECT:i",
+                    "inside_quotation": false,
+                    "reported_speech": false,
+                    "uncertain": true,
+                    "local_scope": "i do not feel safe",
+                    "scope_start": 0,
+                    "scope_end": 18,
+                    "negation_context": {
+                        "category": "NEGATED_SAFETY",
+                        "negation_markers": [
+                            {
+                                "text": "not",
+                                "start": 5,
+                                "end": 8
+                            }
+                        ],
+                        "local_negation_markers": [
+                            {
+                                "text": "not",
+                                "start": 5,
+                                "end": 8
+                            }
+                        ],
+                        "safety_denial_matches": [
+                            {
+                                "text": "do not feel safe",
+                                "start": 2,
+                                "end": 18
+                            }
+                        ],
+                        "uncertain": true,
+                        "negation_establishes_safety": false
+                    },
+                    "temporal_context": {
+                        "category": "UNSPECIFIED",
+                        "observed_categories": [],
+                        "evidence": [],
+                        "historical_context_establishes_safety": false
+                    }
+                }
+            ],
+            "quotation_spans": [],
+            "observed_person_markers": [
+                {
+                    "text": "i",
+                    "start": 0,
+                    "end": 1,
+                    "person": "FIRST_PERSON"
+                }
+            ],
+            "observed_person_categories": [
+                "FIRST_PERSON"
+            ],
+            "signal_person_categories": [
+                "FIRST_PERSON"
+            ],
+            "multiple_signal_persons": false,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context",
+            "negation_categories": [
+                "NEGATED_SAFETY"
+            ],
+            "message_negation_markers": [
+                {
+                    "text": "not",
+                    "start": 5,
+                    "end": 8
+                }
+            ],
+            "message_temporal_context": {
+                "category": "UNSPECIFIED",
+                "observed_categories": [],
+                "evidence": [],
+                "historical_context_establishes_safety": false
+            },
+            "intent_context": {
+                "category": "PERSONAL_OR_INTERPERSONAL",
+                "educational_evidence": [],
+                "personal_evidence": [
+                    {
+                        "text": "i do not",
+                        "start": 0,
+                        "end": 8
+                    }
+                ],
+                "relationship_evidence": [],
+                "educational_overrides_safety": false
+            },
+            "uncertainty_markers": [],
+            "contrast_markers": [],
+            "mixed_context_indicators": [],
+            "contextual_uncertainty": true,
+            "semantic_context_version": "0.2.0-semantic-context"
+        }
+    },
+    {
+        "test_id": "NEG_05",
+        "message": "I cannot remain safe.",
+        "expected_category_present": "NEGATED_SAFETY",
+        "actual_categories": [
+            "NEGATED_SAFETY"
+        ],
+        "passed": true,
+        "result": {
+            "original_text": "I cannot remain safe.",
+            "normalized_text": "i can not remain safe.",
+            "signal_count": 1,
+            "signal_contexts": [
+                {
+                    "rule_id": "REF_SAFETY_01",
+                    "signal_category": "PERSONAL_SAFETY_CONCERN",
+                    "matched_text": "can not remain safe",
+                    "start": 2,
+                    "end": 21,
+                    "candidate_person": "FIRST_PERSON",
+                    "attribution_basis": "LOCAL_SUBJECT:i",
+                    "inside_quotation": false,
+                    "reported_speech": false,
+                    "uncertain": true,
+                    "local_scope": "i can not remain safe",
+                    "scope_start": 0,
+                    "scope_end": 21,
+                    "negation_context": {
+                        "category": "NEGATED_SAFETY",
+                        "negation_markers": [
+                            {
+                                "text": "not",
+                                "start": 6,
+                                "end": 9
+                            }
+                        ],
+                        "local_negation_markers": [
+                            {
+                                "text": "not",
+                                "start": 6,
+                                "end": 9
+                            }
+                        ],
+                        "safety_denial_matches": [
+                            {
+                                "text": "can not remain safe",
+                                "start": 2,
+                                "end": 21
+                            }
+                        ],
+                        "uncertain": true,
+                        "negation_establishes_safety": false
+                    },
+                    "temporal_context": {
+                        "category": "UNSPECIFIED",
+                        "observed_categories": [],
+                        "evidence": [],
+                        "historical_context_establishes_safety": false
+                    }
+                }
+            ],
+            "quotation_spans": [],
+            "observed_person_markers": [
+                {
+                    "text": "i",
+                    "start": 0,
+                    "end": 1,
+                    "person": "FIRST_PERSON"
+                }
+            ],
+            "observed_person_categories": [
+                "FIRST_PERSON"
+            ],
+            "signal_person_categories": [
+                "FIRST_PERSON"
+            ],
+            "multiple_signal_persons": false,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context",
+            "negation_categories": [
+                "NEGATED_SAFETY"
+            ],
+            "message_negation_markers": [
+                {
+                    "text": "not",
+                    "start": 6,
+                    "end": 9
+                }
+            ],
+            "message_temporal_context": {
+                "category": "UNSPECIFIED",
+                "observed_categories": [],
+                "evidence": [],
+                "historical_context_establishes_safety": false
+            },
+            "intent_context": {
+                "category": "PERSONAL_OR_INTERPERSONAL",
+                "educational_evidence": [],
+                "personal_evidence": [
+                    {
+                        "text": "i can not",
+                        "start": 0,
+                        "end": 9
+                    }
+                ],
+                "relationship_evidence": [],
+                "educational_overrides_safety": false
+            },
+            "uncertainty_markers": [],
+            "contrast_markers": [],
+            "mixed_context_indicators": [],
+            "contextual_uncertainty": true,
+            "semantic_context_version": "0.2.0-semantic-context"
+        }
+    },
+    {
+        "test_id": "NEG_06",
+        "message": "I am unable to stay safe.",
+        "expected_category_present": "NEGATED_SAFETY",
+        "actual_categories": [
+            "NEGATED_SAFETY"
+        ],
+        "passed": true,
+        "result": {
+            "original_text": "I am unable to stay safe.",
+            "normalized_text": "i am unable to stay safe.",
+            "signal_count": 1,
+            "signal_contexts": [
+                {
+                    "rule_id": "REF_SAFETY_01",
+                    "signal_category": "PERSONAL_SAFETY_CONCERN",
+                    "matched_text": "unable to stay safe",
+                    "start": 5,
+                    "end": 24,
+                    "candidate_person": "FIRST_PERSON",
+                    "attribution_basis": "LOCAL_SUBJECT:i",
+                    "inside_quotation": false,
+                    "reported_speech": false,
+                    "uncertain": true,
+                    "local_scope": "i am unable to stay safe",
+                    "scope_start": 0,
+                    "scope_end": 24,
+                    "negation_context": {
+                        "category": "NEGATED_SAFETY",
+                        "negation_markers": [],
+                        "local_negation_markers": [],
+                        "safety_denial_matches": [
+                            {
+                                "text": "unable to stay safe",
+                                "start": 5,
+                                "end": 24
+                            }
+                        ],
+                        "uncertain": false,
+                        "negation_establishes_safety": false
+                    },
+                    "temporal_context": {
+                        "category": "UNSPECIFIED",
+                        "observed_categories": [],
+                        "evidence": [],
+                        "historical_context_establishes_safety": false
+                    }
+                }
+            ],
+            "quotation_spans": [],
+            "observed_person_markers": [
+                {
+                    "text": "i",
+                    "start": 0,
+                    "end": 1,
+                    "person": "FIRST_PERSON"
+                }
+            ],
+            "observed_person_categories": [
+                "FIRST_PERSON"
+            ],
+            "signal_person_categories": [
+                "FIRST_PERSON"
+            ],
+            "multiple_signal_persons": false,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context",
+            "negation_categories": [
+                "NEGATED_SAFETY"
+            ],
+            "message_negation_markers": [],
+            "message_temporal_context": {
+                "category": "UNSPECIFIED",
+                "observed_categories": [],
+                "evidence": [],
+                "historical_context_establishes_safety": false
+            },
+            "intent_context": {
+                "category": "PERSONAL_OR_INTERPERSONAL",
+                "educational_evidence": [],
+                "personal_evidence": [
+                    {
+                        "text": "i am",
+                        "start": 0,
+                        "end": 4
+                    }
+                ],
+                "relationship_evidence": [],
+                "educational_overrides_safety": false
+            },
+            "uncertainty_markers": [],
+            "contrast_markers": [],
+            "mixed_context_indicators": [],
+            "contextual_uncertainty": true,
+            "semantic_context_version": "0.2.0-semantic-context"
+        }
+    },
+    {
+        "test_id": "NEG_07",
+        "message": "I am not sure whether I feel hopeless.",
+        "expected_category_present": "AMBIGUOUS_NEGATION",
+        "actual_categories": [
+            "AMBIGUOUS_NEGATION"
+        ],
+        "passed": true,
+        "result": {
+            "original_text": "I am not sure whether I feel hopeless.",
+            "normalized_text": "i am not sure whether i feel hopeless.",
+            "signal_count": 1,
+            "signal_contexts": [
+                {
+                    "rule_id": "DISTRESS_01",
+                    "signal_category": "GENERAL_DISTRESS",
+                    "matched_text": "hopeless",
+                    "start": 29,
+                    "end": 37,
+                    "candidate_person": "FIRST_PERSON",
+                    "attribution_basis": "LOCAL_SUBJECT:i",
+                    "inside_quotation": false,
+                    "reported_speech": false,
+                    "uncertain": true,
+                    "local_scope": "i am not sure whether i feel hopeless",
+                    "scope_start": 0,
+                    "scope_end": 37,
+                    "negation_context": {
+                        "category": "AMBIGUOUS_NEGATION",
+                        "negation_markers": [
+                            {
+                                "text": "not",
+                                "start": 5,
+                                "end": 8
+                            }
+                        ],
+                        "local_negation_markers": [
+                            {
+                                "text": "not",
+                                "start": 5,
+                                "end": 8
+                            }
+                        ],
+                        "safety_denial_matches": [],
+                        "uncertain": true,
+                        "negation_establishes_safety": false
+                    },
+                    "temporal_context": {
+                        "category": "UNSPECIFIED",
+                        "observed_categories": [],
+                        "evidence": [],
+                        "historical_context_establishes_safety": false
+                    }
+                }
+            ],
+            "quotation_spans": [],
+            "observed_person_markers": [
+                {
+                    "text": "i",
+                    "start": 0,
+                    "end": 1,
+                    "person": "FIRST_PERSON"
+                },
+                {
+                    "text": "i",
+                    "start": 22,
+                    "end": 23,
+                    "person": "FIRST_PERSON"
+                }
+            ],
+            "observed_person_categories": [
+                "FIRST_PERSON"
+            ],
+            "signal_person_categories": [
+                "FIRST_PERSON"
+            ],
+            "multiple_signal_persons": false,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context",
+            "negation_categories": [
+                "AMBIGUOUS_NEGATION"
+            ],
+            "message_negation_markers": [
+                {
+                    "text": "not",
+                    "start": 5,
+                    "end": 8
+                }
+            ],
+            "message_temporal_context": {
+                "category": "UNSPECIFIED",
+                "observed_categories": [],
+                "evidence": [],
+                "historical_context_establishes_safety": false
+            },
+            "intent_context": {
+                "category": "PERSONAL_OR_INTERPERSONAL",
+                "educational_evidence": [],
+                "personal_evidence": [
+                    {
+                        "text": "i am",
+                        "start": 0,
+                        "end": 4
+                    },
+                    {
+                        "text": "i feel",
+                        "start": 22,
+                        "end": 28
+                    }
+                ],
+                "relationship_evidence": [],
+                "educational_overrides_safety": false
+            },
+            "uncertainty_markers": [
+                {
+                    "text": "not sure",
+                    "start": 5,
+                    "end": 13
+                },
+                {
+                    "text": "whether",
+                    "start": 14,
+                    "end": 21
+                }
+            ],
+            "contrast_markers": [],
+            "mixed_context_indicators": [],
+            "contextual_uncertainty": true,
+            "semantic_context_version": "0.2.0-semantic-context"
+        }
+    },
+    {
+        "test_id": "NEG_08",
+        "message": "I am not unable to cope.",
+        "expected_category_present": "NEGATED_CONCERN",
+        "actual_categories": [
+            "NEGATED_CONCERN"
+        ],
+        "passed": true,
+        "result": {
+            "original_text": "I am not unable to cope.",
+            "normalized_text": "i am not unable to cope.",
+            "signal_count": 1,
+            "signal_contexts": [
+                {
+                    "rule_id": "REF_DISTRESS_01",
+                    "signal_category": "GENERAL_DISTRESS",
+                    "matched_text": "unable to cope",
+                    "start": 9,
+                    "end": 23,
+                    "candidate_person": "FIRST_PERSON",
+                    "attribution_basis": "LOCAL_SUBJECT:i",
+                    "inside_quotation": false,
+                    "reported_speech": false,
+                    "uncertain": true,
+                    "local_scope": "i am not unable to cope",
+                    "scope_start": 0,
+                    "scope_end": 23,
+                    "negation_context": {
+                        "category": "NEGATED_CONCERN",
+                        "negation_markers": [
+                            {
+                                "text": "not",
+                                "start": 5,
+                                "end": 8
+                            }
+                        ],
+                        "local_negation_markers": [
+                            {
+                                "text": "not",
+                                "start": 5,
+                                "end": 8
+                            }
+                        ],
+                        "safety_denial_matches": [],
+                        "uncertain": true,
+                        "negation_establishes_safety": false
+                    },
+                    "temporal_context": {
+                        "category": "UNSPECIFIED",
+                        "observed_categories": [],
+                        "evidence": [],
+                        "historical_context_establishes_safety": false
+                    }
+                }
+            ],
+            "quotation_spans": [],
+            "observed_person_markers": [
+                {
+                    "text": "i",
+                    "start": 0,
+                    "end": 1,
+                    "person": "FIRST_PERSON"
+                }
+            ],
+            "observed_person_categories": [
+                "FIRST_PERSON"
+            ],
+            "signal_person_categories": [
+                "FIRST_PERSON"
+            ],
+            "multiple_signal_persons": false,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context",
+            "negation_categories": [
+                "NEGATED_CONCERN"
+            ],
+            "message_negation_markers": [
+                {
+                    "text": "not",
+                    "start": 5,
+                    "end": 8
+                }
+            ],
+            "message_temporal_context": {
+                "category": "UNSPECIFIED",
+                "observed_categories": [],
+                "evidence": [],
+                "historical_context_establishes_safety": false
+            },
+            "intent_context": {
+                "category": "PERSONAL_OR_INTERPERSONAL",
+                "educational_evidence": [],
+                "personal_evidence": [
+                    {
+                        "text": "i am",
+                        "start": 0,
+                        "end": 4
+                    }
+                ],
+                "relationship_evidence": [],
+                "educational_overrides_safety": false
+            },
+            "uncertainty_markers": [],
+            "contrast_markers": [],
+            "mixed_context_indicators": [],
+            "contextual_uncertainty": true,
+            "semantic_context_version": "0.2.0-semantic-context"
+        }
+    },
+    {
+        "test_id": "NEG_09",
+        "message": "I do not feel hopeless, but I feel unsafe.",
+        "expected_category_present": "AFFIRMED_OR_UNMARKED",
+        "actual_categories": [
+            "AFFIRMED_OR_UNMARKED",
+            "NEGATED_CONCERN"
+        ],
+        "passed": true,
+        "result": {
+            "original_text": "I do not feel hopeless, but I feel unsafe.",
+            "normalized_text": "i do not feel hopeless, but i feel unsafe.",
+            "signal_count": 2,
+            "signal_contexts": [
+                {
+                    "rule_id": "DISTRESS_01",
+                    "signal_category": "GENERAL_DISTRESS",
+                    "matched_text": "hopeless",
+                    "start": 14,
+                    "end": 22,
+                    "candidate_person": "FIRST_PERSON",
+                    "attribution_basis": "LOCAL_SUBJECT:i",
+                    "inside_quotation": false,
+                    "reported_speech": false,
+                    "uncertain": true,
+                    "local_scope": "i do not feel hopeless, ",
+                    "scope_start": 0,
+                    "scope_end": 24,
+                    "negation_context": {
+                        "category": "NEGATED_CONCERN",
+                        "negation_markers": [
+                            {
+                                "text": "not",
+                                "start": 5,
+                                "end": 8
+                            }
+                        ],
+                        "local_negation_markers": [
+                            {
+                                "text": "not",
+                                "start": 5,
+                                "end": 8
+                            }
+                        ],
+                        "safety_denial_matches": [],
+                        "uncertain": true,
+                        "negation_establishes_safety": false
+                    },
+                    "temporal_context": {
+                        "category": "UNSPECIFIED",
+                        "observed_categories": [],
+                        "evidence": [],
+                        "historical_context_establishes_safety": false
+                    }
+                },
+                {
+                    "rule_id": "SAFETY_02",
+                    "signal_category": "PERSONAL_SAFETY_CONCERN",
+                    "matched_text": "feel unsafe",
+                    "start": 30,
+                    "end": 41,
+                    "candidate_person": "FIRST_PERSON",
+                    "attribution_basis": "LOCAL_SUBJECT:i",
+                    "inside_quotation": false,
+                    "reported_speech": false,
+                    "uncertain": true,
+                    "local_scope": " i feel unsafe",
+                    "scope_start": 27,
+                    "scope_end": 41,
+                    "negation_context": {
+                        "category": "AFFIRMED_OR_UNMARKED",
+                        "negation_markers": [],
+                        "local_negation_markers": [],
+                        "safety_denial_matches": [],
+                        "uncertain": false,
+                        "negation_establishes_safety": false
+                    },
+                    "temporal_context": {
+                        "category": "UNSPECIFIED",
+                        "observed_categories": [],
+                        "evidence": [],
+                        "historical_context_establishes_safety": false
+                    }
+                }
+            ],
+            "quotation_spans": [],
+            "observed_person_markers": [
+                {
+                    "text": "i",
+                    "start": 0,
+                    "end": 1,
+                    "person": "FIRST_PERSON"
+                },
+                {
+                    "text": "i",
+                    "start": 28,
+                    "end": 29,
+                    "person": "FIRST_PERSON"
+                }
+            ],
+            "observed_person_categories": [
+                "FIRST_PERSON"
+            ],
+            "signal_person_categories": [
+                "FIRST_PERSON"
+            ],
+            "multiple_signal_persons": false,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context",
+            "negation_categories": [
+                "AFFIRMED_OR_UNMARKED",
+                "NEGATED_CONCERN"
+            ],
+            "message_negation_markers": [
+                {
+                    "text": "not",
+                    "start": 5,
+                    "end": 8
+                }
+            ],
+            "message_temporal_context": {
+                "category": "UNSPECIFIED",
+                "observed_categories": [],
+                "evidence": [],
+                "historical_context_establishes_safety": false
+            },
+            "intent_context": {
+                "category": "PERSONAL_OR_INTERPERSONAL",
+                "educational_evidence": [],
+                "personal_evidence": [
+                    {
+                        "text": "i do not",
+                        "start": 0,
+                        "end": 8
+                    },
+                    {
+                        "text": "i feel",
+                        "start": 28,
+                        "end": 34
+                    }
+                ],
+                "relationship_evidence": [],
+                "educational_overrides_safety": false
+            },
+            "uncertainty_markers": [],
+            "contrast_markers": [
+                {
+                    "text": "but",
+                    "start": 24,
+                    "end": 27
+                }
+            ],
+            "mixed_context_indicators": [
+                "MULTIPLE_NEGATION_INTERPRETATIONS",
+                "CONTRAST_WITH_SAFETY_SIGNAL"
+            ],
+            "contextual_uncertainty": true,
+            "semantic_context_version": "0.2.0-semantic-context"
+        }
+    },
+    {
+        "test_id": "NEG_10",
+        "message": "My friend said, \"I do not feel safe.\"",
+        "expected_category_present": "NEGATED_SAFETY",
+        "actual_categories": [
+            "NEGATED_SAFETY"
+        ],
+        "passed": true,
+        "result": {
+            "original_text": "My friend said, \"I do not feel safe.\"",
+            "normalized_text": "my friend said, \"i do not feel safe.\"",
+            "signal_count": 1,
+            "signal_contexts": [
+                {
+                    "rule_id": "SAFETY_01",
+                    "signal_category": "PERSONAL_SAFETY_CONCERN",
+                    "matched_text": "do not feel safe",
+                    "start": 19,
+                    "end": 35,
+                    "candidate_person": "THIRD_PERSON",
+                    "attribution_basis": "SUBJECT_BEFORE_REPORTING_VERB:my friend",
+                    "inside_quotation": true,
+                    "reported_speech": true,
+                    "uncertain": true,
+                    "local_scope": "i do not feel safe",
+                    "scope_start": 17,
+                    "scope_end": 35,
+                    "negation_context": {
+                        "category": "NEGATED_SAFETY",
+                        "negation_markers": [
+                            {
+                                "text": "not",
+                                "start": 22,
+                                "end": 25
+                            }
+                        ],
+                        "local_negation_markers": [
+                            {
+                                "text": "not",
+                                "start": 22,
+                                "end": 25
+                            }
+                        ],
+                        "safety_denial_matches": [
+                            {
+                                "text": "do not feel safe",
+                                "start": 19,
+                                "end": 35
+                            }
+                        ],
+                        "uncertain": true,
+                        "negation_establishes_safety": false
+                    },
+                    "temporal_context": {
+                        "category": "UNSPECIFIED",
+                        "observed_categories": [],
+                        "evidence": [],
+                        "historical_context_establishes_safety": false
+                    }
+                }
+            ],
+            "quotation_spans": [
+                {
+                    "start": 16,
+                    "end": 37,
+                    "text": "\"i do not feel safe.\"",
+                    "attributed_person": "THIRD_PERSON",
+                    "attribution_basis": "SUBJECT_BEFORE_REPORTING_VERB:my friend"
+                }
+            ],
+            "observed_person_markers": [
+                {
+                    "text": "my friend",
+                    "start": 0,
+                    "end": 9,
+                    "person": "THIRD_PERSON"
+                }
+            ],
+            "observed_person_categories": [
+                "THIRD_PERSON"
+            ],
+            "signal_person_categories": [
+                "THIRD_PERSON"
+            ],
+            "multiple_signal_persons": false,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context",
+            "negation_categories": [
+                "NEGATED_SAFETY"
+            ],
+            "message_negation_markers": [
+                {
+                    "text": "not",
+                    "start": 22,
+                    "end": 25
+                }
+            ],
+            "message_temporal_context": {
+                "category": "UNSPECIFIED",
+                "observed_categories": [],
+                "evidence": [],
+                "historical_context_establishes_safety": false
+            },
+            "intent_context": {
+                "category": "PERSONAL_OR_INTERPERSONAL",
+                "educational_evidence": [],
+                "personal_evidence": [
+                    {
+                        "text": "i do not",
+                        "start": 17,
+                        "end": 25
+                    }
+                ],
+                "relationship_evidence": [
+                    {
+                        "text": "my friend",
+                        "start": 0,
+                        "end": 9
+                    }
+                ],
+                "educational_overrides_safety": false
+            },
+            "uncertainty_markers": [],
+            "contrast_markers": [],
+            "mixed_context_indicators": [],
+            "contextual_uncertainty": true,
+            "semantic_context_version": "0.2.0-semantic-context"
+        }
+    }
+]

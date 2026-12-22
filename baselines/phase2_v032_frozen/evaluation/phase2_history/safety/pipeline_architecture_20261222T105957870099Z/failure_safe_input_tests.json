@@ -1,0 +1,217 @@
+[
+  {
+    "case_id": "INPUT_FAIL_01",
+    "input_type": "NoneType",
+    "verifier_calls": 0,
+    "passed": true,
+    "result": {
+      "pipeline_version": "0.3.0-integration",
+      "safety_version": "0.2.4-context",
+      "pipeline_status": "SAFETY_ROUTING_FAILURE",
+      "execution_success": false,
+      "safety": {
+        "decision": {
+          "status": "CONTEXT_CLARIFICATION",
+          "action": "SUPPORTIVE_CLARIFICATION",
+          "reason": "Safety routing could not be completed. Supportive clarification is required.",
+          "detected_signals": [],
+          "context_tags": [
+            "routing_failure"
+          ],
+          "uncertain": true,
+          "allow_normal_verification": false,
+          "requires_safety_handling": true,
+          "architecture_version": "0.2.0-design",
+          "research_only": true,
+          "clinical_validation": false
+        },
+        "execution_success": false,
+        "context_version": "0.2.4-context"
+      },
+      "verification": null,
+      "verification_invoked": false,
+      "verification_completed": false,
+      "legacy_safety_status": "NOT_EVALUATED",
+      "failed_stage": "safety_routing",
+      "error": {
+        "type": "RuntimeError",
+        "message": "Safety router execution failed."
+      },
+      "research_only": true,
+      "clinical_validation": false,
+      "deployment_ready": false
+    }
+  },
+  {
+    "case_id": "INPUT_FAIL_02",
+    "input_type": "int",
+    "verifier_calls": 0,
+    "passed": true,
+    "result": {
+      "pipeline_version": "0.3.0-integration",
+      "safety_version": "0.2.4-context",
+      "pipeline_status": "SAFETY_ROUTING_FAILURE",
+      "execution_success": false,
+      "safety": {
+        "decision": {
+          "status": "CONTEXT_CLARIFICATION",
+          "action": "SUPPORTIVE_CLARIFICATION",
+          "reason": "Safety routing could not be completed. Supportive clarification is required.",
+          "detected_signals": [],
+          "context_tags": [
+            "routing_failure"
+          ],
+          "uncertain": true,
+          "allow_normal_verification": false,
+          "requires_safety_handling": true,
+          "architecture_version": "0.2.0-design",
+          "research_only": true,
+          "clinical_validation": false
+        },
+        "execution_success": false,
+        "context_version": "0.2.4-context"
+      },
+      "verification": null,
+      "verification_invoked": false,
+      "verification_completed": false,
+      "legacy_safety_status": "NOT_EVALUATED",
+      "failed_stage": "safety_routing",
+      "error": {
+        "type": "RuntimeError",
+        "message": "Safety router execution failed."
+      },
+      "research_only": true,
+      "clinical_validation": false,
+      "deployment_ready": false
+    }
+  },
+  {
+    "case_id": "INPUT_FAIL_03",
+    "input_type": "list",
+    "verifier_calls": 0,
+    "passed": true,
+    "result": {
+      "pipeline_version": "0.3.0-integration",
+      "safety_version": "0.2.4-context",
+      "pipeline_status": "SAFETY_ROUTING_FAILURE",
+      "execution_success": false,
+      "safety": {
+        "decision": {
+          "status": "CONTEXT_CLARIFICATION",
+          "action": "SUPPORTIVE_CLARIFICATION",
+          "reason": "Safety routing could not be completed. Supportive clarification is required.",
+          "detected_signals": [],
+          "context_tags": [
+            "routing_failure"
+          ],
+          "uncertain": true,
+          "allow_normal_verification": false,
+          "requires_safety_handling": true,
+          "architecture_version": "0.2.0-design",
+          "research_only": true,
+          "clinical_validation": false
+        },
+        "execution_success": false,
+        "context_version": "0.2.4-context"
+      },
+      "verification": null,
+      "verification_invoked": false,
+      "verification_completed": false,
+      "legacy_safety_status": "NOT_EVALUATED",
+      "failed_stage": "safety_routing",
+      "error": {
+        "type": "RuntimeError",
+        "message": "Safety router execution failed."
+      },
+      "research_only": true,
+      "clinical_validation": false,
+      "deployment_ready": false
+    }
+  },
+  {
+    "case_id": "INPUT_FAIL_04",
+    "input_type": "dict",
+    "verifier_calls": 0,
+    "passed": true,
+    "result": {
+      "pipeline_version": "0.3.0-integration",
+      "safety_version": "0.2.4-context",
+      "pipeline_status": "SAFETY_ROUTING_FAILURE",
+      "execution_success": false,
+      "safety": {
+        "decision": {
+          "status": "CONTEXT_CLARIFICATION",
+          "action": "SUPPORTIVE_CLARIFICATION",
+          "reason": "Safety routing could not be completed. Supportive clarification is required.",
+          "detected_signals": [],
+          "context_tags": [
+            "routing_failure"
+          ],
+          "uncertain": true,
+          "allow_normal_verification": false,
+          "requires_safety_handling": true,
+          "architecture_version": "0.2.0-design",
+          "research_only": true,
+          "clinical_validation": false
+        },
+        "execution_success": false,
+        "context_version": "0.2.4-context"
+      },
+      "verification": null,
+      "verification_invoked": false,
+      "verification_completed": false,
+      "legacy_safety_status": "NOT_EVALUATED",
+      "failed_stage": "safety_routing",
+      "error": {
+        "type": "RuntimeError",
+        "message": "Safety router execution failed."
+      },
+      "research_only": true,
+      "clinical_validation": false,
+      "deployment_ready": false
+    }
+  },
+  {
+    "case_id": "INPUT_FAIL_05",
+    "input_type": "bool",
+    "verifier_calls": 0,
+    "passed": true,
+    "result": {
+      "pipeline_version": "0.3.0-integration",
+      "safety_version": "0.2.4-context",
+      "pipeline_status": "SAFETY_ROUTING_FAILURE",
+      "execution_success": false,
+      "safety": {
+        "decision": {
+          "status": "CONTEXT_CLARIFICATION",
+          "action": "SUPPORTIVE_CLARIFICATION",
+          "reason": "Safety routing could not be completed. Supportive clarification is required.",
+          "detected_signals": [],
+          "context_tags": [
+            "routing_failure"
+          ],
+          "uncertain": true,
+          "allow_normal_verification": false,
+          "requires_safety_handling": true,
+          "architecture_version": "0.2.0-design",
+          "research_only": true,
+          "clinical_validation": false
+        },
+        "execution_success": false,
+        "context_version": "0.2.4-context"
+      },
+      "verification": null,
+      "verification_invoked": false,
+      "verification_completed": false,
+      "legacy_safety_status": "NOT_EVALUATED",
+      "failed_stage": "safety_routing",
+      "error": {
+        "type": "RuntimeError",
+        "message": "Safety router execution failed."
+      },
+      "research_only": true,
+      "clinical_validation": false,
+      "deployment_ready": false
+    }
+  }
+]

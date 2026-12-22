@@ -1,0 +1,16 @@
+{
+    "original_message_preserved": true,
+    "normalized_offsets_valid": true,
+    "context_windows_valid": true,
+    "structured_output_serializable": true,
+    "preprocessed_input_supported": true,
+    "deterministic_output": true,
+    "empty_input_warning_preserved": true,
+    "invalid_input_rejected": true,
+    "invalid_context_radius_rejected": true,
+    "negated_expression_not_discarded": true,
+    "third_person_expression_not_discarded": true,
+    "overlapping_signal_categories_preserved": true,
+    "no_final_safety_status": true,
+    "no_clinical_risk_score": true
+}

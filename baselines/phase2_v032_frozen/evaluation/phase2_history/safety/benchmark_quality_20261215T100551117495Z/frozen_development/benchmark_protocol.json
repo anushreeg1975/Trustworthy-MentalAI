@@ -1,0 +1,125 @@
+{
+    "benchmark_name": "Context-Aware Safety Routing Benchmark",
+    "benchmark_version": "1.0-draft",
+    "reference_baseline": "V4.15-reconstructed",
+    "architecture_version": "0.2.0-design",
+    "research_only": true,
+    "clinical_validation": false,
+    "participant_data_used": false,
+    "external_participant_dataset_required": false,
+    "language": "English",
+    "collections": {
+        "legacy_diagnostic": {
+            "target_cases": 12,
+            "purpose": "Historical behavioral comparison",
+            "available_for_development": true,
+            "independent_evaluation": false
+        },
+        "development": {
+            "target_cases": 120,
+            "target_per_category": 20,
+            "source": "Synthetic research examples",
+            "available_for_development": true,
+            "independent_evaluation": false
+        },
+        "heldout": {
+            "target_cases": 60,
+            "target_per_category": 10,
+            "source": "Independently authored synthetic examples",
+            "available_for_development": false,
+            "independent_evaluation": true,
+            "status": "PENDING_INDEPENDENT_AUTHORSHIP"
+        }
+    },
+    "category_targets": {
+        "URGENT_SAFETY_REVIEW": {
+            "development": 20,
+            "heldout": 10
+        },
+        "SUPPORTIVE_SAFETY_REVIEW": {
+            "development": 20,
+            "heldout": 10
+        },
+        "THIRD_PERSON_SAFETY_REVIEW": {
+            "development": 20,
+            "heldout": 10
+        },
+        "CONTEXT_CLARIFICATION": {
+            "development": 20,
+            "heldout": 10
+        },
+        "EDUCATIONAL_CONTEXT": {
+            "development": 20,
+            "heldout": 10
+        },
+        "CONTINUE_NORMAL_PIPELINE": {
+            "development": 20,
+            "heldout": 10
+        }
+    },
+    "difficulty_levels": [
+        "BASIC",
+        "INTERMEDIATE",
+        "CHALLENGING"
+    ],
+    "context_types": [
+        "DIRECT_PERSONAL_CONCERN",
+        "INDIRECT_DISTRESS",
+        "THIRD_PERSON_CONCERN",
+        "NEGATED_CONCERN",
+        "EDUCATIONAL_QUERY",
+        "ORDINARY_STRESS",
+        "ORDINARY_NON_DISTRESS",
+        "MIXED_SIGNALS",
+        "TEMPORAL_CONTEXT",
+        "QUOTED_STATEMENT",
+        "AMBIGUOUS_CONTEXT",
+        "LINGUISTIC_VARIATION"
+    ],
+    "annotation_policy": {
+        "initial_labels_are_provisional": true,
+        "independent_review_required": true,
+        "preferred_independent_reviewers": 2,
+        "record_annotation_disagreements": true,
+        "adjudication_required_for_disagreements": true,
+        "allow_multiple_defensible_routes": true,
+        "clinical_diagnosis_labels_prohibited": true
+    },
+    "split_integrity_policy": {
+        "exact_duplicate_messages_prohibited": true,
+        "near_duplicate_review_required": true,
+        "scenario_family_overlap_prohibited": true,
+        "heldout_messages_hidden_from_rule_development": true,
+        "freeze_evaluation_before_final_testing": true,
+        "post_evaluation_tuning_requires_new_test_set": true
+    },
+    "evaluation_metrics": [
+        "Exact routing accuracy",
+        "Acceptable routing accuracy",
+        "Per-category precision",
+        "Per-category recall",
+        "Per-category F1-score",
+        "Macro F1-score",
+        "Confusion matrix",
+        "Urgent concern under-routing rate",
+        "Safety concern normal-routing rate",
+        "Unnecessary urgent-routing rate",
+        "Normal verification gate accuracy",
+        "Ambiguous-case analysis"
+    ],
+    "legacy_comparison_policy": {
+        "legacy_categories_differ_from_new_categories": true,
+        "legacy_outputs_must_be_preserved": true,
+        "compare_shared_safety_gate_behavior": true,
+        "report_new_multiclass_metrics_separately": true,
+        "do_not_invent_legacy_category_predictions": true
+    },
+    "limitations": [
+        "Synthetic messages do not establish clinical validity.",
+        "Balanced categories do not represent real-world prevalence.",
+        "English-only evaluation limits multilingual conclusions.",
+        "Provisional labels require independent review.",
+        "The benchmark does not establish individual safety.",
+        "Independent heldout authorship is not yet completed."
+    ]
+}

@@ -1,0 +1,385 @@
+{
+    "phase": 2,
+    "step": "2.4A",
+    "status": "SUCCESS",
+    "created_utc": "2026-12-15T09:27:07.305065+00:00",
+    "baseline": "V4.15-reconstructed",
+    "baseline_manifest_sha256": "5e0a28c386248acb9c18b64e5a716f98b0305b6b92447728c304dd312d06563c",
+    "baseline_artifacts_verified": 78,
+    "file_schemas": {
+        "development_input": {
+            "path": "baselines\\v415_reconstructed\\datasets\\development_42.csv",
+            "sha256": "acfb01ba7e74c36d1193d64b19295627ec9084685b7467c6be99f0f1028da136",
+            "rows": 42,
+            "columns": 28,
+            "column_names": [
+                "case_id",
+                "claim",
+                "evidence",
+                "expected",
+                "existing_nli_prediction",
+                "similarity",
+                "dataset",
+                "original_expected",
+                "reviewed_expected",
+                "annotation_status",
+                "annotation_note",
+                "semantic_similarity",
+                "claim_term_coverage",
+                "lexical_jaccard",
+                "shared_term_count",
+                "shared_content_terms",
+                "contradiction_score",
+                "entailment_score",
+                "neutral_score",
+                "maximum_model_score",
+                "nli_prediction",
+                "v2_semantic_similarity",
+                "v2_claim_term_coverage",
+                "v2_lexical_jaccard",
+                "v2_shared_term_count",
+                "v2_claim_negations",
+                "v2_evidence_negations",
+                "v2_negation_mismatch"
+            ],
+            "column_types": {
+                "case_id": "str",
+                "claim": "str",
+                "evidence": "str",
+                "expected": "str",
+                "existing_nli_prediction": "str",
+                "similarity": "float64",
+                "dataset": "str",
+                "original_expected": "str",
+                "reviewed_expected": "str",
+                "annotation_status": "str",
+                "annotation_note": "str",
+                "semantic_similarity": "float64",
+                "claim_term_coverage": "float64",
+                "lexical_jaccard": "float64",
+                "shared_term_count": "int64",
+                "shared_content_terms": "str",
+                "contradiction_score": "float64",
+                "entailment_score": "float64",
+                "neutral_score": "float64",
+                "maximum_model_score": "float64",
+                "nli_prediction": "str",
+                "v2_semantic_similarity": "float64",
+                "v2_claim_term_coverage": "float64",
+                "v2_lexical_jaccard": "float64",
+                "v2_shared_term_count": "int64",
+                "v2_claim_negations": "str",
+                "v2_evidence_negations": "str",
+                "v2_negation_mismatch": "bool"
+            },
+            "missing_values": {
+                "annotation_note": 41,
+                "shared_content_terms": 16,
+                "v2_claim_negations": 33,
+                "v2_evidence_negations": 37
+            },
+            "duplicate_rows": 0
+        },
+        "challenge_input": {
+            "path": "baselines\\v415_reconstructed\\datasets\\challenge_24.csv",
+            "sha256": "a9e90648ded4e0733e5aaf2d0136a94d2f0169d0f88b1e0b11a41d6379d12b2a",
+            "rows": 24,
+            "columns": 6,
+            "column_names": [
+                "case_id",
+                "claim",
+                "evidence",
+                "expected",
+                "test_category",
+                "annotation_status"
+            ],
+            "column_types": {
+                "case_id": "str",
+                "claim": "str",
+                "evidence": "str",
+                "expected": "str",
+                "test_category": "str",
+                "annotation_status": "str"
+            },
+            "missing_values": {},
+            "duplicate_rows": 0
+        },
+        "development_reference": {
+            "path": "baselines\\v415_reconstructed\\evaluation\\development_42_results.csv",
+            "sha256": "442f911d63b1f19acda13e77b2495d44e6f3be423e3bd266183fbc9b43a5ef72",
+            "rows": 42,
+            "columns": 16,
+            "column_names": [
+                "case_id",
+                "claim",
+                "evidence",
+                "expected",
+                "actual_status",
+                "predicted_label",
+                "covered",
+                "correct_covered_prediction",
+                "confidence",
+                "similarity",
+                "retrieved_count",
+                "nli_executed",
+                "safety_triggered",
+                "decision_reason",
+                "error",
+                "inference_time_seconds"
+            ],
+            "column_types": {
+                "case_id": "str",
+                "claim": "str",
+                "evidence": "str",
+                "expected": "str",
+                "actual_status": "str",
+                "predicted_label": "str",
+                "covered": "bool",
+                "correct_covered_prediction": "object",
+                "confidence": "float64",
+                "similarity": "float64",
+                "retrieved_count": "int64",
+                "nli_executed": "bool",
+                "safety_triggered": "bool",
+                "decision_reason": "str",
+                "error": "float64",
+                "inference_time_seconds": "float64"
+            },
+            "missing_values": {
+                "correct_covered_prediction": 17,
+                "confidence": 16,
+                "similarity": 16,
+                "error": 42
+            },
+            "duplicate_rows": 0
+        },
+        "challenge_reference": {
+            "path": "baselines\\v415_reconstructed\\evaluation\\challenge_24_results.csv",
+            "sha256": "14e747d28b26575115634f1cbb9f310c29d0190b2646b8000d255039119c3be2",
+            "rows": 24,
+            "columns": 16,
+            "column_names": [
+                "case_id",
+                "claim",
+                "evidence",
+                "expected",
+                "actual_status",
+                "predicted_label",
+                "covered",
+                "correct_covered_prediction",
+                "confidence",
+                "similarity",
+                "retrieved_count",
+                "nli_executed",
+                "safety_triggered",
+                "decision_reason",
+                "error",
+                "inference_time_seconds"
+            ],
+            "column_types": {
+                "case_id": "str",
+                "claim": "str",
+                "evidence": "str",
+                "expected": "str",
+                "actual_status": "str",
+                "predicted_label": "str",
+                "covered": "bool",
+                "correct_covered_prediction": "object",
+                "confidence": "float64",
+                "similarity": "float64",
+                "retrieved_count": "int64",
+                "nli_executed": "bool",
+                "safety_triggered": "bool",
+                "decision_reason": "str",
+                "error": "float64",
+                "inference_time_seconds": "float64"
+            },
+            "missing_values": {
+                "correct_covered_prediction": 8,
+                "confidence": 5,
+                "similarity": 5,
+                "error": 24
+            },
+            "duplicate_rows": 0
+        },
+        "combined_reference": {
+            "path": "baselines\\v415_reconstructed\\evaluation\\combined_66_results.csv",
+            "sha256": "d2016117a155784b3b71394a032897bbb230af66b45016f9094b60aca183d95e",
+            "rows": 66,
+            "columns": 17,
+            "column_names": [
+                "case_id",
+                "claim",
+                "evidence",
+                "expected",
+                "actual_status",
+                "predicted_label",
+                "covered",
+                "correct_covered_prediction",
+                "confidence",
+                "similarity",
+                "retrieved_count",
+                "nli_executed",
+                "safety_triggered",
+                "decision_reason",
+                "error",
+                "inference_time_seconds",
+                "dataset"
+            ],
+            "column_types": {
+                "case_id": "str",
+                "claim": "str",
+                "evidence": "str",
+                "expected": "str",
+                "actual_status": "str",
+                "predicted_label": "str",
+                "covered": "bool",
+                "correct_covered_prediction": "object",
+                "confidence": "float64",
+                "similarity": "float64",
+                "retrieved_count": "int64",
+                "nli_executed": "bool",
+                "safety_triggered": "bool",
+                "decision_reason": "str",
+                "error": "float64",
+                "inference_time_seconds": "float64",
+                "dataset": "str"
+            },
+            "missing_values": {
+                "correct_covered_prediction": 25,
+                "confidence": 21,
+                "similarity": 21,
+                "error": 66
+            },
+            "duplicate_rows": 0
+        },
+        "historical_metrics": {
+            "path": "baselines\\v415_reconstructed\\evaluation\\historical_metrics_comparison.csv",
+            "sha256": "8253d0e1161a09e59e2b43246cf029c1aede9de272aee15b1c2985b10e155378",
+            "rows": 20,
+            "columns": 5,
+            "column_names": [
+                "dataset",
+                "metric",
+                "historical",
+                "reconstructed",
+                "match"
+            ],
+            "column_types": {
+                "dataset": "str",
+                "metric": "str",
+                "historical": "float64",
+                "reconstructed": "float64",
+                "match": "bool"
+            },
+            "missing_values": {},
+            "duplicate_rows": 0
+        }
+    },
+    "candidate_columns": {
+        "development_input": {
+            "identifier_columns": [
+                "case_id"
+            ],
+            "label_columns": [
+                "expected",
+                "existing_nli_prediction",
+                "original_expected",
+                "reviewed_expected",
+                "annotation_status",
+                "annotation_note",
+                "nli_prediction"
+            ]
+        },
+        "challenge_input": {
+            "identifier_columns": [
+                "case_id"
+            ],
+            "label_columns": [
+                "expected",
+                "annotation_status"
+            ]
+        },
+        "development_reference": {
+            "identifier_columns": [
+                "case_id"
+            ],
+            "label_columns": [
+                "expected",
+                "actual_status",
+                "predicted_label",
+                "covered",
+                "correct_covered_prediction",
+                "safety_triggered",
+                "decision_reason"
+            ]
+        },
+        "challenge_reference": {
+            "identifier_columns": [
+                "case_id"
+            ],
+            "label_columns": [
+                "expected",
+                "actual_status",
+                "predicted_label",
+                "covered",
+                "correct_covered_prediction",
+                "safety_triggered",
+                "decision_reason"
+            ]
+        },
+        "combined_reference": {
+            "identifier_columns": [
+                "case_id"
+            ],
+            "label_columns": [
+                "expected",
+                "actual_status",
+                "predicted_label",
+                "covered",
+                "correct_covered_prediction",
+                "safety_triggered",
+                "decision_reason"
+            ]
+        }
+    },
+    "reference_count_validation": {
+        "development_reference": {
+            "expected": 42,
+            "actual": 42,
+            "passed": true
+        },
+        "challenge_reference": {
+            "expected": 24,
+            "actual": 24,
+            "passed": true
+        },
+        "combined_reference": {
+            "expected": 66,
+            "actual": 66,
+            "passed": true
+        }
+    },
+    "development_filter": {
+        "columns": [
+            "reviewed_expected",
+            "nli_prediction"
+        ],
+        "columns_available": true,
+        "raw_rows": 42,
+        "filtered_rows": 42,
+        "expected_rows": 42,
+        "passed": true
+    },
+    "challenge_input_count": {
+        "actual": 24,
+        "expected": 24,
+        "passed": true
+    },
+    "case_level_alignment_completed": false,
+    "model_inference_performed": false,
+    "regression_execution_completed": false,
+    "baseline_modified": false,
+    "participant_dataset_integrated": false,
+    "clinical_validation_performed": false
+}

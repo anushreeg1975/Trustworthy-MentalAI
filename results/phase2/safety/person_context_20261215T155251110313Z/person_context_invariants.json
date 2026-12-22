@@ -1,0 +1,17 @@
+{
+    "original_message_preserved": true,
+    "normalized_text_preserved": true,
+    "all_signals_retained": true,
+    "quotation_detected": true,
+    "quotation_speaker_attributed": true,
+    "quoted_first_person_not_assigned_to_user": true,
+    "unattributed_quote_remains_ambiguous": true,
+    "multiple_persons_preserved": true,
+    "deterministic_output": true,
+    "structured_output_serializable": true,
+    "precomputed_signal_input_supported": true,
+    "invalid_input_rejected": true,
+    "no_signal_not_certified_safe": true,
+    "no_final_safety_status": true,
+    "no_clinical_risk_score": true
+}

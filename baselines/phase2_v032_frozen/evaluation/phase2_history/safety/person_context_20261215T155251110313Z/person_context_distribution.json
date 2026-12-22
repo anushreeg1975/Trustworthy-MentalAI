@@ -1,0 +1,16 @@
+{
+    "signal_level": {
+        "FIRST_PERSON": 60,
+        "GENERAL_OR_UNSPECIFIED": 23,
+        "THIRD_PERSON": 13,
+        "AMBIGUOUS": 5,
+        "SECOND_PERSON": 1
+    },
+    "message_level": {
+        "FIRST_PERSON": 48,
+        "GENERAL_OR_UNSPECIFIED": 20,
+        "THIRD_PERSON": 12,
+        "AMBIGUOUS": 5,
+        "SECOND_PERSON": 1
+    }
+}

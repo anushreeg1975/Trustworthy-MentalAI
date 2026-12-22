@@ -1,0 +1,21 @@
+{
+    "uncertainty": {
+        "True": 63
+    },
+    "person": {
+        "FIRST_PERSON": 31,
+        "THIRD_PERSON": 7,
+        "GENERAL_OR_UNSPECIFIED": 11
+    },
+    "intent": {
+        "PERSONAL_OR_INTERPERSONAL": 45,
+        "EDUCATIONAL_CANDIDATE": 7,
+        "UNDETERMINED": 7,
+        "MIXED_INTENT": 4
+    },
+    "negation": {
+        "AFFIRMED_OR_UNMARKED": 29,
+        "NEGATED_SAFETY": 13,
+        "NEGATED_CONCERN": 7
+    }
+}

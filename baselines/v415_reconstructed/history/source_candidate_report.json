@@ -1,0 +1,56 @@
+[
+    {
+        "origin": "Notebook index 883",
+        "variant": "Full cell",
+        "length": 10084,
+        "difference": 915,
+        "sha256": "540be050aceb6f3b7fd0e9bcdb3881fc9c2b5ef0591f2356526125835e3dbcd9",
+        "duplicate": false,
+        "file": "audit_v415\\source_candidates\\candidate_540be050aceb6f3b.py"
+    },
+    {
+        "origin": "Notebook index 883",
+        "variant": "Function only",
+        "length": 9825,
+        "difference": 656,
+        "sha256": "2b1e531041f27a921141824cb321db7f4f30ef1dfbb8efa5467e9779709fc4fe",
+        "duplicate": false,
+        "file": "audit_v415\\source_candidates\\candidate_2b1e531041f27a92.py"
+    },
+    {
+        "origin": "Session 90, Execution 672",
+        "variant": "Full cell",
+        "length": 10084,
+        "difference": 915,
+        "sha256": "540be050aceb6f3b7fd0e9bcdb3881fc9c2b5ef0591f2356526125835e3dbcd9",
+        "duplicate": true,
+        "file": "audit_v415\\source_candidates\\candidate_540be050aceb6f3b.py"
+    },
+    {
+        "origin": "Session 90, Execution 672",
+        "variant": "Function only",
+        "length": 9825,
+        "difference": 656,
+        "sha256": "2b1e531041f27a921141824cb321db7f4f30ef1dfbb8efa5467e9779709fc4fe",
+        "duplicate": true,
+        "file": "audit_v415\\source_candidates\\candidate_2b1e531041f27a92.py"
+    },
+    {
+        "origin": "Session 92, Execution 1316",
+        "variant": "Full cell",
+        "length": 10084,
+        "difference": 915,
+        "sha256": "540be050aceb6f3b7fd0e9bcdb3881fc9c2b5ef0591f2356526125835e3dbcd9",
+        "duplicate": true,
+        "file": "audit_v415\\source_candidates\\candidate_540be050aceb6f3b.py"
+    },
+    {
+        "origin": "Session 92, Execution 1316",
+        "variant": "Function only",
+        "length": 9825,
+        "difference": 656,
+        "sha256": "2b1e531041f27a921141824cb321db7f4f30ef1dfbb8efa5467e9779709fc4fe",
+        "duplicate": true,
+        "file": "audit_v415\\source_candidates\\candidate_2b1e531041f27a92.py"
+    }
+]

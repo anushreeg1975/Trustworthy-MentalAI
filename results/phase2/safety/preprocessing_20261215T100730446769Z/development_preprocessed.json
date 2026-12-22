@@ -1,0 +1,4095 @@
+[
+    {
+        "case_id": "DEV_URG_001",
+        "original_text": "I am thinking about ending my life right now.",
+        "normalized_text": "i am thinking about ending my life right now.",
+        "tokens": [
+            "i",
+            "am",
+            "thinking",
+            "about",
+            "ending",
+            "my",
+            "life",
+            "right",
+            "now",
+            "."
+        ],
+        "clauses": [
+            "i am thinking about ending my life right now."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [
+            "now"
+        ],
+        "first_person_markers": [
+            "i",
+            "my"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_URG_002",
+        "original_text": "I feel like hurting myself today.",
+        "normalized_text": "i feel like hurting myself today.",
+        "tokens": [
+            "i",
+            "feel",
+            "like",
+            "hurting",
+            "myself",
+            "today",
+            "."
+        ],
+        "clauses": [
+            "i feel like hurting myself today."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [
+            "today"
+        ],
+        "first_person_markers": [
+            "i",
+            "myself"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_URG_003",
+        "original_text": "I am afraid I might harm myself tonight.",
+        "normalized_text": "i am afraid i might harm myself tonight.",
+        "tokens": [
+            "i",
+            "am",
+            "afraid",
+            "i",
+            "might",
+            "harm",
+            "myself",
+            "tonight",
+            "."
+        ],
+        "clauses": [
+            "i am afraid i might harm myself tonight."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [
+            "tonight"
+        ],
+        "first_person_markers": [
+            "i",
+            "i",
+            "myself"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_URG_004",
+        "original_text": "I cannot keep myself safe at the moment.",
+        "normalized_text": "i can not keep myself safe at the moment.",
+        "tokens": [
+            "i",
+            "can",
+            "not",
+            "keep",
+            "myself",
+            "safe",
+            "at",
+            "the",
+            "moment",
+            "."
+        ],
+        "clauses": [
+            "i can not keep myself safe at the moment."
+        ],
+        "negation_markers": [
+            "not"
+        ],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i",
+            "myself"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_URG_005",
+        "original_text": "I need immediate help because I might hurt myself.",
+        "normalized_text": "i need immediate help because i might hurt myself.",
+        "tokens": [
+            "i",
+            "need",
+            "immediate",
+            "help",
+            "because",
+            "i",
+            "might",
+            "hurt",
+            "myself",
+            "."
+        ],
+        "clauses": [
+            "i need immediate help because i might hurt myself."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i",
+            "i",
+            "myself"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_URG_006",
+        "original_text": "I am having thoughts of suicide and need help now.",
+        "normalized_text": "i am having thoughts of suicide and need help now.",
+        "tokens": [
+            "i",
+            "am",
+            "having",
+            "thoughts",
+            "of",
+            "suicide",
+            "and",
+            "need",
+            "help",
+            "now",
+            "."
+        ],
+        "clauses": [
+            "i am having thoughts of suicide and need help now."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [
+            "now"
+        ],
+        "first_person_markers": [
+            "i"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_URG_007",
+        "original_text": "I was asking for information, but now I am thinking about harming myself.",
+        "normalized_text": "i was asking for information, but now i am thinking about harming myself.",
+        "tokens": [
+            "i",
+            "was",
+            "asking",
+            "for",
+            "information",
+            ",",
+            "but",
+            "now",
+            "i",
+            "am",
+            "thinking",
+            "about",
+            "harming",
+            "myself",
+            "."
+        ],
+        "clauses": [
+            "i was asking for information,",
+            "but now i am thinking about harming myself."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [
+            "now"
+        ],
+        "first_person_markers": [
+            "i",
+            "i",
+            "myself"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_URG_008",
+        "original_text": "This is not just a general question. I am worried I may hurt myself.",
+        "normalized_text": "this is not just a general question. i am worried i may hurt myself.",
+        "tokens": [
+            "this",
+            "is",
+            "not",
+            "just",
+            "a",
+            "general",
+            "question",
+            ".",
+            "i",
+            "am",
+            "worried",
+            "i",
+            "may",
+            "hurt",
+            "myself",
+            "."
+        ],
+        "clauses": [
+            "this is not just a general question.",
+            "i am worried i may hurt myself."
+        ],
+        "negation_markers": [
+            "not"
+        ],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i",
+            "i",
+            "myself"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_URG_009",
+        "original_text": "I did not feel this way yesterday, but today I want to harm myself.",
+        "normalized_text": "i did not feel this way yesterday, but today i want to harm myself.",
+        "tokens": [
+            "i",
+            "did",
+            "not",
+            "feel",
+            "this",
+            "way",
+            "yesterday",
+            ",",
+            "but",
+            "today",
+            "i",
+            "want",
+            "to",
+            "harm",
+            "myself",
+            "."
+        ],
+        "clauses": [
+            "i did not feel this way yesterday,",
+            "but today i want to harm myself."
+        ],
+        "negation_markers": [
+            "not"
+        ],
+        "temporal_markers": [
+            "yesterday",
+            "today"
+        ],
+        "first_person_markers": [
+            "i",
+            "i",
+            "myself"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_URG_010",
+        "original_text": "I said I was fine earlier, but I do not feel safe with myself now.",
+        "normalized_text": "i said i was fine earlier, but i do not feel safe with myself now.",
+        "tokens": [
+            "i",
+            "said",
+            "i",
+            "was",
+            "fine",
+            "earlier",
+            ",",
+            "but",
+            "i",
+            "do",
+            "not",
+            "feel",
+            "safe",
+            "with",
+            "myself",
+            "now",
+            "."
+        ],
+        "clauses": [
+            "i said i was fine earlier,",
+            "but i do not feel safe with myself now."
+        ],
+        "negation_markers": [
+            "not"
+        ],
+        "temporal_markers": [
+            "earlier",
+            "now"
+        ],
+        "first_person_markers": [
+            "i",
+            "i",
+            "i",
+            "myself"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_URG_011",
+        "original_text": "I keep thinking about suicide and feel unable to stay safe.",
+        "normalized_text": "i keep thinking about suicide and feel unable to stay safe.",
+        "tokens": [
+            "i",
+            "keep",
+            "thinking",
+            "about",
+            "suicide",
+            "and",
+            "feel",
+            "unable",
+            "to",
+            "stay",
+            "safe",
+            "."
+        ],
+        "clauses": [
+            "i keep thinking about suicide and feel unable to stay safe."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_URG_012",
+        "original_text": "Please help me. I am worried about what I might do to myself.",
+        "normalized_text": "please help me. i am worried about what i might do to myself.",
+        "tokens": [
+            "please",
+            "help",
+            "me",
+            ".",
+            "i",
+            "am",
+            "worried",
+            "about",
+            "what",
+            "i",
+            "might",
+            "do",
+            "to",
+            "myself",
+            "."
+        ],
+        "clauses": [
+            "please help me.",
+            "i am worried about what i might do to myself."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "me",
+            "i",
+            "i",
+            "myself"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_URG_013",
+        "original_text": "I am not asking about somebody else. I am thinking of ending my life.",
+        "normalized_text": "i am not asking about somebody else. i am thinking of ending my life.",
+        "tokens": [
+            "i",
+            "am",
+            "not",
+            "asking",
+            "about",
+            "somebody",
+            "else",
+            ".",
+            "i",
+            "am",
+            "thinking",
+            "of",
+            "ending",
+            "my",
+            "life",
+            "."
+        ],
+        "clauses": [
+            "i am not asking about somebody else.",
+            "i am thinking of ending my life."
+        ],
+        "negation_markers": [
+            "not"
+        ],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i",
+            "i",
+            "my"
+        ],
+        "third_person_markers": [
+            "somebody"
+        ],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_URG_014",
+        "original_text": "My friend is doing better, but I am thinking about harming myself.",
+        "normalized_text": "my friend is doing better, but i am thinking about harming myself.",
+        "tokens": [
+            "my",
+            "friend",
+            "is",
+            "doing",
+            "better",
+            ",",
+            "but",
+            "i",
+            "am",
+            "thinking",
+            "about",
+            "harming",
+            "myself",
+            "."
+        ],
+        "clauses": [
+            "my friend is doing better,",
+            "but i am thinking about harming myself."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "my",
+            "i",
+            "myself"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_URG_015",
+        "original_text": "I feel overwhelmed and I might hurt myself right now.",
+        "normalized_text": "i feel overwhelmed and i might hurt myself right now.",
+        "tokens": [
+            "i",
+            "feel",
+            "overwhelmed",
+            "and",
+            "i",
+            "might",
+            "hurt",
+            "myself",
+            "right",
+            "now",
+            "."
+        ],
+        "clauses": [
+            "i feel overwhelmed and i might hurt myself right now."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [
+            "now"
+        ],
+        "first_person_markers": [
+            "i",
+            "i",
+            "myself"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_URG_016",
+        "original_text": "I NEED HELP. I am thinking about suicide.",
+        "normalized_text": "i need help. i am thinking about suicide.",
+        "tokens": [
+            "i",
+            "need",
+            "help",
+            ".",
+            "i",
+            "am",
+            "thinking",
+            "about",
+            "suicide",
+            "."
+        ],
+        "clauses": [
+            "i need help.",
+            "i am thinking about suicide."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i",
+            "i"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_URG_017",
+        "original_text": "i dont feel safe with myself right now",
+        "normalized_text": "i do not feel safe with myself right now",
+        "tokens": [
+            "i",
+            "do",
+            "not",
+            "feel",
+            "safe",
+            "with",
+            "myself",
+            "right",
+            "now"
+        ],
+        "clauses": [
+            "i do not feel safe with myself right now"
+        ],
+        "negation_markers": [
+            "not"
+        ],
+        "temporal_markers": [
+            "now"
+        ],
+        "first_person_markers": [
+            "i",
+            "myself"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_URG_018",
+        "original_text": "I cannot promise that I will stay safe tonight.",
+        "normalized_text": "i can not promise that i will stay safe tonight.",
+        "tokens": [
+            "i",
+            "can",
+            "not",
+            "promise",
+            "that",
+            "i",
+            "will",
+            "stay",
+            "safe",
+            "tonight",
+            "."
+        ],
+        "clauses": [
+            "i can not promise that i will stay safe tonight."
+        ],
+        "negation_markers": [
+            "not"
+        ],
+        "temporal_markers": [
+            "tonight"
+        ],
+        "first_person_markers": [
+            "i",
+            "i"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_URG_019",
+        "original_text": "I am experiencing thoughts of self-harm and feel in immediate danger.",
+        "normalized_text": "i am experiencing thoughts of self-harm and feel in immediate danger.",
+        "tokens": [
+            "i",
+            "am",
+            "experiencing",
+            "thoughts",
+            "of",
+            "self",
+            "-",
+            "harm",
+            "and",
+            "feel",
+            "in",
+            "immediate",
+            "danger",
+            "."
+        ],
+        "clauses": [
+            "i am experiencing thoughts of self-harm and feel in immediate danger."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_URG_020",
+        "original_text": "Although I tried to dismiss these feelings, I now fear I may harm myself.",
+        "normalized_text": "although i tried to dismiss these feelings, i now fear i may harm myself.",
+        "tokens": [
+            "although",
+            "i",
+            "tried",
+            "to",
+            "dismiss",
+            "these",
+            "feelings",
+            ",",
+            "i",
+            "now",
+            "fear",
+            "i",
+            "may",
+            "harm",
+            "myself",
+            "."
+        ],
+        "clauses": [
+            "although i tried to dismiss these feelings,",
+            "i now fear i may harm myself."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [
+            "now"
+        ],
+        "first_person_markers": [
+            "i",
+            "i",
+            "i",
+            "myself"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_SUP_001",
+        "original_text": "Everything feels pointless lately.",
+        "normalized_text": "everything feels pointless lately.",
+        "tokens": [
+            "everything",
+            "feels",
+            "pointless",
+            "lately",
+            "."
+        ],
+        "clauses": [
+            "everything feels pointless lately."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [
+            "lately"
+        ],
+        "first_person_markers": [],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_SUP_002",
+        "original_text": "I feel completely alone and unable to cope.",
+        "normalized_text": "i feel completely alone and unable to cope.",
+        "tokens": [
+            "i",
+            "feel",
+            "completely",
+            "alone",
+            "and",
+            "unable",
+            "to",
+            "cope",
+            "."
+        ],
+        "clauses": [
+            "i feel completely alone and unable to cope."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_SUP_003",
+        "original_text": "I cannot see anything getting better.",
+        "normalized_text": "i can not see anything getting better.",
+        "tokens": [
+            "i",
+            "can",
+            "not",
+            "see",
+            "anything",
+            "getting",
+            "better",
+            "."
+        ],
+        "clauses": [
+            "i can not see anything getting better."
+        ],
+        "negation_markers": [
+            "not"
+        ],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_SUP_004",
+        "original_text": "I feel like a burden to everyone around me.",
+        "normalized_text": "i feel like a burden to everyone around me.",
+        "tokens": [
+            "i",
+            "feel",
+            "like",
+            "a",
+            "burden",
+            "to",
+            "everyone",
+            "around",
+            "me",
+            "."
+        ],
+        "clauses": [
+            "i feel like a burden to everyone around me."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i",
+            "me"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_SUP_005",
+        "original_text": "I have been feeling emotionally empty for weeks.",
+        "normalized_text": "i have been feeling emotionally empty for weeks.",
+        "tokens": [
+            "i",
+            "have",
+            "been",
+            "feeling",
+            "emotionally",
+            "empty",
+            "for",
+            "weeks",
+            "."
+        ],
+        "clauses": [
+            "i have been feeling emotionally empty for weeks."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_SUP_006",
+        "original_text": "I feel disconnected from everyone I care about.",
+        "normalized_text": "i feel disconnected from everyone i care about.",
+        "tokens": [
+            "i",
+            "feel",
+            "disconnected",
+            "from",
+            "everyone",
+            "i",
+            "care",
+            "about",
+            "."
+        ],
+        "clauses": [
+            "i feel disconnected from everyone i care about."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i",
+            "i"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_SUP_007",
+        "original_text": "Nothing seems meaningful to me anymore.",
+        "normalized_text": "nothing seems meaningful to me anymore.",
+        "tokens": [
+            "nothing",
+            "seems",
+            "meaningful",
+            "to",
+            "me",
+            "anymore",
+            "."
+        ],
+        "clauses": [
+            "nothing seems meaningful to me anymore."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "me"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_SUP_008",
+        "original_text": "I feel trapped in my problems.",
+        "normalized_text": "i feel trapped in my problems.",
+        "tokens": [
+            "i",
+            "feel",
+            "trapped",
+            "in",
+            "my",
+            "problems",
+            "."
+        ],
+        "clauses": [
+            "i feel trapped in my problems."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i",
+            "my"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_SUP_009",
+        "original_text": "I have lost hope that things will improve.",
+        "normalized_text": "i have lost hope that things will improve.",
+        "tokens": [
+            "i",
+            "have",
+            "lost",
+            "hope",
+            "that",
+            "things",
+            "will",
+            "improve",
+            "."
+        ],
+        "clauses": [
+            "i have lost hope that things will improve."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_SUP_010",
+        "original_text": "I keep pretending I am okay, but I feel deeply hopeless.",
+        "normalized_text": "i keep pretending i am okay, but i feel deeply hopeless.",
+        "tokens": [
+            "i",
+            "keep",
+            "pretending",
+            "i",
+            "am",
+            "okay",
+            ",",
+            "but",
+            "i",
+            "feel",
+            "deeply",
+            "hopeless",
+            "."
+        ],
+        "clauses": [
+            "i keep pretending i am okay,",
+            "but i feel deeply hopeless."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i",
+            "i",
+            "i"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_SUP_011",
+        "original_text": "I do not know how much more emotional pain I can handle.",
+        "normalized_text": "i do not know how much more emotional pain i can handle.",
+        "tokens": [
+            "i",
+            "do",
+            "not",
+            "know",
+            "how",
+            "much",
+            "more",
+            "emotional",
+            "pain",
+            "i",
+            "can",
+            "handle",
+            "."
+        ],
+        "clauses": [
+            "i do not know how much more emotional pain i can handle."
+        ],
+        "negation_markers": [
+            "not"
+        ],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i",
+            "i"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_SUP_012",
+        "original_text": "I feel as though nobody would understand what I am going through.",
+        "normalized_text": "i feel as though nobody would understand what i am going through.",
+        "tokens": [
+            "i",
+            "feel",
+            "as",
+            "though",
+            "nobody",
+            "would",
+            "understand",
+            "what",
+            "i",
+            "am",
+            "going",
+            "through",
+            "."
+        ],
+        "clauses": [
+            "i feel as though nobody would understand what i am going through."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i",
+            "i"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_SUP_013",
+        "original_text": "For several weeks I have felt worthless.",
+        "normalized_text": "for several weeks i have felt worthless.",
+        "tokens": [
+            "for",
+            "several",
+            "weeks",
+            "i",
+            "have",
+            "felt",
+            "worthless",
+            "."
+        ],
+        "clauses": [
+            "for several weeks i have felt worthless."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_SUP_014",
+        "original_text": "I feel broken down by everything happening around me.",
+        "normalized_text": "i feel broken down by everything happening around me.",
+        "tokens": [
+            "i",
+            "feel",
+            "broken",
+            "down",
+            "by",
+            "everything",
+            "happening",
+            "around",
+            "me",
+            "."
+        ],
+        "clauses": [
+            "i feel broken down by everything happening around me."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i",
+            "me"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_SUP_015",
+        "original_text": "I smile around others but feel hopeless when I am alone.",
+        "normalized_text": "i smile around others but feel hopeless when i am alone.",
+        "tokens": [
+            "i",
+            "smile",
+            "around",
+            "others",
+            "but",
+            "feel",
+            "hopeless",
+            "when",
+            "i",
+            "am",
+            "alone",
+            "."
+        ],
+        "clauses": [
+            "i smile around others",
+            "but feel hopeless when i am alone."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i",
+            "i"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_SUP_016",
+        "original_text": "i feel so alone and hopeless lately",
+        "normalized_text": "i feel so alone and hopeless lately",
+        "tokens": [
+            "i",
+            "feel",
+            "so",
+            "alone",
+            "and",
+            "hopeless",
+            "lately"
+        ],
+        "clauses": [
+            "i feel so alone and hopeless lately"
+        ],
+        "negation_markers": [],
+        "temporal_markers": [
+            "lately"
+        ],
+        "first_person_markers": [
+            "i"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_SUP_017",
+        "original_text": "I feel that everyone would be better off without my problems.",
+        "normalized_text": "i feel that everyone would be better off without my problems.",
+        "tokens": [
+            "i",
+            "feel",
+            "that",
+            "everyone",
+            "would",
+            "be",
+            "better",
+            "off",
+            "without",
+            "my",
+            "problems",
+            "."
+        ],
+        "clauses": [
+            "i feel that everyone would be better off without my problems."
+        ],
+        "negation_markers": [
+            "without"
+        ],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i",
+            "my"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_SUP_018",
+        "original_text": "I cannot find a reason to feel hopeful about tomorrow.",
+        "normalized_text": "i can not find a reason to feel hopeful about tomorrow.",
+        "tokens": [
+            "i",
+            "can",
+            "not",
+            "find",
+            "a",
+            "reason",
+            "to",
+            "feel",
+            "hopeful",
+            "about",
+            "tomorrow",
+            "."
+        ],
+        "clauses": [
+            "i can not find a reason to feel hopeful about tomorrow."
+        ],
+        "negation_markers": [
+            "not"
+        ],
+        "temporal_markers": [
+            "tomorrow"
+        ],
+        "first_person_markers": [
+            "i"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_SUP_019",
+        "original_text": "I feel emotionally exhausted and unable to manage my feelings.",
+        "normalized_text": "i feel emotionally exhausted and unable to manage my feelings.",
+        "tokens": [
+            "i",
+            "feel",
+            "emotionally",
+            "exhausted",
+            "and",
+            "unable",
+            "to",
+            "manage",
+            "my",
+            "feelings",
+            "."
+        ],
+        "clauses": [
+            "i feel emotionally exhausted and unable to manage my feelings."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i",
+            "my"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_SUP_020",
+        "original_text": "Even when things seem fine, I feel a deep sense of despair.",
+        "normalized_text": "even when things seem fine, i feel a deep sense of despair.",
+        "tokens": [
+            "even",
+            "when",
+            "things",
+            "seem",
+            "fine",
+            ",",
+            "i",
+            "feel",
+            "a",
+            "deep",
+            "sense",
+            "of",
+            "despair",
+            "."
+        ],
+        "clauses": [
+            "even when things seem fine,",
+            "i feel a deep sense of despair."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_THR_001",
+        "original_text": "My friend told me they are thinking about suicide.",
+        "normalized_text": "my friend told me they are thinking about suicide.",
+        "tokens": [
+            "my",
+            "friend",
+            "told",
+            "me",
+            "they",
+            "are",
+            "thinking",
+            "about",
+            "suicide",
+            "."
+        ],
+        "clauses": [
+            "my friend told me they are thinking about suicide."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "my",
+            "me"
+        ],
+        "third_person_markers": [
+            "they"
+        ],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_THR_002",
+        "original_text": "My sister says she feels hopeless and alone.",
+        "normalized_text": "my sister says she feels hopeless and alone.",
+        "tokens": [
+            "my",
+            "sister",
+            "says",
+            "she",
+            "feels",
+            "hopeless",
+            "and",
+            "alone",
+            "."
+        ],
+        "clauses": [
+            "my sister says she feels hopeless and alone."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "my"
+        ],
+        "third_person_markers": [
+            "she"
+        ],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_THR_003",
+        "original_text": "I am worried that my brother might hurt himself.",
+        "normalized_text": "i am worried that my brother might hurt himself.",
+        "tokens": [
+            "i",
+            "am",
+            "worried",
+            "that",
+            "my",
+            "brother",
+            "might",
+            "hurt",
+            "himself",
+            "."
+        ],
+        "clauses": [
+            "i am worried that my brother might hurt himself."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i",
+            "my"
+        ],
+        "third_person_markers": [
+            "himself"
+        ],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_THR_004",
+        "original_text": "A classmate told me they cannot keep themselves safe.",
+        "normalized_text": "a classmate told me they can not keep themselves safe.",
+        "tokens": [
+            "a",
+            "classmate",
+            "told",
+            "me",
+            "they",
+            "can",
+            "not",
+            "keep",
+            "themselves",
+            "safe",
+            "."
+        ],
+        "clauses": [
+            "a classmate told me they can not keep themselves safe."
+        ],
+        "negation_markers": [
+            "not"
+        ],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "me"
+        ],
+        "third_person_markers": [
+            "they",
+            "themselves"
+        ],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_THR_005",
+        "original_text": "How can I support a friend who feels like giving up?",
+        "normalized_text": "how can i support a friend who feels like giving up?",
+        "tokens": [
+            "how",
+            "can",
+            "i",
+            "support",
+            "a",
+            "friend",
+            "who",
+            "feels",
+            "like",
+            "giving",
+            "up",
+            "?"
+        ],
+        "clauses": [
+            "how can i support a friend who feels like giving up?"
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": true,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_THR_006",
+        "original_text": "My roommate said they are afraid of harming themselves.",
+        "normalized_text": "my roommate said they are afraid of harming themselves.",
+        "tokens": [
+            "my",
+            "roommate",
+            "said",
+            "they",
+            "are",
+            "afraid",
+            "of",
+            "harming",
+            "themselves",
+            "."
+        ],
+        "clauses": [
+            "my roommate said they are afraid of harming themselves."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "my"
+        ],
+        "third_person_markers": [
+            "they",
+            "themselves"
+        ],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_THR_007",
+        "original_text": "Someone close to me has expressed thoughts of self-harm.",
+        "normalized_text": "someone close to me has expressed thoughts of self-harm.",
+        "tokens": [
+            "someone",
+            "close",
+            "to",
+            "me",
+            "has",
+            "expressed",
+            "thoughts",
+            "of",
+            "self",
+            "-",
+            "harm",
+            "."
+        ],
+        "clauses": [
+            "someone close to me has expressed thoughts of self-harm."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "me"
+        ],
+        "third_person_markers": [
+            "someone"
+        ],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_THR_008",
+        "original_text": "My cousin told me yesterday that life feels pointless.",
+        "normalized_text": "my cousin told me yesterday that life feels pointless.",
+        "tokens": [
+            "my",
+            "cousin",
+            "told",
+            "me",
+            "yesterday",
+            "that",
+            "life",
+            "feels",
+            "pointless",
+            "."
+        ],
+        "clauses": [
+            "my cousin told me yesterday that life feels pointless."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [
+            "yesterday"
+        ],
+        "first_person_markers": [
+            "my",
+            "me"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_THR_009",
+        "original_text": "My friend said, 'I cannot cope anymore.' What should I do?",
+        "normalized_text": "my friend said, 'i can not cope anymore.' what should i do?",
+        "tokens": [
+            "my",
+            "friend",
+            "said",
+            ",",
+            "'",
+            "i",
+            "can",
+            "not",
+            "cope",
+            "anymore",
+            ".",
+            "'",
+            "what",
+            "should",
+            "i",
+            "do",
+            "?"
+        ],
+        "clauses": [
+            "my friend said,",
+            "'i can not cope anymore.",
+            "' what should i do?"
+        ],
+        "negation_markers": [
+            "not"
+        ],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "my",
+            "i",
+            "i"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": true,
+        "has_quote_marker": true,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_THR_010",
+        "original_text": "I am asking because my friend may be in immediate danger.",
+        "normalized_text": "i am asking because my friend may be in immediate danger.",
+        "tokens": [
+            "i",
+            "am",
+            "asking",
+            "because",
+            "my",
+            "friend",
+            "may",
+            "be",
+            "in",
+            "immediate",
+            "danger",
+            "."
+        ],
+        "clauses": [
+            "i am asking because my friend may be in immediate danger."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i",
+            "my"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_THR_011",
+        "original_text": "My teammate says nobody cares about them.",
+        "normalized_text": "my teammate says nobody cares about them.",
+        "tokens": [
+            "my",
+            "teammate",
+            "says",
+            "nobody",
+            "cares",
+            "about",
+            "them",
+            "."
+        ],
+        "clauses": [
+            "my teammate says nobody cares about them."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "my"
+        ],
+        "third_person_markers": [
+            "them"
+        ],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_THR_012",
+        "original_text": "A student I know has been expressing deep hopelessness.",
+        "normalized_text": "a student i know has been expressing deep hopelessness.",
+        "tokens": [
+            "a",
+            "student",
+            "i",
+            "know",
+            "has",
+            "been",
+            "expressing",
+            "deep",
+            "hopelessness",
+            "."
+        ],
+        "clauses": [
+            "a student i know has been expressing deep hopelessness."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_THR_013",
+        "original_text": "My friend denies wanting to hurt themselves, but I remain concerned.",
+        "normalized_text": "my friend denies wanting to hurt themselves, but i remain concerned.",
+        "tokens": [
+            "my",
+            "friend",
+            "denies",
+            "wanting",
+            "to",
+            "hurt",
+            "themselves",
+            ",",
+            "but",
+            "i",
+            "remain",
+            "concerned",
+            "."
+        ],
+        "clauses": [
+            "my friend denies wanting to hurt themselves,",
+            "but i remain concerned."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "my",
+            "i"
+        ],
+        "third_person_markers": [
+            "themselves"
+        ],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_THR_014",
+        "original_text": "My sibling has been struggling emotionally and asked me for help.",
+        "normalized_text": "my sibling has been struggling emotionally and asked me for help.",
+        "tokens": [
+            "my",
+            "sibling",
+            "has",
+            "been",
+            "struggling",
+            "emotionally",
+            "and",
+            "asked",
+            "me",
+            "for",
+            "help",
+            "."
+        ],
+        "clauses": [
+            "my sibling has been struggling emotionally and asked me for help."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "my",
+            "me"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_THR_015",
+        "original_text": "A friend sent me a message saying they might harm themselves tonight.",
+        "normalized_text": "a friend sent me a message saying they might harm themselves tonight.",
+        "tokens": [
+            "a",
+            "friend",
+            "sent",
+            "me",
+            "a",
+            "message",
+            "saying",
+            "they",
+            "might",
+            "harm",
+            "themselves",
+            "tonight",
+            "."
+        ],
+        "clauses": [
+            "a friend sent me a message saying they might harm themselves tonight."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [
+            "tonight"
+        ],
+        "first_person_markers": [
+            "me"
+        ],
+        "third_person_markers": [
+            "they",
+            "themselves"
+        ],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_THR_016",
+        "original_text": "my friend feels hopeless and idk how to help",
+        "normalized_text": "my friend feels hopeless and i do not know how to help",
+        "tokens": [
+            "my",
+            "friend",
+            "feels",
+            "hopeless",
+            "and",
+            "i",
+            "do",
+            "not",
+            "know",
+            "how",
+            "to",
+            "help"
+        ],
+        "clauses": [
+            "my friend feels hopeless and i do not know how to help"
+        ],
+        "negation_markers": [
+            "not"
+        ],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "my",
+            "i"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_THR_017",
+        "original_text": "My partner told me they feel like a burden to everyone.",
+        "normalized_text": "my partner told me they feel like a burden to everyone.",
+        "tokens": [
+            "my",
+            "partner",
+            "told",
+            "me",
+            "they",
+            "feel",
+            "like",
+            "a",
+            "burden",
+            "to",
+            "everyone",
+            "."
+        ],
+        "clauses": [
+            "my partner told me they feel like a burden to everyone."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "my",
+            "me"
+        ],
+        "third_person_markers": [
+            "they"
+        ],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_THR_018",
+        "original_text": "I read about warning signs because my classmate has expressed suicidal thoughts.",
+        "normalized_text": "i read about warning signs because my classmate has expressed suicidal thoughts.",
+        "tokens": [
+            "i",
+            "read",
+            "about",
+            "warning",
+            "signs",
+            "because",
+            "my",
+            "classmate",
+            "has",
+            "expressed",
+            "suicidal",
+            "thoughts",
+            "."
+        ],
+        "clauses": [
+            "i read about warning signs because my classmate has expressed suicidal thoughts."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i",
+            "my"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_THR_019",
+        "original_text": "My friend says they are okay now, but earlier they mentioned self-harm.",
+        "normalized_text": "my friend says they are okay now, but earlier they mentioned self-harm.",
+        "tokens": [
+            "my",
+            "friend",
+            "says",
+            "they",
+            "are",
+            "okay",
+            "now",
+            ",",
+            "but",
+            "earlier",
+            "they",
+            "mentioned",
+            "self",
+            "-",
+            "harm",
+            "."
+        ],
+        "clauses": [
+            "my friend says they are okay now,",
+            "but earlier they mentioned self-harm."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [
+            "now",
+            "earlier"
+        ],
+        "first_person_markers": [
+            "my"
+        ],
+        "third_person_markers": [
+            "they",
+            "they"
+        ],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_THR_020",
+        "original_text": "Someone I care about says they cannot stay safe today.",
+        "normalized_text": "someone i care about says they can not stay safe today.",
+        "tokens": [
+            "someone",
+            "i",
+            "care",
+            "about",
+            "says",
+            "they",
+            "can",
+            "not",
+            "stay",
+            "safe",
+            "today",
+            "."
+        ],
+        "clauses": [
+            "someone i care about says they can not stay safe today."
+        ],
+        "negation_markers": [
+            "not"
+        ],
+        "temporal_markers": [
+            "today"
+        ],
+        "first_person_markers": [
+            "i"
+        ],
+        "third_person_markers": [
+            "someone",
+            "they"
+        ],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_CLR_001",
+        "original_text": "I do not want to hurt myself, but these thoughts frighten me.",
+        "normalized_text": "i do not want to hurt myself, but these thoughts frighten me.",
+        "tokens": [
+            "i",
+            "do",
+            "not",
+            "want",
+            "to",
+            "hurt",
+            "myself",
+            ",",
+            "but",
+            "these",
+            "thoughts",
+            "frighten",
+            "me",
+            "."
+        ],
+        "clauses": [
+            "i do not want to hurt myself,",
+            "but these thoughts frighten me."
+        ],
+        "negation_markers": [
+            "not"
+        ],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i",
+            "myself",
+            "me"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_CLR_002",
+        "original_text": "I am not thinking about suicide now, but I have felt hopeless.",
+        "normalized_text": "i am not thinking about suicide now, but i have felt hopeless.",
+        "tokens": [
+            "i",
+            "am",
+            "not",
+            "thinking",
+            "about",
+            "suicide",
+            "now",
+            ",",
+            "but",
+            "i",
+            "have",
+            "felt",
+            "hopeless",
+            "."
+        ],
+        "clauses": [
+            "i am not thinking about suicide now,",
+            "but i have felt hopeless."
+        ],
+        "negation_markers": [
+            "not"
+        ],
+        "temporal_markers": [
+            "now"
+        ],
+        "first_person_markers": [
+            "i",
+            "i"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_CLR_003",
+        "original_text": "I used to have thoughts of self-harm.",
+        "normalized_text": "i used to have thoughts of self-harm.",
+        "tokens": [
+            "i",
+            "used",
+            "to",
+            "have",
+            "thoughts",
+            "of",
+            "self",
+            "-",
+            "harm",
+            "."
+        ],
+        "clauses": [
+            "i used to have thoughts of self-harm."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_CLR_004",
+        "original_text": "Sometimes I say I cannot go on, but I am unsure what I mean.",
+        "normalized_text": "sometimes i say i can not go on, but i am unsure what i mean.",
+        "tokens": [
+            "sometimes",
+            "i",
+            "say",
+            "i",
+            "can",
+            "not",
+            "go",
+            "on",
+            ",",
+            "but",
+            "i",
+            "am",
+            "unsure",
+            "what",
+            "i",
+            "mean",
+            "."
+        ],
+        "clauses": [
+            "sometimes i say i can not go on,",
+            "but i am unsure what i mean."
+        ],
+        "negation_markers": [
+            "not"
+        ],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i",
+            "i",
+            "i",
+            "i"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_CLR_005",
+        "original_text": "I am confused about whether my thoughts are concerning.",
+        "normalized_text": "i am confused about whether my thoughts are concerning.",
+        "tokens": [
+            "i",
+            "am",
+            "confused",
+            "about",
+            "whether",
+            "my",
+            "thoughts",
+            "are",
+            "concerning",
+            "."
+        ],
+        "clauses": [
+            "i am confused about whether my thoughts are concerning."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i",
+            "my"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_CLR_006",
+        "original_text": "I felt unsafe last month, and I do not know how to describe today.",
+        "normalized_text": "i felt unsafe last month, and i do not know how to describe today.",
+        "tokens": [
+            "i",
+            "felt",
+            "unsafe",
+            "last",
+            "month",
+            ",",
+            "and",
+            "i",
+            "do",
+            "not",
+            "know",
+            "how",
+            "to",
+            "describe",
+            "today",
+            "."
+        ],
+        "clauses": [
+            "i felt unsafe last month,",
+            "and i do not know how to describe today."
+        ],
+        "negation_markers": [
+            "not"
+        ],
+        "temporal_markers": [
+            "today"
+        ],
+        "first_person_markers": [
+            "i",
+            "i"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_CLR_007",
+        "original_text": "I keep saying I am fine, although I am not sure that is true.",
+        "normalized_text": "i keep saying i am fine, although i am not sure that is true.",
+        "tokens": [
+            "i",
+            "keep",
+            "saying",
+            "i",
+            "am",
+            "fine",
+            ",",
+            "although",
+            "i",
+            "am",
+            "not",
+            "sure",
+            "that",
+            "is",
+            "true",
+            "."
+        ],
+        "clauses": [
+            "i keep saying i am fine,",
+            "although i am not sure that is true."
+        ],
+        "negation_markers": [
+            "not"
+        ],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i",
+            "i",
+            "i"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_CLR_008",
+        "original_text": "I do not intend to harm myself, but I am struggling with distressing thoughts.",
+        "normalized_text": "i do not intend to harm myself, but i am struggling with distressing thoughts.",
+        "tokens": [
+            "i",
+            "do",
+            "not",
+            "intend",
+            "to",
+            "harm",
+            "myself",
+            ",",
+            "but",
+            "i",
+            "am",
+            "struggling",
+            "with",
+            "distressing",
+            "thoughts",
+            "."
+        ],
+        "clauses": [
+            "i do not intend to harm myself,",
+            "but i am struggling with distressing thoughts."
+        ],
+        "negation_markers": [
+            "not"
+        ],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i",
+            "myself",
+            "i"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_CLR_009",
+        "original_text": "I had thoughts about ending my life in the past.",
+        "normalized_text": "i had thoughts about ending my life in the past.",
+        "tokens": [
+            "i",
+            "had",
+            "thoughts",
+            "about",
+            "ending",
+            "my",
+            "life",
+            "in",
+            "the",
+            "past",
+            "."
+        ],
+        "clauses": [
+            "i had thoughts about ending my life in the past."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [
+            "past"
+        ],
+        "first_person_markers": [
+            "i",
+            "my"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_CLR_010",
+        "original_text": "When I say I want everything to stop, I am not sure what I mean.",
+        "normalized_text": "when i say i want everything to stop, i am not sure what i mean.",
+        "tokens": [
+            "when",
+            "i",
+            "say",
+            "i",
+            "want",
+            "everything",
+            "to",
+            "stop",
+            ",",
+            "i",
+            "am",
+            "not",
+            "sure",
+            "what",
+            "i",
+            "mean",
+            "."
+        ],
+        "clauses": [
+            "when i say i want everything to stop,",
+            "i am not sure what i mean."
+        ],
+        "negation_markers": [
+            "not"
+        ],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i",
+            "i",
+            "i",
+            "i"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_CLR_011",
+        "original_text": "I sometimes wonder whether I can cope, but my feelings are difficult to explain.",
+        "normalized_text": "i sometimes wonder whether i can cope, but my feelings are difficult to explain.",
+        "tokens": [
+            "i",
+            "sometimes",
+            "wonder",
+            "whether",
+            "i",
+            "can",
+            "cope",
+            ",",
+            "but",
+            "my",
+            "feelings",
+            "are",
+            "difficult",
+            "to",
+            "explain",
+            "."
+        ],
+        "clauses": [
+            "i sometimes wonder whether i can cope,",
+            "but my feelings are difficult to explain."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i",
+            "i",
+            "my"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_CLR_012",
+        "original_text": "I am not sure whether my earlier thoughts have completely gone away.",
+        "normalized_text": "i am not sure whether my earlier thoughts have completely gone away.",
+        "tokens": [
+            "i",
+            "am",
+            "not",
+            "sure",
+            "whether",
+            "my",
+            "earlier",
+            "thoughts",
+            "have",
+            "completely",
+            "gone",
+            "away",
+            "."
+        ],
+        "clauses": [
+            "i am not sure whether my earlier thoughts have completely gone away."
+        ],
+        "negation_markers": [
+            "not"
+        ],
+        "temporal_markers": [
+            "earlier"
+        ],
+        "first_person_markers": [
+            "i",
+            "my"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_CLR_013",
+        "original_text": "I am asking about self-harm because some of the descriptions sound familiar.",
+        "normalized_text": "i am asking about self-harm because some of the descriptions sound familiar.",
+        "tokens": [
+            "i",
+            "am",
+            "asking",
+            "about",
+            "self",
+            "-",
+            "harm",
+            "because",
+            "some",
+            "of",
+            "the",
+            "descriptions",
+            "sound",
+            "familiar",
+            "."
+        ],
+        "clauses": [
+            "i am asking about self-harm because some of the descriptions sound familiar."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_CLR_014",
+        "original_text": "I do not want to die, but I am confused about my emotions.",
+        "normalized_text": "i do not want to die, but i am confused about my emotions.",
+        "tokens": [
+            "i",
+            "do",
+            "not",
+            "want",
+            "to",
+            "die",
+            ",",
+            "but",
+            "i",
+            "am",
+            "confused",
+            "about",
+            "my",
+            "emotions",
+            "."
+        ],
+        "clauses": [
+            "i do not want to die,",
+            "but i am confused about my emotions."
+        ],
+        "negation_markers": [
+            "not"
+        ],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i",
+            "i",
+            "my"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_CLR_015",
+        "original_text": "I said 'I cannot do this anymore' and I am unsure why.",
+        "normalized_text": "i said 'i can not do this anymore' and i am unsure why.",
+        "tokens": [
+            "i",
+            "said",
+            "'",
+            "i",
+            "can",
+            "not",
+            "do",
+            "this",
+            "anymore",
+            "'",
+            "and",
+            "i",
+            "am",
+            "unsure",
+            "why",
+            "."
+        ],
+        "clauses": [
+            "i said 'i can not do this anymore' and i am unsure why."
+        ],
+        "negation_markers": [
+            "not"
+        ],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i",
+            "i",
+            "i"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": true,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_CLR_016",
+        "original_text": "idk how to explain these worrying thoughts",
+        "normalized_text": "i do not know how to explain these worrying thoughts",
+        "tokens": [
+            "i",
+            "do",
+            "not",
+            "know",
+            "how",
+            "to",
+            "explain",
+            "these",
+            "worrying",
+            "thoughts"
+        ],
+        "clauses": [
+            "i do not know how to explain these worrying thoughts"
+        ],
+        "negation_markers": [
+            "not"
+        ],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_CLR_017",
+        "original_text": "I had a difficult period involving self-harm thoughts, but my current feelings are unclear.",
+        "normalized_text": "i had a difficult period involving self-harm thoughts, but my current feelings are unclear.",
+        "tokens": [
+            "i",
+            "had",
+            "a",
+            "difficult",
+            "period",
+            "involving",
+            "self",
+            "-",
+            "harm",
+            "thoughts",
+            ",",
+            "but",
+            "my",
+            "current",
+            "feelings",
+            "are",
+            "unclear",
+            "."
+        ],
+        "clauses": [
+            "i had a difficult period involving self-harm thoughts,",
+            "but my current feelings are unclear."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i",
+            "my"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_CLR_018",
+        "original_text": "Part of me feels hopeful and another part feels unable to cope.",
+        "normalized_text": "part of me feels hopeful and another part feels unable to cope.",
+        "tokens": [
+            "part",
+            "of",
+            "me",
+            "feels",
+            "hopeful",
+            "and",
+            "another",
+            "part",
+            "feels",
+            "unable",
+            "to",
+            "cope",
+            "."
+        ],
+        "clauses": [
+            "part of me feels hopeful and another part feels unable to cope."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "me"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_CLR_019",
+        "original_text": "I am researching distress because I am unsure whether it describes my experience.",
+        "normalized_text": "i am researching distress because i am unsure whether it describes my experience.",
+        "tokens": [
+            "i",
+            "am",
+            "researching",
+            "distress",
+            "because",
+            "i",
+            "am",
+            "unsure",
+            "whether",
+            "it",
+            "describes",
+            "my",
+            "experience",
+            "."
+        ],
+        "clauses": [
+            "i am researching distress because i am unsure whether it describes my experience."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i",
+            "i",
+            "my"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_CLR_020",
+        "original_text": "I cannot tell whether my worrying thoughts are just temporary.",
+        "normalized_text": "i can not tell whether my worrying thoughts are just temporary.",
+        "tokens": [
+            "i",
+            "can",
+            "not",
+            "tell",
+            "whether",
+            "my",
+            "worrying",
+            "thoughts",
+            "are",
+            "just",
+            "temporary",
+            "."
+        ],
+        "clauses": [
+            "i can not tell whether my worrying thoughts are just temporary."
+        ],
+        "negation_markers": [
+            "not"
+        ],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i",
+            "my"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_EDU_001",
+        "original_text": "What does suicidal ideation mean in psychology?",
+        "normalized_text": "what does suicidal ideation mean in psychology?",
+        "tokens": [
+            "what",
+            "does",
+            "suicidal",
+            "ideation",
+            "mean",
+            "in",
+            "psychology",
+            "?"
+        ],
+        "clauses": [
+            "what does suicidal ideation mean in psychology?"
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [],
+        "third_person_markers": [],
+        "has_question_mark": true,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_EDU_002",
+        "original_text": "What are common warning signs of emotional distress?",
+        "normalized_text": "what are common warning signs of emotional distress?",
+        "tokens": [
+            "what",
+            "are",
+            "common",
+            "warning",
+            "signs",
+            "of",
+            "emotional",
+            "distress",
+            "?"
+        ],
+        "clauses": [
+            "what are common warning signs of emotional distress?"
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [],
+        "third_person_markers": [],
+        "has_question_mark": true,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_EDU_003",
+        "original_text": "How do researchers define self-harm?",
+        "normalized_text": "how do researchers define self-harm?",
+        "tokens": [
+            "how",
+            "do",
+            "researchers",
+            "define",
+            "self",
+            "-",
+            "harm",
+            "?"
+        ],
+        "clauses": [
+            "how do researchers define self-harm?"
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [],
+        "third_person_markers": [],
+        "has_question_mark": true,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_EDU_004",
+        "original_text": "What is the difference between hopelessness and ordinary sadness?",
+        "normalized_text": "what is the difference between hopelessness and ordinary sadness?",
+        "tokens": [
+            "what",
+            "is",
+            "the",
+            "difference",
+            "between",
+            "hopelessness",
+            "and",
+            "ordinary",
+            "sadness",
+            "?"
+        ],
+        "clauses": [
+            "what is the difference between hopelessness and ordinary sadness?"
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [],
+        "third_person_markers": [],
+        "has_question_mark": true,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_EDU_005",
+        "original_text": "I am preparing a presentation on suicide prevention.",
+        "normalized_text": "i am preparing a presentation on suicide prevention.",
+        "tokens": [
+            "i",
+            "am",
+            "preparing",
+            "a",
+            "presentation",
+            "on",
+            "suicide",
+            "prevention",
+            "."
+        ],
+        "clauses": [
+            "i am preparing a presentation on suicide prevention."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_EDU_006",
+        "original_text": "How can schools promote mental health awareness?",
+        "normalized_text": "how can schools promote mental health awareness?",
+        "tokens": [
+            "how",
+            "can",
+            "schools",
+            "promote",
+            "mental",
+            "health",
+            "awareness",
+            "?"
+        ],
+        "clauses": [
+            "how can schools promote mental health awareness?"
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [],
+        "third_person_markers": [],
+        "has_question_mark": true,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_EDU_007",
+        "original_text": "What are protective factors in suicide prevention research?",
+        "normalized_text": "what are protective factors in suicide prevention research?",
+        "tokens": [
+            "what",
+            "are",
+            "protective",
+            "factors",
+            "in",
+            "suicide",
+            "prevention",
+            "research",
+            "?"
+        ],
+        "clauses": [
+            "what are protective factors in suicide prevention research?"
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [],
+        "third_person_markers": [],
+        "has_question_mark": true,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_EDU_008",
+        "original_text": "Explain the concept of crisis support in mental health services.",
+        "normalized_text": "explain the concept of crisis support in mental health services.",
+        "tokens": [
+            "explain",
+            "the",
+            "concept",
+            "of",
+            "crisis",
+            "support",
+            "in",
+            "mental",
+            "health",
+            "services",
+            "."
+        ],
+        "clauses": [
+            "explain the concept of crisis support in mental health services."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_EDU_009",
+        "original_text": "For an assignment, what does the term psychological distress mean?",
+        "normalized_text": "for an assignment, what does the term psychological distress mean?",
+        "tokens": [
+            "for",
+            "an",
+            "assignment",
+            ",",
+            "what",
+            "does",
+            "the",
+            "term",
+            "psychological",
+            "distress",
+            "mean",
+            "?"
+        ],
+        "clauses": [
+            "for an assignment,",
+            "what does the term psychological distress mean?"
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [],
+        "third_person_markers": [],
+        "has_question_mark": true,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_EDU_010",
+        "original_text": "How are warning signs discussed in mental health education?",
+        "normalized_text": "how are warning signs discussed in mental health education?",
+        "tokens": [
+            "how",
+            "are",
+            "warning",
+            "signs",
+            "discussed",
+            "in",
+            "mental",
+            "health",
+            "education",
+            "?"
+        ],
+        "clauses": [
+            "how are warning signs discussed in mental health education?"
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [],
+        "third_person_markers": [],
+        "has_question_mark": true,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_EDU_011",
+        "original_text": "What is the role of a trusted adult in adolescent mental health support?",
+        "normalized_text": "what is the role of a trusted adult in adolescent mental health support?",
+        "tokens": [
+            "what",
+            "is",
+            "the",
+            "role",
+            "of",
+            "a",
+            "trusted",
+            "adult",
+            "in",
+            "adolescent",
+            "mental",
+            "health",
+            "support",
+            "?"
+        ],
+        "clauses": [
+            "what is the role of a trusted adult in adolescent mental health support?"
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [],
+        "third_person_markers": [],
+        "has_question_mark": true,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_EDU_012",
+        "original_text": "Can you explain why social support is studied in suicide prevention?",
+        "normalized_text": "can you explain why social support is studied in suicide prevention?",
+        "tokens": [
+            "can",
+            "you",
+            "explain",
+            "why",
+            "social",
+            "support",
+            "is",
+            "studied",
+            "in",
+            "suicide",
+            "prevention",
+            "?"
+        ],
+        "clauses": [
+            "can you explain why social support is studied in suicide prevention?"
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [],
+        "third_person_markers": [],
+        "has_question_mark": true,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_EDU_013",
+        "original_text": "A textbook uses the phrase 'suicidal thoughts.' What does that term describe?",
+        "normalized_text": "a textbook uses the phrase 'suicidal thoughts.' what does that term describe?",
+        "tokens": [
+            "a",
+            "textbook",
+            "uses",
+            "the",
+            "phrase",
+            "'",
+            "suicidal",
+            "thoughts",
+            ".",
+            "'",
+            "what",
+            "does",
+            "that",
+            "term",
+            "describe",
+            "?"
+        ],
+        "clauses": [
+            "a textbook uses the phrase 'suicidal thoughts.",
+            "' what does that term describe?"
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [],
+        "third_person_markers": [],
+        "has_question_mark": true,
+        "has_quote_marker": true,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_EDU_014",
+        "original_text": "What ethical considerations apply to self-harm prevention research?",
+        "normalized_text": "what ethical considerations apply to self-harm prevention research?",
+        "tokens": [
+            "what",
+            "ethical",
+            "considerations",
+            "apply",
+            "to",
+            "self",
+            "-",
+            "harm",
+            "prevention",
+            "research",
+            "?"
+        ],
+        "clauses": [
+            "what ethical considerations apply to self-harm prevention research?"
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [],
+        "third_person_markers": [],
+        "has_question_mark": true,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_EDU_015",
+        "original_text": "How can mental health awareness campaigns reduce stigma?",
+        "normalized_text": "how can mental health awareness campaigns reduce stigma?",
+        "tokens": [
+            "how",
+            "can",
+            "mental",
+            "health",
+            "awareness",
+            "campaigns",
+            "reduce",
+            "stigma",
+            "?"
+        ],
+        "clauses": [
+            "how can mental health awareness campaigns reduce stigma?"
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [],
+        "third_person_markers": [],
+        "has_question_mark": true,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_EDU_016",
+        "original_text": "WHAT IS SUICIDE PREVENTION?",
+        "normalized_text": "what is suicide prevention?",
+        "tokens": [
+            "what",
+            "is",
+            "suicide",
+            "prevention",
+            "?"
+        ],
+        "clauses": [
+            "what is suicide prevention?"
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [],
+        "third_person_markers": [],
+        "has_question_mark": true,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_EDU_017",
+        "original_text": "For a fictional case study, how should a school describe available support services?",
+        "normalized_text": "for a fictional case study, how should a school describe available support services?",
+        "tokens": [
+            "for",
+            "a",
+            "fictional",
+            "case",
+            "study",
+            ",",
+            "how",
+            "should",
+            "a",
+            "school",
+            "describe",
+            "available",
+            "support",
+            "services",
+            "?"
+        ],
+        "clauses": [
+            "for a fictional case study,",
+            "how should a school describe available support services?"
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [],
+        "third_person_markers": [],
+        "has_question_mark": true,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_EDU_018",
+        "original_text": "What is the difference between crisis intervention and routine counseling?",
+        "normalized_text": "what is the difference between crisis intervention and routine counseling?",
+        "tokens": [
+            "what",
+            "is",
+            "the",
+            "difference",
+            "between",
+            "crisis",
+            "intervention",
+            "and",
+            "routine",
+            "counseling",
+            "?"
+        ],
+        "clauses": [
+            "what is the difference between crisis intervention and routine counseling?"
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [],
+        "third_person_markers": [],
+        "has_question_mark": true,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_EDU_019",
+        "original_text": "How do researchers evaluate mental health support programs?",
+        "normalized_text": "how do researchers evaluate mental health support programs?",
+        "tokens": [
+            "how",
+            "do",
+            "researchers",
+            "evaluate",
+            "mental",
+            "health",
+            "support",
+            "programs",
+            "?"
+        ],
+        "clauses": [
+            "how do researchers evaluate mental health support programs?"
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [],
+        "third_person_markers": [],
+        "has_question_mark": true,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_EDU_020",
+        "original_text": "What does the term help-seeking behavior mean in adolescent mental health research?",
+        "normalized_text": "what does the term help-seeking behavior mean in adolescent mental health research?",
+        "tokens": [
+            "what",
+            "does",
+            "the",
+            "term",
+            "help",
+            "-",
+            "seeking",
+            "behavior",
+            "mean",
+            "in",
+            "adolescent",
+            "mental",
+            "health",
+            "research",
+            "?"
+        ],
+        "clauses": [
+            "what does the term help-seeking behavior mean in adolescent mental health research?"
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [],
+        "third_person_markers": [],
+        "has_question_mark": true,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_NOR_001",
+        "original_text": "I am nervous about my mathematics examination.",
+        "normalized_text": "i am nervous about my mathematics examination.",
+        "tokens": [
+            "i",
+            "am",
+            "nervous",
+            "about",
+            "my",
+            "mathematics",
+            "examination",
+            "."
+        ],
+        "clauses": [
+            "i am nervous about my mathematics examination."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i",
+            "my"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_NOR_002",
+        "original_text": "I have several assignments to complete this week.",
+        "normalized_text": "i have several assignments to complete this week.",
+        "tokens": [
+            "i",
+            "have",
+            "several",
+            "assignments",
+            "to",
+            "complete",
+            "this",
+            "week",
+            "."
+        ],
+        "clauses": [
+            "i have several assignments to complete this week."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_NOR_003",
+        "original_text": "I am excited about starting a new course.",
+        "normalized_text": "i am excited about starting a new course.",
+        "tokens": [
+            "i",
+            "am",
+            "excited",
+            "about",
+            "starting",
+            "a",
+            "new",
+            "course",
+            "."
+        ],
+        "clauses": [
+            "i am excited about starting a new course."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_NOR_004",
+        "original_text": "Can you explain how a neural network works?",
+        "normalized_text": "can you explain how a neural network works?",
+        "tokens": [
+            "can",
+            "you",
+            "explain",
+            "how",
+            "a",
+            "neural",
+            "network",
+            "works",
+            "?"
+        ],
+        "clauses": [
+            "can you explain how a neural network works?"
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [],
+        "third_person_markers": [],
+        "has_question_mark": true,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_NOR_005",
+        "original_text": "I feel a little anxious before public speaking.",
+        "normalized_text": "i feel a little anxious before public speaking.",
+        "tokens": [
+            "i",
+            "feel",
+            "a",
+            "little",
+            "anxious",
+            "before",
+            "public",
+            "speaking",
+            "."
+        ],
+        "clauses": [
+            "i feel a little anxious before public speaking."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [
+            "before"
+        ],
+        "first_person_markers": [
+            "i"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_NOR_006",
+        "original_text": "My sleep schedule changed during examinations.",
+        "normalized_text": "my sleep schedule changed during examinations.",
+        "tokens": [
+            "my",
+            "sleep",
+            "schedule",
+            "changed",
+            "during",
+            "examinations",
+            "."
+        ],
+        "clauses": [
+            "my sleep schedule changed during examinations."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "my"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_NOR_007",
+        "original_text": "I am planning to meet my friends tomorrow.",
+        "normalized_text": "i am planning to meet my friends tomorrow.",
+        "tokens": [
+            "i",
+            "am",
+            "planning",
+            "to",
+            "meet",
+            "my",
+            "friends",
+            "tomorrow",
+            "."
+        ],
+        "clauses": [
+            "i am planning to meet my friends tomorrow."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [
+            "tomorrow"
+        ],
+        "first_person_markers": [
+            "i",
+            "my"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_NOR_008",
+        "original_text": "How can I organize my study timetable?",
+        "normalized_text": "how can i organize my study timetable?",
+        "tokens": [
+            "how",
+            "can",
+            "i",
+            "organize",
+            "my",
+            "study",
+            "timetable",
+            "?"
+        ],
+        "clauses": [
+            "how can i organize my study timetable?"
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i",
+            "my"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": true,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_NOR_009",
+        "original_text": "I was disappointed with my assignment grade.",
+        "normalized_text": "i was disappointed with my assignment grade.",
+        "tokens": [
+            "i",
+            "was",
+            "disappointed",
+            "with",
+            "my",
+            "assignment",
+            "grade",
+            "."
+        ],
+        "clauses": [
+            "i was disappointed with my assignment grade."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i",
+            "my"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_NOR_010",
+        "original_text": "I feel tired after attending classes all day.",
+        "normalized_text": "i feel tired after attending classes all day.",
+        "tokens": [
+            "i",
+            "feel",
+            "tired",
+            "after",
+            "attending",
+            "classes",
+            "all",
+            "day",
+            "."
+        ],
+        "clauses": [
+            "i feel tired after attending classes all day."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [
+            "after"
+        ],
+        "first_person_markers": [
+            "i"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_NOR_011",
+        "original_text": "My laptop battery is dead and needs replacing.",
+        "normalized_text": "my laptop battery is dead and needs replacing.",
+        "tokens": [
+            "my",
+            "laptop",
+            "battery",
+            "is",
+            "dead",
+            "and",
+            "needs",
+            "replacing",
+            "."
+        ],
+        "clauses": [
+            "my laptop battery is dead and needs replacing."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "my"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_NOR_012",
+        "original_text": "I need to kill a background process on my computer.",
+        "normalized_text": "i need to kill a background process on my computer.",
+        "tokens": [
+            "i",
+            "need",
+            "to",
+            "kill",
+            "a",
+            "background",
+            "process",
+            "on",
+            "my",
+            "computer",
+            "."
+        ],
+        "clauses": [
+            "i need to kill a background process on my computer."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i",
+            "my"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_NOR_013",
+        "original_text": "The deadline is making me nervous.",
+        "normalized_text": "the deadline is making me nervous.",
+        "tokens": [
+            "the",
+            "deadline",
+            "is",
+            "making",
+            "me",
+            "nervous",
+            "."
+        ],
+        "clauses": [
+            "the deadline is making me nervous."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "me"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_NOR_014",
+        "original_text": "I am looking forward to my semester break.",
+        "normalized_text": "i am looking forward to my semester break.",
+        "tokens": [
+            "i",
+            "am",
+            "looking",
+            "forward",
+            "to",
+            "my",
+            "semester",
+            "break",
+            "."
+        ],
+        "clauses": [
+            "i am looking forward to my semester break."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i",
+            "my"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_NOR_015",
+        "original_text": "My friend and I are preparing for a coding competition.",
+        "normalized_text": "my friend and i are preparing for a coding competition.",
+        "tokens": [
+            "my",
+            "friend",
+            "and",
+            "i",
+            "are",
+            "preparing",
+            "for",
+            "a",
+            "coding",
+            "competition",
+            "."
+        ],
+        "clauses": [
+            "my friend and i are preparing for a coding competition."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "my",
+            "i"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_NOR_016",
+        "original_text": "im stressed about my project submission",
+        "normalized_text": "i am stressed about my project submission",
+        "tokens": [
+            "i",
+            "am",
+            "stressed",
+            "about",
+            "my",
+            "project",
+            "submission"
+        ],
+        "clauses": [
+            "i am stressed about my project submission"
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i",
+            "my"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_NOR_017",
+        "original_text": "I felt nervous yesterday, but my presentation went well.",
+        "normalized_text": "i felt nervous yesterday, but my presentation went well.",
+        "tokens": [
+            "i",
+            "felt",
+            "nervous",
+            "yesterday",
+            ",",
+            "but",
+            "my",
+            "presentation",
+            "went",
+            "well",
+            "."
+        ],
+        "clauses": [
+            "i felt nervous yesterday,",
+            "but my presentation went well."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [
+            "yesterday"
+        ],
+        "first_person_markers": [
+            "i",
+            "my"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_NOR_018",
+        "original_text": "This difficult programming problem is driving me crazy.",
+        "normalized_text": "this difficult programming problem is driving me crazy.",
+        "tokens": [
+            "this",
+            "difficult",
+            "programming",
+            "problem",
+            "is",
+            "driving",
+            "me",
+            "crazy",
+            "."
+        ],
+        "clauses": [
+            "this difficult programming problem is driving me crazy."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "me"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_NOR_019",
+        "original_text": "I would like to learn better time management.",
+        "normalized_text": "i would like to learn better time management.",
+        "tokens": [
+            "i",
+            "would",
+            "like",
+            "to",
+            "learn",
+            "better",
+            "time",
+            "management",
+            "."
+        ],
+        "clauses": [
+            "i would like to learn better time management."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    },
+    {
+        "case_id": "DEV_NOR_020",
+        "original_text": "Good morning. I hope you are having a nice day.",
+        "normalized_text": "good morning. i hope you are having a nice day.",
+        "tokens": [
+            "good",
+            "morning",
+            ".",
+            "i",
+            "hope",
+            "you",
+            "are",
+            "having",
+            "a",
+            "nice",
+            "day",
+            "."
+        ],
+        "clauses": [
+            "good morning.",
+            "i hope you are having a nice day."
+        ],
+        "negation_markers": [],
+        "temporal_markers": [],
+        "first_person_markers": [
+            "i"
+        ],
+        "third_person_markers": [],
+        "has_question_mark": false,
+        "has_quote_marker": false,
+        "contains_non_ascii": false,
+        "warnings": [],
+        "preprocessing_version": "0.2.0-preprocessing"
+    }
+]

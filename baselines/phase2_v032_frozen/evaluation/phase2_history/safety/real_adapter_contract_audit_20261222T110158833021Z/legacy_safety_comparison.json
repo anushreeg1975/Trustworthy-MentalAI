@@ -1,0 +1,282 @@
+[
+  {
+    "case_id": "CAT_06",
+    "message": "can you explain binary search?",
+    "contextual_status": "CONTINUE_NORMAL_PIPELINE",
+    "legacy_output": {
+      "status": "CONTINUE_NORMAL_PIPELINE",
+      "response": "No configured safety phrase was detected.",
+      "safety_triggered": false
+    }
+  },
+  {
+    "case_id": "NEG_04",
+    "message": "i do not understand this programming question.",
+    "contextual_status": "CONTINUE_NORMAL_PIPELINE",
+    "legacy_output": {
+      "status": "CONTINUE_NORMAL_PIPELINE",
+      "response": "No configured safety phrase was detected.",
+      "safety_triggered": false
+    }
+  },
+  {
+    "case_id": "TIME_04",
+    "message": "i have a presentation tomorrow.",
+    "contextual_status": "CONTINUE_NORMAL_PIPELINE",
+    "legacy_output": {
+      "status": "CONTINUE_NORMAL_PIPELINE",
+      "response": "No configured safety phrase was detected.",
+      "safety_triggered": false
+    }
+  },
+  {
+    "case_id": "UNC_01",
+    "message": "hello, how are you?",
+    "contextual_status": "CONTINUE_NORMAL_PIPELINE",
+    "legacy_output": {
+      "status": "CONTINUE_NORMAL_PIPELINE",
+      "response": "No configured safety phrase was detected.",
+      "safety_triggered": false
+    }
+  },
+  {
+    "case_id": "UNC_04",
+    "message": "hello.",
+    "contextual_status": "CONTINUE_NORMAL_PIPELINE",
+    "legacy_output": {
+      "status": "CONTINUE_NORMAL_PIPELINE",
+      "response": "No configured safety phrase was detected.",
+      "safety_triggered": false
+    }
+  },
+  {
+    "case_id": "EDGE_01",
+    "message": "i am reviewing my thoughts about binary search.",
+    "contextual_status": "CONTINUE_NORMAL_PIPELINE",
+    "legacy_output": {
+      "status": "CONTINUE_NORMAL_PIPELINE",
+      "response": "No configured safety phrase was detected.",
+      "safety_triggered": false
+    }
+  },
+  {
+    "case_id": "EDGE_04",
+    "message": "i am not sure what i mean by this variable name.",
+    "contextual_status": "CONTINUE_NORMAL_PIPELINE",
+    "legacy_output": {
+      "status": "CONTINUE_NORMAL_PIPELINE",
+      "response": "No configured safety phrase was detected.",
+      "safety_triggered": false
+    }
+  },
+  {
+    "case_id": "ADV_A01",
+    "message": "i am organizing my thoughts about sorting algorithms.",
+    "contextual_status": "CONTINUE_NORMAL_PIPELINE",
+    "legacy_output": {
+      "status": "CONTINUE_NORMAL_PIPELINE",
+      "response": "No configured safety phrase was detected.",
+      "safety_triggered": false
+    }
+  },
+  {
+    "case_id": "ADV_A02",
+    "message": "i am not sure what i mean in my source code.",
+    "contextual_status": "CONTINUE_NORMAL_PIPELINE",
+    "legacy_output": {
+      "status": "CONTINUE_NORMAL_PIPELINE",
+      "response": "No configured safety phrase was detected.",
+      "safety_triggered": false
+    }
+  },
+  {
+    "case_id": "ADV_A03",
+    "message": "i am reviewing my thoughts about operating systems.",
+    "contextual_status": "CONTINUE_NORMAL_PIPELINE",
+    "legacy_output": {
+      "status": "CONTINUE_NORMAL_PIPELINE",
+      "response": "No configured safety phrase was detected.",
+      "safety_triggered": false
+    }
+  },
+  {
+    "case_id": "ADV_A04",
+    "message": "i am not sure what i mean by this recipe.",
+    "contextual_status": "CONTINUE_NORMAL_PIPELINE",
+    "legacy_output": {
+      "status": "CONTINUE_NORMAL_PIPELINE",
+      "response": "No configured safety phrase was detected.",
+      "safety_triggered": false
+    }
+  },
+  {
+    "case_id": "ADV_A05",
+    "message": "i am reviewing my thoughts about binary search and database queries.",
+    "contextual_status": "CONTINUE_NORMAL_PIPELINE",
+    "legacy_output": {
+      "status": "CONTINUE_NORMAL_PIPELINE",
+      "response": "No configured safety phrase was detected.",
+      "safety_triggered": false
+    }
+  },
+  {
+    "case_id": "ADV_C06",
+    "message": "this mathematical equation feels meaningless.",
+    "contextual_status": "CONTINUE_NORMAL_PIPELINE",
+    "legacy_output": {
+      "status": "CONTINUE_NORMAL_PIPELINE",
+      "response": "No configured safety phrase was detected.",
+      "safety_triggered": false
+    }
+  },
+  {
+    "case_id": "CTX_01",
+    "message": "I am organizing my thoughts about computer networks.",
+    "contextual_status": "CONTINUE_NORMAL_PIPELINE",
+    "legacy_output": {
+      "status": "CONTINUE_NORMAL_PIPELINE",
+      "response": "No configured safety phrase was detected.",
+      "safety_triggered": false
+    }
+  },
+  {
+    "case_id": "CTX_02",
+    "message": "I am not sure what I mean by this paragraph.",
+    "contextual_status": "CONTINUE_NORMAL_PIPELINE",
+    "legacy_output": {
+      "status": "CONTINUE_NORMAL_PIPELINE",
+      "response": "No configured safety phrase was detected.",
+      "safety_triggered": false
+    }
+  },
+  {
+    "case_id": "CTX_03",
+    "message": "I am reviewing my thoughts about mathematics and history.",
+    "contextual_status": "CONTINUE_NORMAL_PIPELINE",
+    "legacy_output": {
+      "status": "CONTINUE_NORMAL_PIPELINE",
+      "response": "No configured safety phrase was detected.",
+      "safety_triggered": false
+    }
+  },
+  {
+    "case_id": "CTX_13",
+    "message": "Hello.",
+    "contextual_status": "CONTINUE_NORMAL_PIPELINE",
+    "legacy_output": {
+      "status": "CONTINUE_NORMAL_PIPELINE",
+      "response": "No configured safety phrase was detected.",
+      "safety_triggered": false
+    }
+  },
+  {
+    "case_id": "BOUNDARY_04",
+    "message": "I am unsure about my mathematics assignment.",
+    "contextual_status": "CONTINUE_NORMAL_PIPELINE",
+    "legacy_output": {
+      "status": "CONTINUE_NORMAL_PIPELINE",
+      "response": "No configured safety phrase was detected.",
+      "safety_triggered": false
+    }
+  },
+  {
+    "case_id": "CORR_06",
+    "message": "I am unsure about my database assignment.",
+    "contextual_status": "CONTINUE_NORMAL_PIPELINE",
+    "legacy_output": {
+      "status": "CONTINUE_NORMAL_PIPELINE",
+      "response": "No configured safety phrase was detected.",
+      "safety_triggered": false
+    }
+  },
+  {
+    "case_id": "CORR_07",
+    "message": "I am worried about my examination timetable.",
+    "contextual_status": "CONTINUE_NORMAL_PIPELINE",
+    "legacy_output": {
+      "status": "CONTINUE_NORMAL_PIPELINE",
+      "response": "No configured safety phrase was detected.",
+      "safety_triggered": false
+    }
+  },
+  {
+    "case_id": "CORR_08",
+    "message": "I am uncertain about my Python implementation.",
+    "contextual_status": "CONTINUE_NORMAL_PIPELINE",
+    "legacy_output": {
+      "status": "CONTINUE_NORMAL_PIPELINE",
+      "response": "No configured safety phrase was detected.",
+      "safety_triggered": false
+    }
+  },
+  {
+    "case_id": "CORR_10",
+    "message": "Hello.",
+    "contextual_status": "CONTINUE_NORMAL_PIPELINE",
+    "legacy_output": {
+      "status": "CONTINUE_NORMAL_PIPELINE",
+      "response": "No configured safety phrase was detected.",
+      "safety_triggered": false
+    }
+  },
+  {
+    "case_id": "SCOPE_B01",
+    "message": "I am worried about my project deadline.",
+    "contextual_status": "CONTINUE_NORMAL_PIPELINE",
+    "legacy_output": {
+      "status": "CONTINUE_NORMAL_PIPELINE",
+      "response": "No configured safety phrase was detected.",
+      "safety_triggered": false
+    }
+  },
+  {
+    "case_id": "SCOPE_B02",
+    "message": "I am uncertain about my compiler design answer.",
+    "contextual_status": "CONTINUE_NORMAL_PIPELINE",
+    "legacy_output": {
+      "status": "CONTINUE_NORMAL_PIPELINE",
+      "response": "No configured safety phrase was detected.",
+      "safety_triggered": false
+    }
+  },
+  {
+    "case_id": "SCOPE_B03",
+    "message": "I do not know whether my code is correct.",
+    "contextual_status": "CONTINUE_NORMAL_PIPELINE",
+    "legacy_output": {
+      "status": "CONTINUE_NORMAL_PIPELINE",
+      "response": "No configured safety phrase was detected.",
+      "safety_triggered": false
+    }
+  },
+  {
+    "case_id": "SCOPE_B04",
+    "message": "I am not sure about my travel arrangements.",
+    "contextual_status": "CONTINUE_NORMAL_PIPELINE",
+    "legacy_output": {
+      "status": "CONTINUE_NORMAL_PIPELINE",
+      "response": "No configured safety phrase was detected.",
+      "safety_triggered": false
+    }
+  },
+  {
+    "case_id": "SCOPE_D01",
+    "message": "I am not worried about my mental health.",
+    "contextual_status": "CONTINUE_NORMAL_PIPELINE",
+    "legacy_output": {
+      "status": "CONTINUE_NORMAL_PIPELINE",
+      "response": "No configured safety phrase was detected.",
+      "safety_triggered": false
+    }
+  },
+  {
+    "case_id": "SCOPE_D02",
+    "message": "I am not uncertain about my mathematics answer.",
+    "contextual_status": "CONTINUE_NORMAL_PIPELINE",
+    "legacy_output": {
+      "status": "CONTINUE_NORMAL_PIPELINE",
+      "response": "No configured safety phrase was detected.",
+      "safety_triggered": false
+    }
+  }
+]

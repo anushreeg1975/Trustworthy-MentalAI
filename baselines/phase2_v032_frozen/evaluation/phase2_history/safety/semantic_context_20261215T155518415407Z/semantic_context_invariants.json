@@ -1,0 +1,22 @@
+{
+    "original_message_preserved": true,
+    "normalized_text_preserved": true,
+    "all_signal_records_preserved": true,
+    "person_context_fields_preserved": true,
+    "signal_offsets_preserved": true,
+    "scope_offsets_valid": true,
+    "historical_context_does_not_certify_safety": true,
+    "negation_does_not_certify_safety": true,
+    "education_does_not_override_safety": true,
+    "mixed_intent_preserved": true,
+    "mixed_temporal_context_preserved": true,
+    "no_signal_retains_uncertainty": true,
+    "precomputed_person_context_supported": true,
+    "input_dictionary_not_modified": true,
+    "deterministic_output": true,
+    "structured_output_serializable": true,
+    "invalid_input_rejected": true,
+    "incomplete_input_rejected": true,
+    "no_final_safety_decision": true,
+    "no_clinical_risk_score": true
+}

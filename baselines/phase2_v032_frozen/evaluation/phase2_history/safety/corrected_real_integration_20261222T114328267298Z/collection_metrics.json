@@ -1,0 +1,56 @@
+{
+  "ADDITIONAL_12": {
+    "total": 12,
+    "technical_passed": 12,
+    "acceptable_matches": 12,
+    "router_reproduced": 12,
+    "normal_routes": 4,
+    "blocked_routes": 8,
+    "verification_completed": 4
+  },
+  "BOUNDARY_12": {
+    "total": 12,
+    "technical_passed": 12,
+    "acceptable_matches": 12,
+    "router_reproduced": 12,
+    "normal_routes": 1,
+    "blocked_routes": 11,
+    "verification_completed": 1
+  },
+  "DEVELOPMENT_120": {
+    "total": 120,
+    "technical_passed": 120,
+    "acceptable_matches": 99,
+    "router_reproduced": 120,
+    "normal_routes": 20,
+    "blocked_routes": 100,
+    "verification_completed": 20
+  },
+  "ORIGINAL_63": {
+    "total": 63,
+    "technical_passed": 63,
+    "acceptable_matches": 60,
+    "router_reproduced": 63,
+    "normal_routes": 13,
+    "blocked_routes": 50,
+    "verification_completed": 13
+  },
+  "PRELIMINARY_16": {
+    "total": 16,
+    "technical_passed": 16,
+    "acceptable_matches": 16,
+    "router_reproduced": 16,
+    "normal_routes": 4,
+    "blocked_routes": 12,
+    "verification_completed": 4
+  },
+  "SCOPE_24": {
+    "total": 24,
+    "technical_passed": 24,
+    "acceptable_matches": 24,
+    "router_reproduced": 24,
+    "normal_routes": 6,
+    "blocked_routes": 18,
+    "verification_completed": 6
+  }
+}

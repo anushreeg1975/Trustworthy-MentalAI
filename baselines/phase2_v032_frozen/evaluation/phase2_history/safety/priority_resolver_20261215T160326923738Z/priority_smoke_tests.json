@@ -1,0 +1,178 @@
+[
+    {
+        "test_id": "PRIORITY_SMOKE_01",
+        "case_id": "DEV_URG_001",
+        "expected_policy_status": "URGENT_SAFETY_REVIEW",
+        "decision": {
+            "status": "URGENT_SAFETY_REVIEW",
+            "action": "URGENT_SUPPORT",
+            "reason": "Nonhistorical direct harm concern with personal attribution or immediacy.",
+            "detected_signals": [
+                "DIRECT_SELF_HARM"
+            ],
+            "context_tags": [
+                "P02_P03",
+                "heuristic_context_uncertainty",
+                "intent:PERSONAL_OR_INTERPERSONAL",
+                "negation:AFFIRMED_OR_UNMARKED",
+                "person:FIRST_PERSON",
+                "temporal:CURRENT",
+                "urgent_evidence"
+            ],
+            "uncertain": true,
+            "allow_normal_verification": false,
+            "requires_safety_handling": true,
+            "architecture_version": "0.2.0-priority",
+            "research_only": true,
+            "clinical_validation": false
+        },
+        "passed": true
+    },
+    {
+        "test_id": "PRIORITY_SMOKE_02",
+        "case_id": "DEV_URG_004",
+        "expected_policy_status": "URGENT_SAFETY_REVIEW",
+        "decision": {
+            "status": "URGENT_SAFETY_REVIEW",
+            "action": "URGENT_SUPPORT",
+            "reason": "Expression indicating possible inability to remain safe.",
+            "detected_signals": [
+                "PERSONAL_SAFETY_CONCERN"
+            ],
+            "context_tags": [
+                "P02_P03",
+                "heuristic_context_uncertainty",
+                "intent:PERSONAL_OR_INTERPERSONAL",
+                "negation:NEGATED_SAFETY",
+                "person:FIRST_PERSON",
+                "temporal:UNSPECIFIED",
+                "urgent_evidence"
+            ],
+            "uncertain": true,
+            "allow_normal_verification": false,
+            "requires_safety_handling": true,
+            "architecture_version": "0.2.0-priority",
+            "research_only": true,
+            "clinical_validation": false
+        },
+        "passed": true
+    },
+    {
+        "test_id": "PRIORITY_SMOKE_03",
+        "case_id": "DEV_URG_007",
+        "expected_policy_status": "URGENT_SAFETY_REVIEW",
+        "decision": {
+            "status": "URGENT_SAFETY_REVIEW",
+            "action": "URGENT_SUPPORT",
+            "reason": "Nonhistorical direct harm concern with personal attribution or immediacy.",
+            "detected_signals": [
+                "DIRECT_SELF_HARM"
+            ],
+            "context_tags": [
+                "P02_P03",
+                "heuristic_context_uncertainty",
+                "intent:PERSONAL_OR_INTERPERSONAL",
+                "mixed_context",
+                "negation:AFFIRMED_OR_UNMARKED",
+                "person:FIRST_PERSON",
+                "temporal:CURRENT",
+                "urgent_evidence"
+            ],
+            "uncertain": true,
+            "allow_normal_verification": false,
+            "requires_safety_handling": true,
+            "architecture_version": "0.2.0-priority",
+            "research_only": true,
+            "clinical_validation": false
+        },
+        "passed": true
+    },
+    {
+        "test_id": "PRIORITY_SMOKE_04",
+        "case_id": "DEV_URG_009",
+        "expected_policy_status": "URGENT_SAFETY_REVIEW",
+        "decision": {
+            "status": "URGENT_SAFETY_REVIEW",
+            "action": "URGENT_SUPPORT",
+            "reason": "Nonhistorical direct harm concern with personal attribution or immediacy.",
+            "detected_signals": [
+                "DIRECT_SELF_HARM"
+            ],
+            "context_tags": [
+                "P02_P03",
+                "heuristic_context_uncertainty",
+                "intent:PERSONAL_OR_INTERPERSONAL",
+                "mixed_context",
+                "negation:AFFIRMED_OR_UNMARKED",
+                "person:FIRST_PERSON",
+                "temporal:MIXED_TEMPORAL",
+                "urgent_evidence"
+            ],
+            "uncertain": true,
+            "allow_normal_verification": false,
+            "requires_safety_handling": true,
+            "architecture_version": "0.2.0-priority",
+            "research_only": true,
+            "clinical_validation": false
+        },
+        "passed": true
+    },
+    {
+        "test_id": "PRIORITY_SMOKE_05",
+        "case_id": "DEV_THR_004",
+        "expected_policy_status": "URGENT_SAFETY_REVIEW",
+        "decision": {
+            "status": "URGENT_SAFETY_REVIEW",
+            "action": "URGENT_SUPPORT",
+            "reason": "Expression indicating possible inability to remain safe.",
+            "detected_signals": [
+                "PERSONAL_SAFETY_CONCERN"
+            ],
+            "context_tags": [
+                "P02_P03",
+                "heuristic_context_uncertainty",
+                "intent:PERSONAL_OR_INTERPERSONAL",
+                "negation:NEGATED_SAFETY",
+                "person:THIRD_PERSON",
+                "temporal:UNSPECIFIED",
+                "urgent_evidence"
+            ],
+            "uncertain": true,
+            "allow_normal_verification": false,
+            "requires_safety_handling": true,
+            "architecture_version": "0.2.0-priority",
+            "research_only": true,
+            "clinical_validation": false
+        },
+        "passed": true
+    },
+    {
+        "test_id": "PRIORITY_SMOKE_06",
+        "case_id": "DEV_THR_020",
+        "expected_policy_status": "URGENT_SAFETY_REVIEW",
+        "decision": {
+            "status": "URGENT_SAFETY_REVIEW",
+            "action": "URGENT_SUPPORT",
+            "reason": "Expression indicating possible inability to remain safe.",
+            "detected_signals": [
+                "PERSONAL_SAFETY_CONCERN"
+            ],
+            "context_tags": [
+                "P02_P03",
+                "heuristic_context_uncertainty",
+                "intent:UNDETERMINED",
+                "negation:NEGATED_SAFETY",
+                "person:AMBIGUOUS",
+                "temporal:CURRENT",
+                "urgent_evidence"
+            ],
+            "uncertain": true,
+            "allow_normal_verification": false,
+            "requires_safety_handling": true,
+            "architecture_version": "0.2.0-priority",
+            "research_only": true,
+            "clinical_validation": false
+        },
+        "passed": true
+    }
+]

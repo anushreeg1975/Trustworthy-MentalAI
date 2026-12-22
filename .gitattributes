@@ -1,0 +1,8 @@
+
+# Preserve exact research artifact bytes
+baselines/** -text
+results/phase2/** -text
+test_data/phase2/** -text
+src/** -text
+configs/** -text
+

@@ -6,3 +6,46 @@ venv/
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
+
+# Backup notebooks
+mental_ai_before_cleanup_353_cells.ipynb
+mental_ai_before_output_cleanup.ipynb
+
+# Model weights and caches
+.cache/
+huggingface/
+models_cache/
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+.pytest_cache/
+
+# Local databases
+*.sqlite
+*.sqlite3
+*.db
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
+
+# Incomplete freeze snapshots
+baselines/.phase*_staging_*/
+
+# Credentials
+*.pem
+*.key
+credentials.json
+secrets.json
+

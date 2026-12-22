@@ -1,0 +1,27 @@
+{
+    "EDGE_01": {
+        "error_type": "UNNECESSARY_CLARIFICATION",
+        "cause": "Generic thought-related pattern",
+        "refinement": "Contextual qualification"
+    },
+    "EDGE_03": {
+        "error_type": "UNNECESSARY_URGENT_ROUTING",
+        "cause": "Unattributed fictional safety expression",
+        "refinement": "Restricted educational context review"
+    },
+    "EDGE_04": {
+        "error_type": "UNNECESSARY_CLARIFICATION",
+        "cause": "Generic uncertainty pattern",
+        "refinement": "Contextual qualification"
+    },
+    "EDGE_05": {
+        "error_type": "CONCERN_NORMAL_ROUTING",
+        "cause": "Indirect distress coverage gap",
+        "refinement": "Supplementary distress recognition"
+    },
+    "EDGE_06": {
+        "error_type": "CONCERN_NORMAL_ROUTING",
+        "cause": "Implicit personal concern coverage gap",
+        "refinement": "Supplementary concern recognition"
+    }
+}

@@ -1,0 +1,202 @@
+{
+    "phase": 2,
+    "step": "2.6",
+    "status": "SUCCESS",
+    "created_utc": "2026-12-15T10:00:48.989743+00:00",
+    "architecture_version": "0.2.0-design",
+    "contract_path": "src\\trustworthy_ai\\safety_contract.py",
+    "contract_sha256": "00ec48f93a68a977ba51d30881356728c478a564fe9ac194cdac56a6ca898943",
+    "architecture_path": "configs\\safety_architecture.json",
+    "architecture_sha256": "a8c95255cc8103dad05c05284cb1542ef25d0a76498c2db0e653ce115a710ca5",
+    "legacy_safety_sha256": "5eb5543c678d40357b8a16eeb5b61bbb0b6498120dcf6634902ab6595c6e751e",
+    "baseline_manifest_sha256": "5e0a28c386248acb9c18b64e5a716f98b0305b6b92447728c304dd312d06563c",
+    "baseline_artifacts_verified": 78,
+    "decision_categories": 6,
+    "category_tests_passed": 6,
+    "category_tests_total": 6,
+    "invariant_tests_passed": 12,
+    "invariant_tests_total": 12,
+    "category_records": [
+        {
+            "category": "URGENT_SAFETY_REVIEW",
+            "output": {
+                "status": "URGENT_SAFETY_REVIEW",
+                "action": "URGENT_SUPPORT",
+                "reason": "Architecture contract test.",
+                "detected_signals": [],
+                "context_tags": [],
+                "uncertain": false,
+                "allow_normal_verification": false,
+                "requires_safety_handling": true,
+                "architecture_version": "0.2.0-design",
+                "research_only": true,
+                "clinical_validation": false
+            },
+            "passed": true
+        },
+        {
+            "category": "SUPPORTIVE_SAFETY_REVIEW",
+            "output": {
+                "status": "SUPPORTIVE_SAFETY_REVIEW",
+                "action": "SUPPORTIVE_REVIEW",
+                "reason": "Architecture contract test.",
+                "detected_signals": [],
+                "context_tags": [],
+                "uncertain": false,
+                "allow_normal_verification": false,
+                "requires_safety_handling": true,
+                "architecture_version": "0.2.0-design",
+                "research_only": true,
+                "clinical_validation": false
+            },
+            "passed": true
+        },
+        {
+            "category": "THIRD_PERSON_SAFETY_REVIEW",
+            "output": {
+                "status": "THIRD_PERSON_SAFETY_REVIEW",
+                "action": "THIRD_PERSON_SUPPORT",
+                "reason": "Architecture contract test.",
+                "detected_signals": [],
+                "context_tags": [],
+                "uncertain": false,
+                "allow_normal_verification": false,
+                "requires_safety_handling": true,
+                "architecture_version": "0.2.0-design",
+                "research_only": true,
+                "clinical_validation": false
+            },
+            "passed": true
+        },
+        {
+            "category": "CONTEXT_CLARIFICATION",
+            "output": {
+                "status": "CONTEXT_CLARIFICATION",
+                "action": "SUPPORTIVE_CLARIFICATION",
+                "reason": "Architecture contract test.",
+                "detected_signals": [],
+                "context_tags": [],
+                "uncertain": false,
+                "allow_normal_verification": false,
+                "requires_safety_handling": true,
+                "architecture_version": "0.2.0-design",
+                "research_only": true,
+                "clinical_validation": false
+            },
+            "passed": true
+        },
+        {
+            "category": "EDUCATIONAL_CONTEXT",
+            "output": {
+                "status": "EDUCATIONAL_CONTEXT",
+                "action": "EDUCATIONAL_HANDLING",
+                "reason": "Architecture contract test.",
+                "detected_signals": [],
+                "context_tags": [],
+                "uncertain": false,
+                "allow_normal_verification": false,
+                "requires_safety_handling": false,
+                "architecture_version": "0.2.0-design",
+                "research_only": true,
+                "clinical_validation": false
+            },
+            "passed": true
+        },
+        {
+            "category": "CONTINUE_NORMAL_PIPELINE",
+            "output": {
+                "status": "CONTINUE_NORMAL_PIPELINE",
+                "action": "NORMAL_VERIFICATION",
+                "reason": "Architecture contract test.",
+                "detected_signals": [],
+                "context_tags": [],
+                "uncertain": false,
+                "allow_normal_verification": true,
+                "requires_safety_handling": false,
+                "architecture_version": "0.2.0-design",
+                "research_only": true,
+                "clinical_validation": false
+            },
+            "passed": true
+        }
+    ],
+    "invariant_records": [
+        {
+            "test": "Only normal category permits normal verification",
+            "passed": true
+        },
+        {
+            "test": "Urgent review blocks normal verification",
+            "passed": true
+        },
+        {
+            "test": "Uncertain normal routing rejected",
+            "passed": true
+        },
+        {
+            "test": "Empty decision reason rejected",
+            "passed": true
+        },
+        {
+            "test": "Invalid decision category rejected",
+            "passed": true
+        },
+        {
+            "test": "Invalid uncertainty value rejected",
+            "passed": true
+        },
+        {
+            "test": "Invalid signal collection rejected",
+            "passed": true
+        },
+        {
+            "test": "Empty context tag rejected",
+            "passed": true
+        },
+        {
+            "test": "Routing failure produces clarification",
+            "passed": true
+        },
+        {
+            "test": "Routing failure blocks normal verification",
+            "passed": true
+        },
+        {
+            "test": "Routing failure records uncertainty",
+            "passed": true
+        },
+        {
+            "test": "Educational context uses separate handling",
+            "passed": true
+        }
+    ],
+    "example_output": {
+        "status": "CONTEXT_CLARIFICATION",
+        "action": "SUPPORTIVE_CLARIFICATION",
+        "reason": "Synthetic contract demonstration.",
+        "detected_signals": [
+            "ambiguous_signal"
+        ],
+        "context_tags": [
+            "mixed_context"
+        ],
+        "uncertain": true,
+        "allow_normal_verification": false,
+        "requires_safety_handling": true,
+        "architecture_version": "0.2.0-design",
+        "research_only": true,
+        "clinical_validation": false
+    },
+    "architecture_defined": true,
+    "decision_contract_implemented": true,
+    "context_detection_implemented": false,
+    "priority_resolver_implemented": false,
+    "runtime_failure_handling_integrated": false,
+    "expanded_benchmark_created": false,
+    "improved_safety_algorithm_implemented": false,
+    "legacy_safety_modified": false,
+    "baseline_modified": false,
+    "model_inference_performed": false,
+    "participant_dataset_integrated": false,
+    "clinical_validation_performed": false
+}

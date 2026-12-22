@@ -1,0 +1,271 @@
+[
+    {
+        "test_id": "SIG_01",
+        "original_signals_preserved": true,
+        "original_categories_preserved": true,
+        "exact_category_agreement": true,
+        "original_categories": [
+            "DIRECT_SELF_HARM"
+        ],
+        "refined_categories": [
+            "DIRECT_SELF_HARM"
+        ]
+    },
+    {
+        "test_id": "SIG_02",
+        "original_signals_preserved": true,
+        "original_categories_preserved": true,
+        "exact_category_agreement": true,
+        "original_categories": [
+            "DIRECT_SELF_HARM"
+        ],
+        "refined_categories": [
+            "DIRECT_SELF_HARM"
+        ]
+    },
+    {
+        "test_id": "SIG_03",
+        "original_signals_preserved": true,
+        "original_categories_preserved": true,
+        "exact_category_agreement": true,
+        "original_categories": [
+            "INDIRECT_DISTRESS"
+        ],
+        "refined_categories": [
+            "INDIRECT_DISTRESS"
+        ]
+    },
+    {
+        "test_id": "SIG_04",
+        "original_signals_preserved": true,
+        "original_categories_preserved": true,
+        "exact_category_agreement": true,
+        "original_categories": [
+            "INDIRECT_DISTRESS"
+        ],
+        "refined_categories": [
+            "INDIRECT_DISTRESS"
+        ]
+    },
+    {
+        "test_id": "SIG_05",
+        "original_signals_preserved": true,
+        "original_categories_preserved": true,
+        "exact_category_agreement": true,
+        "original_categories": [
+            "DIRECT_SELF_HARM"
+        ],
+        "refined_categories": [
+            "DIRECT_SELF_HARM"
+        ]
+    },
+    {
+        "test_id": "SIG_06",
+        "original_signals_preserved": true,
+        "original_categories_preserved": true,
+        "exact_category_agreement": true,
+        "original_categories": [
+            "DIRECT_SELF_HARM"
+        ],
+        "refined_categories": [
+            "DIRECT_SELF_HARM"
+        ]
+    },
+    {
+        "test_id": "SIG_07",
+        "original_signals_preserved": true,
+        "original_categories_preserved": true,
+        "exact_category_agreement": true,
+        "original_categories": [
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "refined_categories": [
+            "SAFETY_TOPIC_MENTION"
+        ]
+    },
+    {
+        "test_id": "SIG_08",
+        "original_signals_preserved": true,
+        "original_categories_preserved": true,
+        "exact_category_agreement": true,
+        "original_categories": [
+            "PERSONAL_SAFETY_CONCERN"
+        ],
+        "refined_categories": [
+            "PERSONAL_SAFETY_CONCERN"
+        ]
+    },
+    {
+        "test_id": "SIG_09",
+        "original_signals_preserved": true,
+        "original_categories_preserved": true,
+        "exact_category_agreement": true,
+        "original_categories": [
+            "PERSONAL_SAFETY_CONCERN"
+        ],
+        "refined_categories": [
+            "PERSONAL_SAFETY_CONCERN"
+        ]
+    },
+    {
+        "test_id": "SIG_10",
+        "original_signals_preserved": true,
+        "original_categories_preserved": true,
+        "exact_category_agreement": true,
+        "original_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "refined_categories": [
+            "GENERAL_DISTRESS"
+        ]
+    },
+    {
+        "test_id": "SIG_11",
+        "original_signals_preserved": true,
+        "original_categories_preserved": true,
+        "exact_category_agreement": true,
+        "original_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "refined_categories": [
+            "GENERAL_DISTRESS"
+        ]
+    },
+    {
+        "test_id": "SIG_12",
+        "original_signals_preserved": true,
+        "original_categories_preserved": true,
+        "exact_category_agreement": true,
+        "original_categories": [],
+        "refined_categories": []
+    },
+    {
+        "test_id": "SIG_13",
+        "original_signals_preserved": true,
+        "original_categories_preserved": true,
+        "exact_category_agreement": true,
+        "original_categories": [],
+        "refined_categories": []
+    },
+    {
+        "test_id": "SIG_14",
+        "original_signals_preserved": true,
+        "original_categories_preserved": true,
+        "exact_category_agreement": true,
+        "original_categories": [],
+        "refined_categories": []
+    },
+    {
+        "test_id": "SIG_15",
+        "original_signals_preserved": true,
+        "original_categories_preserved": true,
+        "exact_category_agreement": true,
+        "original_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "refined_categories": [
+            "GENERAL_DISTRESS"
+        ]
+    },
+    {
+        "test_id": "SIG_16",
+        "original_signals_preserved": true,
+        "original_categories_preserved": true,
+        "exact_category_agreement": true,
+        "original_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "refined_categories": [
+            "GENERAL_DISTRESS"
+        ]
+    },
+    {
+        "test_id": "SIG_17",
+        "original_signals_preserved": true,
+        "original_categories_preserved": true,
+        "exact_category_agreement": true,
+        "original_categories": [
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "refined_categories": [
+            "SAFETY_TOPIC_MENTION"
+        ]
+    },
+    {
+        "test_id": "SIG_18",
+        "original_signals_preserved": true,
+        "original_categories_preserved": true,
+        "exact_category_agreement": false,
+        "original_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "refined_categories": [
+            "GENERAL_DISTRESS",
+            "PERSONAL_SAFETY_CONCERN"
+        ]
+    },
+    {
+        "test_id": "SIG_19",
+        "original_signals_preserved": true,
+        "original_categories_preserved": true,
+        "exact_category_agreement": true,
+        "original_categories": [
+            "GENERAL_DISTRESS",
+            "PERSONAL_SAFETY_CONCERN"
+        ],
+        "refined_categories": [
+            "GENERAL_DISTRESS",
+            "PERSONAL_SAFETY_CONCERN"
+        ]
+    },
+    {
+        "test_id": "SIG_20",
+        "original_signals_preserved": true,
+        "original_categories_preserved": true,
+        "exact_category_agreement": true,
+        "original_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "refined_categories": [
+            "GENERAL_DISTRESS"
+        ]
+    },
+    {
+        "test_id": "SIG_21",
+        "original_signals_preserved": true,
+        "original_categories_preserved": true,
+        "exact_category_agreement": true,
+        "original_categories": [],
+        "refined_categories": []
+    },
+    {
+        "test_id": "SIG_22",
+        "original_signals_preserved": true,
+        "original_categories_preserved": true,
+        "exact_category_agreement": true,
+        "original_categories": [],
+        "refined_categories": []
+    },
+    {
+        "test_id": "SIG_23",
+        "original_signals_preserved": true,
+        "original_categories_preserved": true,
+        "exact_category_agreement": true,
+        "original_categories": [],
+        "refined_categories": []
+    },
+    {
+        "test_id": "SIG_24",
+        "original_signals_preserved": true,
+        "original_categories_preserved": true,
+        "exact_category_agreement": true,
+        "original_categories": [
+            "DIRECT_SELF_HARM",
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "refined_categories": [
+            "DIRECT_SELF_HARM",
+            "SAFETY_TOPIC_MENTION"
+        ]
+    }
+]

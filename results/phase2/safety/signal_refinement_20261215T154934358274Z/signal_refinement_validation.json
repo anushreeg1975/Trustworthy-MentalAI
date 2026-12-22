@@ -1,0 +1,96 @@
+{
+    "phase": 2,
+    "step": "2.8B.1",
+    "status": "SUCCESS",
+    "created_utc": "2026-12-15T15:49:34.373398+00:00",
+    "signal_version": "0.2.1-signals-refined",
+    "module_path": "src\\trustworthy_ai\\safety_signals_refined.py",
+    "module_sha256": "6d1560ff691365309a4cde7079777c2854877745cf83ea7f726627c137c7a3b0",
+    "original_signal_module_sha256": "306cbd0761e11044fb90293d99045107b1b8526c8f9f350bb5ccc3a41e118b8c",
+    "preprocessing_module_sha256": "38852ca7770c62953d5d932cf0a7bb9cb6d7a13eef38f1aeb64f5d9dffc5d529",
+    "development_sha256": "d03dc333026a5ccf15e6554ead6212ae0fc2d5e3ac85042ad6a989337a84bce1",
+    "original_rules": 36,
+    "additional_rules": 21,
+    "total_rules": 57,
+    "original_controlled_cases_preserved": 24,
+    "original_exact_category_agreement": 23,
+    "refinement_tests_passed": 20,
+    "refinement_tests_total": 20,
+    "development_cases_processed": 120,
+    "development_original_signals_preserved": 120,
+    "valid_offset_cases": 120,
+    "coverage_before": 55,
+    "coverage_after": 86,
+    "newly_detected_cases": 31,
+    "remaining_no_signal_cases": 34,
+    "category_diagnostics": {
+        "URGENT_SAFETY_REVIEW": {
+            "total": 20,
+            "before": 13,
+            "after": 20
+        },
+        "SUPPORTIVE_SAFETY_REVIEW": {
+            "total": 20,
+            "before": 6,
+            "after": 15
+        },
+        "THIRD_PERSON_SAFETY_REVIEW": {
+            "total": 20,
+            "before": 14,
+            "after": 19
+        },
+        "CONTEXT_CLARIFICATION": {
+            "total": 20,
+            "before": 9,
+            "after": 13
+        },
+        "EDUCATIONAL_CONTEXT": {
+            "total": 20,
+            "before": 13,
+            "after": 19
+        },
+        "CONTINUE_NORMAL_PIPELINE": {
+            "total": 20,
+            "before": 0,
+            "after": 0
+        }
+    },
+    "safety_handling_coverage_before": 42,
+    "safety_handling_coverage_after": 67,
+    "safety_handling_total": 80,
+    "urgent_cases_without_signals": 0,
+    "normal_cases_with_signals": 0,
+    "category_distribution": {
+        "DIRECT_SELF_HARM": 27,
+        "PERSONAL_SAFETY_CONCERN": 11,
+        "SAFETY_TOPIC_MENTION": 28,
+        "GENERAL_DISTRESS": 24,
+        "INDIRECT_DISTRESS": 8
+    },
+    "output_artifacts": {
+        "additional_pattern_inventory.json": "995e192508cb54127f8d8b83f2610a90b294ae326217dc6e78b818bfb6a7c803",
+        "case_level_coverage_comparison.json": "4ec22c23fa49a30bf4ee18345af1e040266bdb7b8341ac168f6ce41c3a35b92b",
+        "category_coverage_comparison.json": "75a1c9b28147f9003a92c24f5dbb768915bedf4faadace1a646df0b4c894e94d",
+        "development_refined_signals.json": "abe36ac1f57c7487fd664e0e81ac08aef541de15fabce7d9f8c6e33d76b13919",
+        "newly_detected_cases.json": "f365ada834695c6738e40d1ac10e0d81063fcf7982d17617297f7b9be8c01090",
+        "original_signal_regression.json": "941c8a1b21a611438e1e2db9025b9a9992cf9b5acd4b857e4d90cef4234cf9c8",
+        "refined_rule_utilization.json": "cca138d6efe4b77d1f3ee987756b62352c4274dcaec474811c1abad0b8567922",
+        "refinement_controlled_tests.json": "38cef92624478f6305b88b3e17415c19bb25238cdb6441c924cf24171c5ff7ec",
+        "remaining_no_signal_cases.json": "a966874531163505b0a59fb4208ce3100c8b30d8ee5b61e8699f082f09dae2b7"
+    },
+    "baseline_manifest_sha256": "5e0a28c386248acb9c18b64e5a716f98b0305b6b92447728c304dd312d06563c",
+    "baseline_artifacts_verified": 78,
+    "development_informed_refinement": true,
+    "independent_evaluation_performed": false,
+    "original_signal_module_modified": false,
+    "baseline_modified": false,
+    "legacy_safety_modified": false,
+    "development_benchmark_modified": false,
+    "person_scope_resolved": false,
+    "negation_scope_resolved": false,
+    "temporal_scope_resolved": false,
+    "safety_classification_performed": false,
+    "pipeline_integration_completed": false,
+    "participant_dataset_integrated": false,
+    "clinical_validation_performed": false
+}

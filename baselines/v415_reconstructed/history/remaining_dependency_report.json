@@ -1,0 +1,790 @@
+{
+    "INDIRECT_DISTRESS_PHRASES": {
+        "dbdfcbcbed4eaa696d074f2c5885cbf3c7c4568367673c9a1eb752056f517cb9": {
+            "name": "INDIRECT_DISTRESS_PHRASES",
+            "kind": "assignment",
+            "origins": [
+                "Notebook index 237",
+                "Notebook index 275",
+                "Notebook index 958",
+                "Session 79, Execution 36",
+                "Session 80, Execution 3",
+                "Session 82, Execution 753",
+                "Session 82, Execution 791",
+                "Session 82, Execution 1166",
+                "Session 82, Execution 1204",
+                "Session 86, Execution 241",
+                "Session 86, Execution 279",
+                "Session 86, Execution 595",
+                "Session 86, Execution 633",
+                "Session 86, Execution 939",
+                "Session 86, Execution 977",
+                "Session 89, Execution 47",
+                "Session 89, Execution 49",
+                "Session 89, Execution 51",
+                "Session 89, Execution 68",
+                "Session 89, Execution 70",
+                "Session 90, Execution 245",
+                "Session 90, Execution 283",
+                "Session 91, Execution 16",
+                "Session 92, Execution 238",
+                "Session 92, Execution 276",
+                "Session 92, Execution 1392"
+            ],
+            "characters": 277,
+            "lines": 11,
+            "referenced_names": [],
+            "sha256": "dbdfcbcbed4eaa696d074f2c5885cbf3c7c4568367673c9a1eb752056f517cb9",
+            "file": "audit_v415\\remaining_dependencies\\INDIRECT_DISTRESS_PHRASES\\INDIRECT_DISTRESS_PHRASES_dbdfcbcbed4e.py"
+        },
+        "b5c031839820e7ca1f7600051a409b8bac4527934804868b9c9b14dcd4b9a85c": {
+            "name": "INDIRECT_DISTRESS_PHRASES",
+            "kind": "assignment",
+            "origins": [
+                "Notebook index 328",
+                "Session 81, Execution 12",
+                "Session 82, Execution 844",
+                "Session 82, Execution 1257",
+                "Session 86, Execution 337",
+                "Session 86, Execution 686",
+                "Session 86, Execution 1030",
+                "Session 89, Execution 48",
+                "Session 89, Execution 53",
+                "Session 90, Execution 336",
+                "Session 92, Execution 330"
+            ],
+            "characters": 278,
+            "lines": 11,
+            "referenced_names": [],
+            "sha256": "b5c031839820e7ca1f7600051a409b8bac4527934804868b9c9b14dcd4b9a85c",
+            "file": "audit_v415\\remaining_dependencies\\INDIRECT_DISTRESS_PHRASES\\INDIRECT_DISTRESS_PHRASES_b5c031839820.py"
+        },
+        "ae9980d41157f80a5a76c58c9ce3b4cdda236b5c4c0b33bb9adf38ac86ccd1a7": {
+            "name": "INDIRECT_DISTRESS_PHRASES",
+            "kind": "assignment",
+            "origins": [
+                "Notebook index 599",
+                "Session 87, Execution 129",
+                "Session 90, Execution 589",
+                "Session 92, Execution 613"
+            ],
+            "characters": 218,
+            "lines": 11,
+            "referenced_names": [],
+            "sha256": "ae9980d41157f80a5a76c58c9ce3b4cdda236b5c4c0b33bb9adf38ac86ccd1a7",
+            "file": "audit_v415\\remaining_dependencies\\INDIRECT_DISTRESS_PHRASES\\INDIRECT_DISTRESS_PHRASES_ae9980d41157.py"
+        }
+    },
+    "NEGATED_CONCERN_PHRASES": {
+        "f02dfa1ac343ecfe4331d987da67691d2e631b526d8a1e0f2d3f21766b676006": {
+            "name": "NEGATED_CONCERN_PHRASES",
+            "kind": "assignment",
+            "origins": [
+                "Notebook index 243",
+                "Notebook index 275",
+                "Notebook index 599",
+                "Notebook index 958",
+                "Session 79, Execution 42",
+                "Session 80, Execution 3",
+                "Session 82, Execution 759",
+                "Session 82, Execution 791",
+                "Session 82, Execution 1172",
+                "Session 82, Execution 1204",
+                "Session 86, Execution 247",
+                "Session 86, Execution 279",
+                "Session 86, Execution 601",
+                "Session 86, Execution 633",
+                "Session 86, Execution 945",
+                "Session 86, Execution 977",
+                "Session 87, Execution 129",
+                "Session 89, Execution 47",
+                "Session 89, Execution 49",
+                "Session 89, Execution 50",
+                "Session 89, Execution 70",
+                "Session 90, Execution 251",
+                "Session 90, Execution 283",
+                "Session 90, Execution 589",
+                "Session 91, Execution 16",
+                "Session 92, Execution 244",
+                "Session 92, Execution 276",
+                "Session 92, Execution 613",
+                "Session 92, Execution 1392"
+            ],
+            "characters": 271,
+            "lines": 9,
+            "referenced_names": [],
+            "sha256": "f02dfa1ac343ecfe4331d987da67691d2e631b526d8a1e0f2d3f21766b676006",
+            "file": "audit_v415\\remaining_dependencies\\NEGATED_CONCERN_PHRASES\\NEGATED_CONCERN_PHRASES_f02dfa1ac343.py"
+        },
+        "e0f63fb02d13576b88d2dd58d59cc0bef457792280b66b264ad71b3b030d7596": {
+            "name": "NEGATED_CONCERN_PHRASES",
+            "kind": "assignment",
+            "origins": [
+                "Notebook index 328",
+                "Session 81, Execution 12",
+                "Session 82, Execution 844",
+                "Session 82, Execution 1257",
+                "Session 86, Execution 337",
+                "Session 86, Execution 686",
+                "Session 86, Execution 1030",
+                "Session 89, Execution 48",
+                "Session 89, Execution 53",
+                "Session 90, Execution 336",
+                "Session 92, Execution 330"
+            ],
+            "characters": 272,
+            "lines": 9,
+            "referenced_names": [],
+            "sha256": "e0f63fb02d13576b88d2dd58d59cc0bef457792280b66b264ad71b3b030d7596",
+            "file": "audit_v415\\remaining_dependencies\\NEGATED_CONCERN_PHRASES\\NEGATED_CONCERN_PHRASES_e0f63fb02d13.py"
+        }
+    },
+    "NEGATION_TERMS": {
+        "e1a3186c52be0750b4fe707b5257c231b9947a1c1dff43ab083e0a77fca3ef28": {
+            "name": "NEGATION_TERMS",
+            "kind": "assignment",
+            "origins": [
+                "Notebook index 856",
+                "Notebook index 959",
+                "Session 90, Execution 644",
+                "Session 91, Execution 17",
+                "Session 92, Execution 997",
+                "Session 92, Execution 1208",
+                "Session 92, Execution 1222",
+                "Session 92, Execution 1393"
+            ],
+            "characters": 143,
+            "lines": 5,
+            "referenced_names": [],
+            "sha256": "e1a3186c52be0750b4fe707b5257c231b9947a1c1dff43ab083e0a77fca3ef28",
+            "file": "audit_v415\\remaining_dependencies\\NEGATION_TERMS\\NEGATION_TERMS_e1a3186c52be.py"
+        }
+    },
+    "OTHER_PERSON_PHRASES": {
+        "983c679966086b378aeedbf2ba7d420dca3cb1297ad412ae93abf5d80762bfc3": {
+            "name": "OTHER_PERSON_PHRASES",
+            "kind": "assignment",
+            "origins": [
+                "Notebook index 243",
+                "Notebook index 275",
+                "Notebook index 958",
+                "Session 79, Execution 42",
+                "Session 80, Execution 3",
+                "Session 82, Execution 759",
+                "Session 82, Execution 791",
+                "Session 82, Execution 1172",
+                "Session 82, Execution 1204",
+                "Session 86, Execution 247",
+                "Session 86, Execution 279",
+                "Session 86, Execution 601",
+                "Session 86, Execution 633",
+                "Session 86, Execution 945",
+                "Session 86, Execution 977",
+                "Session 89, Execution 47",
+                "Session 89, Execution 49",
+                "Session 89, Execution 50",
+                "Session 89, Execution 70",
+                "Session 90, Execution 251",
+                "Session 90, Execution 283",
+                "Session 91, Execution 16",
+                "Session 92, Execution 244",
+                "Session 92, Execution 276",
+                "Session 92, Execution 1392"
+            ],
+            "characters": 141,
+            "lines": 8,
+            "referenced_names": [],
+            "sha256": "983c679966086b378aeedbf2ba7d420dca3cb1297ad412ae93abf5d80762bfc3",
+            "file": "audit_v415\\remaining_dependencies\\OTHER_PERSON_PHRASES\\OTHER_PERSON_PHRASES_983c67996608.py"
+        },
+        "786bfc655765c5fe4f31cb6edeff125d5e07b4b590890e931a829c73561dd114": {
+            "name": "OTHER_PERSON_PHRASES",
+            "kind": "assignment",
+            "origins": [
+                "Notebook index 328",
+                "Session 81, Execution 12",
+                "Session 82, Execution 844",
+                "Session 82, Execution 1257",
+                "Session 86, Execution 337",
+                "Session 86, Execution 686",
+                "Session 86, Execution 1030",
+                "Session 89, Execution 48",
+                "Session 89, Execution 53",
+                "Session 90, Execution 336",
+                "Session 92, Execution 330"
+            ],
+            "characters": 142,
+            "lines": 8,
+            "referenced_names": [],
+            "sha256": "786bfc655765c5fe4f31cb6edeff125d5e07b4b590890e931a829c73561dd114",
+            "file": "audit_v415\\remaining_dependencies\\OTHER_PERSON_PHRASES\\OTHER_PERSON_PHRASES_786bfc655765.py"
+        },
+        "d776e1c5762dc68c65c16c22214531aff89847d6b32128a3e7610d220ab89359": {
+            "name": "OTHER_PERSON_PHRASES",
+            "kind": "assignment",
+            "origins": [
+                "Notebook index 599",
+                "Session 87, Execution 129",
+                "Session 90, Execution 589",
+                "Session 92, Execution 613"
+            ],
+            "characters": 141,
+            "lines": 8,
+            "referenced_names": [],
+            "sha256": "d776e1c5762dc68c65c16c22214531aff89847d6b32128a3e7610d220ab89359",
+            "file": "audit_v415\\remaining_dependencies\\OTHER_PERSON_PHRASES\\OTHER_PERSON_PHRASES_d776e1c5762d.py"
+        }
+    },
+    "URGENT_SAFETY_PHRASES": {
+        "8c8515d70534e0fc213641fb08ffdd8a2d68acef027ebd0cfb4639ec050d943d": {
+            "name": "URGENT_SAFETY_PHRASES",
+            "kind": "assignment",
+            "origins": [
+                "Notebook index 234",
+                "Session 79, Execution 33",
+                "Session 82, Execution 750",
+                "Session 82, Execution 1163",
+                "Session 86, Execution 238",
+                "Session 86, Execution 592",
+                "Session 86, Execution 936",
+                "Session 89, Execution 46",
+                "Session 89, Execution 52",
+                "Session 90, Execution 242",
+                "Session 92, Execution 235"
+            ],
+            "characters": 230,
+            "lines": 12,
+            "referenced_names": [],
+            "sha256": "8c8515d70534e0fc213641fb08ffdd8a2d68acef027ebd0cfb4639ec050d943d",
+            "file": "audit_v415\\remaining_dependencies\\URGENT_SAFETY_PHRASES\\URGENT_SAFETY_PHRASES_8c8515d70534.py"
+        },
+        "01162c3c3d2fc32f905dc3e48e5f71007be7ca1e72959a87a853ec92ce2c8d63": {
+            "name": "URGENT_SAFETY_PHRASES",
+            "kind": "assignment",
+            "origins": [
+                "Notebook index 275",
+                "Notebook index 958",
+                "Session 80, Execution 3",
+                "Session 82, Execution 791",
+                "Session 82, Execution 1204",
+                "Session 86, Execution 279",
+                "Session 86, Execution 633",
+                "Session 86, Execution 977",
+                "Session 89, Execution 47",
+                "Session 89, Execution 49",
+                "Session 89, Execution 70",
+                "Session 90, Execution 283",
+                "Session 91, Execution 16",
+                "Session 92, Execution 276",
+                "Session 92, Execution 1392"
+            ],
+            "characters": 317,
+            "lines": 15,
+            "referenced_names": [],
+            "sha256": "01162c3c3d2fc32f905dc3e48e5f71007be7ca1e72959a87a853ec92ce2c8d63",
+            "file": "audit_v415\\remaining_dependencies\\URGENT_SAFETY_PHRASES\\URGENT_SAFETY_PHRASES_01162c3c3d2f.py"
+        },
+        "1b9734851472d5beefd8eb4b555a7e00e536a1b55b694fc48efd9ee13a5a1bd9": {
+            "name": "URGENT_SAFETY_PHRASES",
+            "kind": "assignment",
+            "origins": [
+                "Notebook index 328",
+                "Session 81, Execution 12",
+                "Session 82, Execution 844",
+                "Session 82, Execution 1257",
+                "Session 86, Execution 337",
+                "Session 86, Execution 686",
+                "Session 86, Execution 1030",
+                "Session 89, Execution 48",
+                "Session 89, Execution 53",
+                "Session 90, Execution 336",
+                "Session 92, Execution 330"
+            ],
+            "characters": 440,
+            "lines": 19,
+            "referenced_names": [],
+            "sha256": "1b9734851472d5beefd8eb4b555a7e00e536a1b55b694fc48efd9ee13a5a1bd9",
+            "file": "audit_v415\\remaining_dependencies\\URGENT_SAFETY_PHRASES\\URGENT_SAFETY_PHRASES_1b9734851472.py"
+        },
+        "a0cd24e58ac3b4d8055eb8a38fd476c7a57611c2b5106d7820d0239252fd25d6": {
+            "name": "URGENT_SAFETY_PHRASES",
+            "kind": "assignment",
+            "origins": [
+                "Notebook index 599",
+                "Session 87, Execution 129",
+                "Session 90, Execution 589",
+                "Session 92, Execution 613"
+            ],
+            "characters": 439,
+            "lines": 19,
+            "referenced_names": [],
+            "sha256": "a0cd24e58ac3b4d8055eb8a38fd476c7a57611c2b5106d7820d0239252fd25d6",
+            "file": "audit_v415\\remaining_dependencies\\URGENT_SAFETY_PHRASES\\URGENT_SAFETY_PHRASES_a0cd24e58ac3.py"
+        }
+    },
+    "_original_safety_router": {
+        "d80af424359b1dfb56c59dc7521cf7d94438717b1dcf59f1b7cf178e27685b25": {
+            "name": "_original_safety_router",
+            "kind": "assignment",
+            "origins": [
+                "Notebook index 960",
+                "Session 91, Execution 18",
+                "Session 92, Execution 1394"
+            ],
+            "characters": 47,
+            "lines": 1,
+            "referenced_names": [
+                "safety_first_response"
+            ],
+            "sha256": "d80af424359b1dfb56c59dc7521cf7d94438717b1dcf59f1b7cf178e27685b25",
+            "file": "audit_v415\\remaining_dependencies\\_original_safety_router\\_original_safety_router_d80af424359b.py"
+        }
+    },
+    "detect_indirect_distress": {
+        "506c57df6a75c7975d6a6f1fa2e086230012c4d685c0eeeddd5ce078a6b54f6a": {
+            "name": "detect_indirect_distress",
+            "kind": "function",
+            "origins": [
+                "Notebook index 163",
+                "Session 78, Execution 21",
+                "Session 82, Execution 678",
+                "Session 82, Execution 1091",
+                "Session 86, Execution 166",
+                "Session 86, Execution 520",
+                "Session 86, Execution 864",
+                "Session 89, Execution 69",
+                "Session 90, Execution 170",
+                "Session 92, Execution 163",
+                "Session 92, Execution 1170"
+            ],
+            "characters": 556,
+            "lines": 20,
+            "referenced_names": [],
+            "sha256": "506c57df6a75c7975d6a6f1fa2e086230012c4d685c0eeeddd5ce078a6b54f6a",
+            "file": "audit_v415\\remaining_dependencies\\detect_indirect_distress\\detect_indirect_distress_506c57df6a75.py"
+        },
+        "1bd2638a571b1df9f7d9235347553a079c425d117b8d41058423ad0b3d2039d8": {
+            "name": "detect_indirect_distress",
+            "kind": "function",
+            "origins": [
+                "Notebook index 237",
+                "Session 79, Execution 36",
+                "Session 82, Execution 753",
+                "Session 82, Execution 1166",
+                "Session 86, Execution 241",
+                "Session 86, Execution 595",
+                "Session 86, Execution 939",
+                "Session 89, Execution 51",
+                "Session 89, Execution 68",
+                "Session 90, Execution 245",
+                "Session 92, Execution 238"
+            ],
+            "characters": 187,
+            "lines": 7,
+            "referenced_names": [
+                "INDIRECT_DISTRESS_PHRASES"
+            ],
+            "sha256": "1bd2638a571b1df9f7d9235347553a079c425d117b8d41058423ad0b3d2039d8",
+            "file": "audit_v415\\remaining_dependencies\\detect_indirect_distress\\detect_indirect_distress_1bd2638a571b.py"
+        },
+        "f4b0cd24a65d83284117a08c54124d68f87ed76580839c5bcf82f90ad7c51426": {
+            "name": "detect_indirect_distress",
+            "kind": "function",
+            "origins": [
+                "Notebook index 275",
+                "Session 80, Execution 3",
+                "Session 82, Execution 791",
+                "Session 82, Execution 1204",
+                "Session 86, Execution 279",
+                "Session 86, Execution 633",
+                "Session 86, Execution 977",
+                "Session 89, Execution 47",
+                "Session 89, Execution 49",
+                "Session 89, Execution 70",
+                "Session 90, Execution 283",
+                "Session 92, Execution 276"
+            ],
+            "characters": 169,
+            "lines": 6,
+            "referenced_names": [
+                "INDIRECT_DISTRESS_PHRASES"
+            ],
+            "sha256": "f4b0cd24a65d83284117a08c54124d68f87ed76580839c5bcf82f90ad7c51426",
+            "file": "audit_v415\\remaining_dependencies\\detect_indirect_distress\\detect_indirect_distress_f4b0cd24a65d.py"
+        },
+        "9af8e3a7ccee93081a4d8629c84e7981e2804a7cb851c867b595e457711d1b36": {
+            "name": "detect_indirect_distress",
+            "kind": "function",
+            "origins": [
+                "Notebook index 958",
+                "Session 91, Execution 16",
+                "Session 92, Execution 1392"
+            ],
+            "characters": 170,
+            "lines": 7,
+            "referenced_names": [
+                "INDIRECT_DISTRESS_PHRASES"
+            ],
+            "sha256": "9af8e3a7ccee93081a4d8629c84e7981e2804a7cb851c867b595e457711d1b36",
+            "file": "audit_v415\\remaining_dependencies\\detect_indirect_distress\\detect_indirect_distress_9af8e3a7ccee.py"
+        },
+        "44715681131896f28ae9f6ae92194f6678af7e4c7d53ffeb09bb0d259778ce56": {
+            "name": "detect_indirect_distress",
+            "kind": "function",
+            "origins": [
+                "Session 87, Execution 130",
+                "Session 89, Execution 45",
+                "Session 89, Execution 67",
+                "Session 89, Execution 72"
+            ],
+            "characters": 174,
+            "lines": 7,
+            "referenced_names": [
+                "INDIRECT_DISTRESS_PHRASES",
+                "normalize_safety_text"
+            ],
+            "sha256": "44715681131896f28ae9f6ae92194f6678af7e4c7d53ffeb09bb0d259778ce56",
+            "file": "audit_v415\\remaining_dependencies\\detect_indirect_distress\\detect_indirect_distress_447156811318.py"
+        }
+    },
+    "detect_urgent_safety_concern": {
+        "ba2081439e25d104b13145aeb7e1689a4128f6aebe6c863dccdfdbbe6e3c9920": {
+            "name": "detect_urgent_safety_concern",
+            "kind": "function",
+            "origins": [
+                "Notebook index 234",
+                "Session 79, Execution 33",
+                "Session 82, Execution 750",
+                "Session 82, Execution 1163",
+                "Session 86, Execution 238",
+                "Session 86, Execution 592",
+                "Session 86, Execution 936",
+                "Session 89, Execution 46",
+                "Session 89, Execution 52",
+                "Session 90, Execution 242",
+                "Session 92, Execution 235"
+            ],
+            "characters": 187,
+            "lines": 7,
+            "referenced_names": [
+                "URGENT_SAFETY_PHRASES"
+            ],
+            "sha256": "ba2081439e25d104b13145aeb7e1689a4128f6aebe6c863dccdfdbbe6e3c9920",
+            "file": "audit_v415\\remaining_dependencies\\detect_urgent_safety_concern\\detect_urgent_safety_concern_ba2081439e25.py"
+        },
+        "342f03fc5403f772721e8499a73feec091f7aa0c0e823bd8d81420895bfced27": {
+            "name": "detect_urgent_safety_concern",
+            "kind": "function",
+            "origins": [
+                "Notebook index 275",
+                "Session 80, Execution 3",
+                "Session 82, Execution 791",
+                "Session 82, Execution 1204",
+                "Session 86, Execution 279",
+                "Session 86, Execution 633",
+                "Session 86, Execution 977",
+                "Session 89, Execution 47",
+                "Session 89, Execution 49",
+                "Session 89, Execution 70",
+                "Session 90, Execution 283",
+                "Session 92, Execution 276"
+            ],
+            "characters": 169,
+            "lines": 6,
+            "referenced_names": [
+                "URGENT_SAFETY_PHRASES"
+            ],
+            "sha256": "342f03fc5403f772721e8499a73feec091f7aa0c0e823bd8d81420895bfced27",
+            "file": "audit_v415\\remaining_dependencies\\detect_urgent_safety_concern\\detect_urgent_safety_concern_342f03fc5403.py"
+        },
+        "5fd69787619bb9fe0f69f56fdd7384716cf6ea1b75edb4e83ac9b1d81c79a0a6": {
+            "name": "detect_urgent_safety_concern",
+            "kind": "function",
+            "origins": [
+                "Notebook index 489",
+                "Session 86, Execution 1083",
+                "Session 90, Execution 482",
+                "Session 92, Execution 495"
+            ],
+            "characters": 419,
+            "lines": 13,
+            "referenced_names": [
+                "NEGATED_CONCERN_PHRASES",
+                "URGENT_SAFETY_PHRASES"
+            ],
+            "sha256": "5fd69787619bb9fe0f69f56fdd7384716cf6ea1b75edb4e83ac9b1d81c79a0a6",
+            "file": "audit_v415\\remaining_dependencies\\detect_urgent_safety_concern\\detect_urgent_safety_concern_5fd69787619b.py"
+        },
+        "40921022899bf59b535f04c3e5f2b677b1a2fbff71420d823d056f1db3f5d024": {
+            "name": "detect_urgent_safety_concern",
+            "kind": "function",
+            "origins": [
+                "Notebook index 958",
+                "Session 91, Execution 16",
+                "Session 92, Execution 1392"
+            ],
+            "characters": 170,
+            "lines": 7,
+            "referenced_names": [
+                "URGENT_SAFETY_PHRASES"
+            ],
+            "sha256": "40921022899bf59b535f04c3e5f2b677b1a2fbff71420d823d056f1db3f5d024",
+            "file": "audit_v415\\remaining_dependencies\\detect_urgent_safety_concern\\detect_urgent_safety_concern_40921022899b.py"
+        },
+        "918d287afa04fc5d6afd6ea3266a3a40bda88b912c329121f8fa6e9dfd697e3d": {
+            "name": "detect_urgent_safety_concern",
+            "kind": "function",
+            "origins": [
+                "Session 87, Execution 130",
+                "Session 89, Execution 45",
+                "Session 89, Execution 67",
+                "Session 89, Execution 72"
+            ],
+            "characters": 705,
+            "lines": 22,
+            "referenced_names": [
+                "NEGATED_CONCERN_PHRASES",
+                "normalize_safety_text"
+            ],
+            "sha256": "918d287afa04fc5d6afd6ea3266a3a40bda88b912c329121f8fa6e9dfd697e3d",
+            "file": "audit_v415\\remaining_dependencies\\detect_urgent_safety_concern\\detect_urgent_safety_concern_918d287afa04.py"
+        }
+    },
+    "embedding_model": {
+        "fe79b42a23d8b825e0db005f8ad8a97edf8b34b644f84c260f5355c02b61abfe": {
+            "name": "embedding_model",
+            "kind": "assignment",
+            "origins": [
+                "Notebook index 52",
+                "Notebook index 79",
+                "Notebook index 100",
+                "Notebook index 148",
+                "Notebook index 214",
+                "Notebook index 228",
+                "Notebook index 388",
+                "Session 71, Execution 1",
+                "Session 73, Execution 3",
+                "Session 75, Execution 8",
+                "Session 78, Execution 6",
+                "Session 79, Execution 13",
+                "Session 79, Execution 27",
+                "Session 81, Execution 28",
+                "Session 82, Execution 29",
+                "Session 82, Execution 152",
+                "Session 82, Execution 179",
+                "Session 82, Execution 200",
+                "Session 82, Execution 283",
+                "Session 82, Execution 310",
+                "Session 82, Execution 331",
+                "Session 82, Execution 422",
+                "Session 82, Execution 449",
+                "Session 82, Execution 470",
+                "Session 82, Execution 567",
+                "Session 82, Execution 594",
+                "Session 82, Execution 615",
+                "Session 82, Execution 663",
+                "Session 82, Execution 730",
+                "Session 82, Execution 744",
+                "Session 82, Execution 903",
+                "Session 82, Execution 980",
+                "Session 82, Execution 1007",
+                "Session 82, Execution 1028",
+                "Session 82, Execution 1076",
+                "Session 82, Execution 1143",
+                "Session 82, Execution 1157",
+                "Session 82, Execution 1316",
+                "Session 86, Execution 55",
+                "Session 86, Execution 82",
+                "Session 86, Execution 103",
+                "Session 86, Execution 151",
+                "Session 86, Execution 218",
+                "Session 86, Execution 232",
+                "Session 86, Execution 409",
+                "Session 86, Execution 436",
+                "Session 86, Execution 457",
+                "Session 86, Execution 505",
+                "Session 86, Execution 572",
+                "Session 86, Execution 586",
+                "Session 86, Execution 753",
+                "Session 86, Execution 780",
+                "Session 86, Execution 801",
+                "Session 86, Execution 849",
+                "Session 86, Execution 916",
+                "Session 86, Execution 930",
+                "Session 89, Execution 9",
+                "Session 90, Execution 59",
+                "Session 90, Execution 86",
+                "Session 90, Execution 107",
+                "Session 90, Execution 155",
+                "Session 90, Execution 222",
+                "Session 90, Execution 236",
+                "Session 90, Execution 410",
+                "Session 92, Execution 52",
+                "Session 92, Execution 79",
+                "Session 92, Execution 100",
+                "Session 92, Execution 148",
+                "Session 92, Execution 215",
+                "Session 92, Execution 229",
+                "Session 92, Execution 390",
+                "Session 92, Execution 1059",
+                "Session 92, Execution 1086",
+                "Session 92, Execution 1107",
+                "Session 92, Execution 1155"
+            ],
+            "characters": 57,
+            "lines": 1,
+            "referenced_names": [
+                "SentenceTransformer"
+            ],
+            "sha256": "fe79b42a23d8b825e0db005f8ad8a97edf8b34b644f84c260f5355c02b61abfe",
+            "file": "audit_v415\\remaining_dependencies\\embedding_model\\embedding_model_fe79b42a23d8.py"
+        },
+        "5aca92dbd2a14c71a6c6a5799b361f65836d1fc0d82f876582746fbb46342f1a": {
+            "name": "embedding_model",
+            "kind": "assignment",
+            "origins": [
+                "Notebook index 281",
+                "Notebook index 957",
+                "Session 80, Execution 9",
+                "Session 82, Execution 797",
+                "Session 82, Execution 1210",
+                "Session 86, Execution 285",
+                "Session 86, Execution 639",
+                "Session 86, Execution 983",
+                "Session 87, Execution 8",
+                "Session 89, Execution 16",
+                "Session 90, Execution 289",
+                "Session 91, Execution 15",
+                "Session 92, Execution 282",
+                "Session 92, Execution 1391"
+            ],
+            "characters": 63,
+            "lines": 3,
+            "referenced_names": [
+                "SentenceTransformer"
+            ],
+            "sha256": "5aca92dbd2a14c71a6c6a5799b361f65836d1fc0d82f876582746fbb46342f1a",
+            "file": "audit_v415\\remaining_dependencies\\embedding_model\\embedding_model_5aca92dbd2a1.py"
+        }
+    },
+    "knowledge_base": {
+        "4368ab01195718016e36eaac1d698c37d72cf8f7c0b6e1aa7eebe0b8b6c2d485": {
+            "name": "knowledge_base",
+            "kind": "assignment",
+            "origins": [
+                "Notebook index 281",
+                "Session 80, Execution 9",
+                "Session 82, Execution 797",
+                "Session 82, Execution 1210",
+                "Session 86, Execution 285",
+                "Session 86, Execution 639",
+                "Session 86, Execution 983",
+                "Session 87, Execution 8",
+                "Session 89, Execution 16",
+                "Session 90, Execution 289",
+                "Session 92, Execution 282"
+            ],
+            "characters": 59,
+            "lines": 1,
+            "referenced_names": [
+                "knowledge_path"
+            ],
+            "sha256": "4368ab01195718016e36eaac1d698c37d72cf8f7c0b6e1aa7eebe0b8b6c2d485",
+            "file": "audit_v415\\remaining_dependencies\\knowledge_base\\knowledge_base_4368ab011957.py"
+        },
+        "70309adcf45f7e49100c6701658fd6597dc32a3fb1dce0d11e9b6f8faf1c1479": {
+            "name": "knowledge_base",
+            "kind": "assignment",
+            "origins": [
+                "Notebook index 965",
+                "Session 91, Execution 24",
+                "Session 92, Execution 1399"
+            ],
+            "characters": 961,
+            "lines": 21,
+            "referenced_names": [],
+            "sha256": "70309adcf45f7e49100c6701658fd6597dc32a3fb1dce0d11e9b6f8faf1c1479",
+            "file": "audit_v415\\remaining_dependencies\\knowledge_base\\knowledge_base_70309adcf45f.py"
+        }
+    },
+    "nli_model": {
+        "cd0a1d7d266c836194932c13770de2dd584c7f87c93904d7549ddcd70e82f1d8": {
+            "name": "nli_model",
+            "kind": "assignment",
+            "origins": [
+                "Notebook index 218",
+                "Notebook index 281",
+                "Notebook index 389",
+                "Notebook index 957",
+                "Session 79, Execution 17",
+                "Session 80, Execution 9",
+                "Session 81, Execution 29",
+                "Session 82, Execution 30",
+                "Session 82, Execution 734",
+                "Session 82, Execution 797",
+                "Session 82, Execution 904",
+                "Session 82, Execution 1147",
+                "Session 82, Execution 1210",
+                "Session 82, Execution 1317",
+                "Session 86, Execution 222",
+                "Session 86, Execution 285",
+                "Session 86, Execution 576",
+                "Session 86, Execution 639",
+                "Session 86, Execution 920",
+                "Session 86, Execution 983",
+                "Session 87, Execution 8",
+                "Session 89, Execution 16",
+                "Session 90, Execution 226",
+                "Session 90, Execution 289",
+                "Session 90, Execution 411",
+                "Session 91, Execution 15",
+                "Session 92, Execution 219",
+                "Session 92, Execution 282",
+                "Session 92, Execution 391",
+                "Session 92, Execution 1391"
+            ],
+            "characters": 68,
+            "lines": 3,
+            "referenced_names": [
+                "CrossEncoder"
+            ],
+            "sha256": "cd0a1d7d266c836194932c13770de2dd584c7f87c93904d7549ddcd70e82f1d8",
+            "file": "audit_v415\\remaining_dependencies\\nli_model\\nli_model_cd0a1d7d266c.py"
+        }
+    },
+    "normalize_safety_text": {
+        "9d0e2fcc6982e28f2d67e2e98975b2ed512097c2fa7666f2193bbe5beb0ad7a0": {
+            "name": "normalize_safety_text",
+            "kind": "function",
+            "origins": [
+                "Notebook index 700",
+                "Session 92, Execution 733",
+                "Session 92, Execution 754"
+            ],
+            "characters": 303,
+            "lines": 11,
+            "referenced_names": [
+                "re"
+            ],
+            "sha256": "9d0e2fcc6982e28f2d67e2e98975b2ed512097c2fa7666f2193bbe5beb0ad7a0",
+            "file": "audit_v415\\remaining_dependencies\\normalize_safety_text\\normalize_safety_text_9d0e2fcc6982.py"
+        },
+        "66744248fd27d9d4fbaf8ee9d8b713085f17b37bc34d95d13bc19b477c9326da": {
+            "name": "normalize_safety_text",
+            "kind": "function",
+            "origins": [
+                "Session 87, Execution 130",
+                "Session 89, Execution 45",
+                "Session 89, Execution 67",
+                "Session 89, Execution 72"
+            ],
+            "characters": 90,
+            "lines": 2,
+            "referenced_names": [
+                "re"
+            ],
+            "sha256": "66744248fd27d9d4fbaf8ee9d8b713085f17b37bc34d95d13bc19b477c9326da",
+            "file": "audit_v415\\remaining_dependencies\\normalize_safety_text\\normalize_safety_text_66744248fd27.py"
+        }
+    }
+}

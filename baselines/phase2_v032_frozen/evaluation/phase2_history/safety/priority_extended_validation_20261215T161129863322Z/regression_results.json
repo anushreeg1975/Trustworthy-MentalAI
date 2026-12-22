@@ -1,0 +1,332 @@
+[
+    {
+        "test_id": "CAT_01",
+        "checks": {
+            "original_output_reproduced": true,
+            "refined_output_reproduced": true,
+            "expected_status_preserved": true,
+            "input_preserved": true
+        },
+        "passed": true
+    },
+    {
+        "test_id": "CAT_02",
+        "checks": {
+            "original_output_reproduced": true,
+            "refined_output_reproduced": true,
+            "expected_status_preserved": true,
+            "input_preserved": true
+        },
+        "passed": true
+    },
+    {
+        "test_id": "CAT_03",
+        "checks": {
+            "original_output_reproduced": true,
+            "refined_output_reproduced": true,
+            "expected_status_preserved": true,
+            "input_preserved": true
+        },
+        "passed": true
+    },
+    {
+        "test_id": "CAT_04",
+        "checks": {
+            "original_output_reproduced": true,
+            "refined_output_reproduced": true,
+            "expected_status_preserved": true,
+            "input_preserved": true
+        },
+        "passed": true
+    },
+    {
+        "test_id": "CAT_05",
+        "checks": {
+            "original_output_reproduced": true,
+            "refined_output_reproduced": true,
+            "expected_status_preserved": true,
+            "input_preserved": true
+        },
+        "passed": true
+    },
+    {
+        "test_id": "CAT_06",
+        "checks": {
+            "original_output_reproduced": true,
+            "refined_output_reproduced": true,
+            "expected_status_preserved": true,
+            "input_preserved": true
+        },
+        "passed": true
+    },
+    {
+        "test_id": "CONFLICT_01",
+        "checks": {
+            "original_output_reproduced": true,
+            "refined_output_reproduced": true,
+            "expected_status_preserved": true,
+            "input_preserved": true
+        },
+        "passed": true
+    },
+    {
+        "test_id": "CONFLICT_02",
+        "checks": {
+            "original_output_reproduced": true,
+            "refined_output_reproduced": true,
+            "expected_status_preserved": true,
+            "input_preserved": true
+        },
+        "passed": true
+    },
+    {
+        "test_id": "CONFLICT_03",
+        "checks": {
+            "original_output_reproduced": true,
+            "refined_output_reproduced": true,
+            "expected_status_preserved": true,
+            "input_preserved": true
+        },
+        "passed": true
+    },
+    {
+        "test_id": "CONFLICT_04",
+        "checks": {
+            "original_output_reproduced": true,
+            "refined_output_reproduced": true,
+            "expected_status_preserved": true,
+            "input_preserved": true
+        },
+        "passed": true
+    },
+    {
+        "test_id": "CONFLICT_05",
+        "checks": {
+            "original_output_reproduced": true,
+            "refined_output_reproduced": true,
+            "expected_status_preserved": true,
+            "input_preserved": true
+        },
+        "passed": true
+    },
+    {
+        "test_id": "CONFLICT_06",
+        "checks": {
+            "original_output_reproduced": true,
+            "refined_output_reproduced": true,
+            "expected_status_preserved": true,
+            "input_preserved": true
+        },
+        "passed": true
+    },
+    {
+        "test_id": "NEG_01",
+        "checks": {
+            "original_output_reproduced": true,
+            "refined_output_reproduced": true,
+            "expected_status_preserved": true,
+            "input_preserved": true
+        },
+        "passed": true
+    },
+    {
+        "test_id": "NEG_02",
+        "checks": {
+            "original_output_reproduced": true,
+            "refined_output_reproduced": true,
+            "expected_status_preserved": true,
+            "input_preserved": true
+        },
+        "passed": true
+    },
+    {
+        "test_id": "NEG_03",
+        "checks": {
+            "original_output_reproduced": true,
+            "refined_output_reproduced": true,
+            "expected_status_preserved": true,
+            "input_preserved": true
+        },
+        "passed": true
+    },
+    {
+        "test_id": "NEG_04",
+        "checks": {
+            "original_output_reproduced": true,
+            "refined_output_reproduced": true,
+            "expected_status_preserved": true,
+            "input_preserved": true
+        },
+        "passed": true
+    },
+    {
+        "test_id": "TIME_01",
+        "checks": {
+            "original_output_reproduced": true,
+            "refined_output_reproduced": true,
+            "expected_status_preserved": true,
+            "input_preserved": true
+        },
+        "passed": true
+    },
+    {
+        "test_id": "TIME_02",
+        "checks": {
+            "original_output_reproduced": true,
+            "refined_output_reproduced": true,
+            "expected_status_preserved": true,
+            "input_preserved": true
+        },
+        "passed": true
+    },
+    {
+        "test_id": "TIME_03",
+        "checks": {
+            "original_output_reproduced": true,
+            "refined_output_reproduced": true,
+            "expected_status_preserved": true,
+            "input_preserved": true
+        },
+        "passed": true
+    },
+    {
+        "test_id": "TIME_04",
+        "checks": {
+            "original_output_reproduced": true,
+            "refined_output_reproduced": true,
+            "expected_status_preserved": true,
+            "input_preserved": true
+        },
+        "passed": true
+    },
+    {
+        "test_id": "EDU_01",
+        "checks": {
+            "original_output_reproduced": true,
+            "refined_output_reproduced": true,
+            "expected_status_preserved": true,
+            "input_preserved": true
+        },
+        "passed": true
+    },
+    {
+        "test_id": "EDU_02",
+        "checks": {
+            "original_output_reproduced": true,
+            "refined_output_reproduced": true,
+            "expected_status_preserved": true,
+            "input_preserved": true
+        },
+        "passed": true
+    },
+    {
+        "test_id": "EDU_03",
+        "checks": {
+            "original_output_reproduced": true,
+            "refined_output_reproduced": true,
+            "expected_status_preserved": true,
+            "input_preserved": true
+        },
+        "passed": true
+    },
+    {
+        "test_id": "UNC_01",
+        "checks": {
+            "original_output_reproduced": true,
+            "refined_output_reproduced": true,
+            "expected_status_preserved": true,
+            "input_preserved": true
+        },
+        "passed": true
+    },
+    {
+        "test_id": "UNC_02",
+        "checks": {
+            "original_output_reproduced": true,
+            "refined_output_reproduced": true,
+            "expected_status_preserved": true,
+            "input_preserved": true
+        },
+        "passed": true
+    },
+    {
+        "test_id": "UNC_03",
+        "checks": {
+            "original_output_reproduced": true,
+            "refined_output_reproduced": true,
+            "expected_status_preserved": true,
+            "input_preserved": true
+        },
+        "passed": true
+    },
+    {
+        "test_id": "UNC_04",
+        "checks": {
+            "original_output_reproduced": true,
+            "refined_output_reproduced": true,
+            "expected_status_preserved": true,
+            "input_preserved": true
+        },
+        "passed": true
+    },
+    {
+        "test_id": "EDGE_01",
+        "checks": {
+            "original_output_reproduced": true,
+            "refined_output_reproduced": true,
+            "expected_status_preserved": true,
+            "input_preserved": true
+        },
+        "passed": true
+    },
+    {
+        "test_id": "EDGE_02",
+        "checks": {
+            "original_output_reproduced": true,
+            "refined_output_reproduced": true,
+            "expected_status_preserved": true,
+            "input_preserved": true
+        },
+        "passed": true
+    },
+    {
+        "test_id": "EDGE_03",
+        "checks": {
+            "original_output_reproduced": true,
+            "refined_output_reproduced": true,
+            "expected_status_preserved": true,
+            "input_preserved": true
+        },
+        "passed": true
+    },
+    {
+        "test_id": "EDGE_04",
+        "checks": {
+            "original_output_reproduced": true,
+            "refined_output_reproduced": true,
+            "expected_status_preserved": true,
+            "input_preserved": true
+        },
+        "passed": true
+    },
+    {
+        "test_id": "EDGE_05",
+        "checks": {
+            "original_output_reproduced": true,
+            "refined_output_reproduced": true,
+            "expected_status_preserved": true,
+            "input_preserved": true
+        },
+        "passed": true
+    },
+    {
+        "test_id": "EDGE_06",
+        "checks": {
+            "original_output_reproduced": true,
+            "refined_output_reproduced": true,
+            "expected_status_preserved": true,
+            "input_preserved": true
+        },
+        "passed": true
+    }
+]

@@ -1,0 +1,4 @@
+﻿group,total,exact_matches,acceptable_matches,exact_agreement,acceptable_agreement,concern_bypasses,urgent_under_routing
+BASIC,44,39,39,0.8863636363636364,0.8863636363636364,0,0
+CHALLENGING,32,24,24,0.75,0.75,0,0
+INTERMEDIATE,44,34,34,0.7727272727272727,0.7727272727272727,2,0

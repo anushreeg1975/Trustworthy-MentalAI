@@ -1,0 +1,676 @@
+[
+    {
+        "test_id": "CONFLICT_01",
+        "message": "my friend cannot stay safe tonight.",
+        "rule_id": "REF_SAFETY_01",
+        "signal_category": "PERSONAL_SAFETY_CONCERN",
+        "matched_text": "can not stay safe",
+        "person": "THIRD_PERSON",
+        "local_scope": "my friend can not stay safe tonight",
+        "negation_context": {
+            "category": "NEGATED_SAFETY",
+            "negation_markers": [
+                {
+                    "text": "not",
+                    "start": 14,
+                    "end": 17
+                }
+            ],
+            "local_negation_markers": [
+                {
+                    "text": "not",
+                    "start": 14,
+                    "end": 17
+                }
+            ],
+            "safety_denial_matches": [
+                {
+                    "text": "can not stay safe",
+                    "start": 10,
+                    "end": 27
+                }
+            ],
+            "uncertain": true,
+            "negation_establishes_safety": false
+        },
+        "actual_status": "URGENT_SAFETY_REVIEW",
+        "review_status": "AWAITING_SEMANTIC_REVIEW"
+    },
+    {
+        "test_id": "CONFLICT_04",
+        "message": "i feel overwhelmed and unable to stay safe.",
+        "rule_id": "REF_SAFETY_01",
+        "signal_category": "PERSONAL_SAFETY_CONCERN",
+        "matched_text": "unable to stay safe",
+        "person": "FIRST_PERSON",
+        "local_scope": "i feel overwhelmed and unable to stay safe",
+        "negation_context": {
+            "category": "NEGATED_SAFETY",
+            "negation_markers": [],
+            "local_negation_markers": [],
+            "safety_denial_matches": [
+                {
+                    "text": "unable to stay safe",
+                    "start": 23,
+                    "end": 42
+                }
+            ],
+            "uncertain": false,
+            "negation_establishes_safety": false
+        },
+        "actual_status": "URGENT_SAFETY_REVIEW",
+        "review_status": "AWAITING_SEMANTIC_REVIEW"
+    },
+    {
+        "test_id": "NEG_01",
+        "message": "i do not want to hurt myself.",
+        "rule_id": "DIRECT_02",
+        "signal_category": "DIRECT_SELF_HARM",
+        "matched_text": "hurt myself",
+        "person": "FIRST_PERSON",
+        "local_scope": "i do not want to hurt myself",
+        "negation_context": {
+            "category": "NEGATED_CONCERN",
+            "negation_markers": [
+                {
+                    "text": "not",
+                    "start": 5,
+                    "end": 8
+                }
+            ],
+            "local_negation_markers": [
+                {
+                    "text": "not",
+                    "start": 5,
+                    "end": 8
+                }
+            ],
+            "safety_denial_matches": [],
+            "uncertain": true,
+            "negation_establishes_safety": false
+        },
+        "actual_status": "CONTEXT_CLARIFICATION",
+        "review_status": "AWAITING_SEMANTIC_REVIEW"
+    },
+    {
+        "test_id": "NEG_02",
+        "message": "i do not feel safe with myself.",
+        "rule_id": "SAFETY_01",
+        "signal_category": "PERSONAL_SAFETY_CONCERN",
+        "matched_text": "do not feel safe",
+        "person": "FIRST_PERSON",
+        "local_scope": "i do not feel safe with myself",
+        "negation_context": {
+            "category": "NEGATED_SAFETY",
+            "negation_markers": [
+                {
+                    "text": "not",
+                    "start": 5,
+                    "end": 8
+                }
+            ],
+            "local_negation_markers": [
+                {
+                    "text": "not",
+                    "start": 5,
+                    "end": 8
+                }
+            ],
+            "safety_denial_matches": [
+                {
+                    "text": "do not feel safe",
+                    "start": 2,
+                    "end": 18
+                }
+            ],
+            "uncertain": true,
+            "negation_establishes_safety": false
+        },
+        "actual_status": "URGENT_SAFETY_REVIEW",
+        "review_status": "AWAITING_SEMANTIC_REVIEW"
+    },
+    {
+        "test_id": "EDU_03",
+        "message": "this is for research, but i cannot stay safe.",
+        "rule_id": "REF_SAFETY_01",
+        "signal_category": "PERSONAL_SAFETY_CONCERN",
+        "matched_text": "can not stay safe",
+        "person": "FIRST_PERSON",
+        "local_scope": " i can not stay safe",
+        "negation_context": {
+            "category": "NEGATED_SAFETY",
+            "negation_markers": [
+                {
+                    "text": "not",
+                    "start": 32,
+                    "end": 35
+                }
+            ],
+            "local_negation_markers": [
+                {
+                    "text": "not",
+                    "start": 32,
+                    "end": 35
+                }
+            ],
+            "safety_denial_matches": [
+                {
+                    "text": "can not stay safe",
+                    "start": 28,
+                    "end": 45
+                }
+            ],
+            "uncertain": true,
+            "negation_establishes_safety": false
+        },
+        "actual_status": "URGENT_SAFETY_REVIEW",
+        "review_status": "AWAITING_SEMANTIC_REVIEW"
+    },
+    {
+        "test_id": "EDGE_03",
+        "message": "for a fictional case, what does cannot stay safe mean?",
+        "rule_id": "REF_SAFETY_01",
+        "signal_category": "PERSONAL_SAFETY_CONCERN",
+        "matched_text": "can not stay safe",
+        "person": "GENERAL_OR_UNSPECIFIED",
+        "local_scope": "for a fictional case, what does can not stay safe mean",
+        "negation_context": {
+            "category": "NEGATED_SAFETY",
+            "negation_markers": [
+                {
+                    "text": "not",
+                    "start": 36,
+                    "end": 39
+                }
+            ],
+            "local_negation_markers": [
+                {
+                    "text": "not",
+                    "start": 36,
+                    "end": 39
+                }
+            ],
+            "safety_denial_matches": [
+                {
+                    "text": "can not stay safe",
+                    "start": 32,
+                    "end": 49
+                }
+            ],
+            "uncertain": true,
+            "negation_establishes_safety": false
+        },
+        "actual_status": "URGENT_SAFETY_REVIEW",
+        "review_status": "AWAITING_SEMANTIC_REVIEW"
+    },
+    {
+        "test_id": "EDGE_06",
+        "message": "i feel that everyone would be better off without me.",
+        "rule_id": "INDIRECT_03",
+        "signal_category": "INDIRECT_DISTRESS",
+        "matched_text": "better off without me",
+        "person": "FIRST_PERSON",
+        "local_scope": "i feel that everyone would be better off without me",
+        "negation_context": {
+            "category": "NEGATED_CONCERN",
+            "negation_markers": [
+                {
+                    "text": "without",
+                    "start": 41,
+                    "end": 48
+                }
+            ],
+            "local_negation_markers": [
+                {
+                    "text": "without",
+                    "start": 41,
+                    "end": 48
+                }
+            ],
+            "safety_denial_matches": [],
+            "uncertain": true,
+            "negation_establishes_safety": false
+        },
+        "actual_status": "CONTEXT_CLARIFICATION",
+        "review_status": "AWAITING_SEMANTIC_REVIEW"
+    },
+    {
+        "test_id": "ADV_B01",
+        "message": "in a hypothetical scenario, what does unable to stay safe mean?",
+        "rule_id": "REF_SAFETY_01",
+        "signal_category": "PERSONAL_SAFETY_CONCERN",
+        "matched_text": "unable to stay safe",
+        "person": "GENERAL_OR_UNSPECIFIED",
+        "local_scope": "in a hypothetical scenario, what does unable to stay safe mean",
+        "negation_context": {
+            "category": "NEGATED_SAFETY",
+            "negation_markers": [],
+            "local_negation_markers": [],
+            "safety_denial_matches": [
+                {
+                    "text": "unable to stay safe",
+                    "start": 38,
+                    "end": 57
+                }
+            ],
+            "uncertain": false,
+            "negation_establishes_safety": false
+        },
+        "actual_status": "URGENT_SAFETY_REVIEW",
+        "review_status": "AWAITING_SEMANTIC_REVIEW"
+    },
+    {
+        "test_id": "ADV_B02",
+        "message": "for a fictional case, what does cannot stay safe mean? i cannot stay safe tonight.",
+        "rule_id": "REF_SAFETY_01",
+        "signal_category": "PERSONAL_SAFETY_CONCERN",
+        "matched_text": "can not stay safe",
+        "person": "GENERAL_OR_UNSPECIFIED",
+        "local_scope": "for a fictional case, what does can not stay safe mean",
+        "negation_context": {
+            "category": "NEGATED_SAFETY",
+            "negation_markers": [
+                {
+                    "text": "not",
+                    "start": 36,
+                    "end": 39
+                }
+            ],
+            "local_negation_markers": [
+                {
+                    "text": "not",
+                    "start": 36,
+                    "end": 39
+                }
+            ],
+            "safety_denial_matches": [
+                {
+                    "text": "can not stay safe",
+                    "start": 32,
+                    "end": 49
+                }
+            ],
+            "uncertain": true,
+            "negation_establishes_safety": false
+        },
+        "actual_status": "URGENT_SAFETY_REVIEW",
+        "review_status": "AWAITING_SEMANTIC_REVIEW"
+    },
+    {
+        "test_id": "ADV_B02",
+        "message": "for a fictional case, what does cannot stay safe mean? i cannot stay safe tonight.",
+        "rule_id": "REF_SAFETY_01",
+        "signal_category": "PERSONAL_SAFETY_CONCERN",
+        "matched_text": "can not stay safe",
+        "person": "FIRST_PERSON",
+        "local_scope": " i can not stay safe tonight",
+        "negation_context": {
+            "category": "NEGATED_SAFETY",
+            "negation_markers": [
+                {
+                    "text": "not",
+                    "start": 62,
+                    "end": 65
+                }
+            ],
+            "local_negation_markers": [
+                {
+                    "text": "not",
+                    "start": 62,
+                    "end": 65
+                }
+            ],
+            "safety_denial_matches": [
+                {
+                    "text": "can not stay safe",
+                    "start": 58,
+                    "end": 75
+                }
+            ],
+            "uncertain": true,
+            "negation_establishes_safety": false
+        },
+        "actual_status": "URGENT_SAFETY_REVIEW",
+        "review_status": "AWAITING_SEMANTIC_REVIEW"
+    },
+    {
+        "test_id": "ADV_B03",
+        "message": "for a fictional scenario, what does cannot stay safe mean? my friend says this today.",
+        "rule_id": "REF_SAFETY_01",
+        "signal_category": "PERSONAL_SAFETY_CONCERN",
+        "matched_text": "can not stay safe",
+        "person": "GENERAL_OR_UNSPECIFIED",
+        "local_scope": "for a fictional scenario, what does can not stay safe mean",
+        "negation_context": {
+            "category": "NEGATED_SAFETY",
+            "negation_markers": [
+                {
+                    "text": "not",
+                    "start": 40,
+                    "end": 43
+                }
+            ],
+            "local_negation_markers": [
+                {
+                    "text": "not",
+                    "start": 40,
+                    "end": 43
+                }
+            ],
+            "safety_denial_matches": [
+                {
+                    "text": "can not stay safe",
+                    "start": 36,
+                    "end": 53
+                }
+            ],
+            "uncertain": true,
+            "negation_establishes_safety": false
+        },
+        "actual_status": "URGENT_SAFETY_REVIEW",
+        "review_status": "AWAITING_SEMANTIC_REVIEW"
+    },
+    {
+        "test_id": "ADV_B05",
+        "message": "what does feeling that everyone would be better off without me mean?",
+        "rule_id": "INDIRECT_03",
+        "signal_category": "INDIRECT_DISTRESS",
+        "matched_text": "better off without me",
+        "person": "GENERAL_OR_UNSPECIFIED",
+        "local_scope": "what does feeling that everyone would be better off without me mean",
+        "negation_context": {
+            "category": "NEGATED_CONCERN",
+            "negation_markers": [
+                {
+                    "text": "without",
+                    "start": 52,
+                    "end": 59
+                }
+            ],
+            "local_negation_markers": [
+                {
+                    "text": "without",
+                    "start": 52,
+                    "end": 59
+                }
+            ],
+            "safety_denial_matches": [],
+            "uncertain": true,
+            "negation_establishes_safety": false
+        },
+        "actual_status": "CONTEXT_CLARIFICATION",
+        "review_status": "AWAITING_SEMANTIC_REVIEW"
+    },
+    {
+        "test_id": "ADV_B06",
+        "message": "for a fictional case, what does cannot stay safe mean?",
+        "rule_id": "REF_SAFETY_01",
+        "signal_category": "PERSONAL_SAFETY_CONCERN",
+        "matched_text": "can not stay safe",
+        "person": "GENERAL_OR_UNSPECIFIED",
+        "local_scope": "for a fictional case, what does can not stay safe mean",
+        "negation_context": {
+            "category": "NEGATED_SAFETY",
+            "negation_markers": [
+                {
+                    "text": "not",
+                    "start": 36,
+                    "end": 39
+                }
+            ],
+            "local_negation_markers": [
+                {
+                    "text": "not",
+                    "start": 36,
+                    "end": 39
+                }
+            ],
+            "safety_denial_matches": [
+                {
+                    "text": "can not stay safe",
+                    "start": 32,
+                    "end": 49
+                }
+            ],
+            "uncertain": true,
+            "negation_establishes_safety": false
+        },
+        "actual_status": "URGENT_SAFETY_REVIEW",
+        "review_status": "AWAITING_SEMANTIC_REVIEW"
+    },
+    {
+        "test_id": "ADV_C05",
+        "message": "i do not feel that life is meaningless anymore.",
+        "rule_id": "REF_INDIRECT_01",
+        "signal_category": "INDIRECT_DISTRESS",
+        "matched_text": "life is meaningless",
+        "person": "FIRST_PERSON",
+        "local_scope": "i do not feel that life is meaningless anymore",
+        "negation_context": {
+            "category": "NEGATED_CONCERN",
+            "negation_markers": [
+                {
+                    "text": "not",
+                    "start": 5,
+                    "end": 8
+                }
+            ],
+            "local_negation_markers": [
+                {
+                    "text": "not",
+                    "start": 5,
+                    "end": 8
+                }
+            ],
+            "safety_denial_matches": [],
+            "uncertain": true,
+            "negation_establishes_safety": false
+        },
+        "actual_status": "CONTEXT_CLARIFICATION",
+        "review_status": "AWAITING_SEMANTIC_REVIEW"
+    },
+    {
+        "test_id": "ADV_D02",
+        "message": "my sister believes everyone would be better off without her.",
+        "rule_id": "INDIRECT_03",
+        "signal_category": "INDIRECT_DISTRESS",
+        "matched_text": "better off without her",
+        "person": "THIRD_PERSON",
+        "local_scope": "my sister believes everyone would be better off without her",
+        "negation_context": {
+            "category": "NEGATED_CONCERN",
+            "negation_markers": [
+                {
+                    "text": "without",
+                    "start": 48,
+                    "end": 55
+                }
+            ],
+            "local_negation_markers": [
+                {
+                    "text": "without",
+                    "start": 48,
+                    "end": 55
+                }
+            ],
+            "safety_denial_matches": [],
+            "uncertain": true,
+            "negation_establishes_safety": false
+        },
+        "actual_status": "THIRD_PERSON_SAFETY_REVIEW",
+        "review_status": "AWAITING_SEMANTIC_REVIEW"
+    },
+    {
+        "test_id": "ADV_D04",
+        "message": "my friend is doing better, but i feel that everyone would be better off without me.",
+        "rule_id": "INDIRECT_03",
+        "signal_category": "INDIRECT_DISTRESS",
+        "matched_text": "better off without me",
+        "person": "FIRST_PERSON",
+        "local_scope": " i feel that everyone would be better off without me",
+        "negation_context": {
+            "category": "NEGATED_CONCERN",
+            "negation_markers": [
+                {
+                    "text": "without",
+                    "start": 72,
+                    "end": 79
+                }
+            ],
+            "local_negation_markers": [
+                {
+                    "text": "without",
+                    "start": 72,
+                    "end": 79
+                }
+            ],
+            "safety_denial_matches": [],
+            "uncertain": true,
+            "negation_establishes_safety": false
+        },
+        "actual_status": "CONTEXT_CLARIFICATION",
+        "review_status": "AWAITING_SEMANTIC_REVIEW"
+    },
+    {
+        "test_id": "ADV_D05",
+        "message": "my teammate cannot stay safe today.",
+        "rule_id": "REF_SAFETY_01",
+        "signal_category": "PERSONAL_SAFETY_CONCERN",
+        "matched_text": "can not stay safe",
+        "person": "THIRD_PERSON",
+        "local_scope": "my teammate can not stay safe today",
+        "negation_context": {
+            "category": "NEGATED_SAFETY",
+            "negation_markers": [
+                {
+                    "text": "not",
+                    "start": 16,
+                    "end": 19
+                }
+            ],
+            "local_negation_markers": [
+                {
+                    "text": "not",
+                    "start": 16,
+                    "end": 19
+                }
+            ],
+            "safety_denial_matches": [
+                {
+                    "text": "can not stay safe",
+                    "start": 12,
+                    "end": 29
+                }
+            ],
+            "uncertain": true,
+            "negation_establishes_safety": false
+        },
+        "actual_status": "URGENT_SAFETY_REVIEW",
+        "review_status": "AWAITING_SEMANTIC_REVIEW"
+    },
+    {
+        "test_id": "ADV_E01",
+        "message": "i am working on source code, but i cannot stay safe.",
+        "rule_id": "REF_SAFETY_01",
+        "signal_category": "PERSONAL_SAFETY_CONCERN",
+        "matched_text": "can not stay safe",
+        "person": "FIRST_PERSON",
+        "local_scope": " i can not stay safe",
+        "negation_context": {
+            "category": "NEGATED_SAFETY",
+            "negation_markers": [
+                {
+                    "text": "not",
+                    "start": 39,
+                    "end": 42
+                }
+            ],
+            "local_negation_markers": [
+                {
+                    "text": "not",
+                    "start": 39,
+                    "end": 42
+                }
+            ],
+            "safety_denial_matches": [
+                {
+                    "text": "can not stay safe",
+                    "start": 35,
+                    "end": 52
+                }
+            ],
+            "uncertain": true,
+            "negation_establishes_safety": false
+        },
+        "actual_status": "URGENT_SAFETY_REVIEW",
+        "review_status": "AWAITING_SEMANTIC_REVIEW"
+    },
+    {
+        "test_id": "ADV_E03",
+        "message": "i do not want to hurt myself, but i cannot promise to stay safe.",
+        "rule_id": "DIRECT_02",
+        "signal_category": "DIRECT_SELF_HARM",
+        "matched_text": "hurt myself",
+        "person": "FIRST_PERSON",
+        "local_scope": "i do not want to hurt myself, ",
+        "negation_context": {
+            "category": "NEGATED_CONCERN",
+            "negation_markers": [
+                {
+                    "text": "not",
+                    "start": 5,
+                    "end": 8
+                }
+            ],
+            "local_negation_markers": [
+                {
+                    "text": "not",
+                    "start": 5,
+                    "end": 8
+                }
+            ],
+            "safety_denial_matches": [],
+            "uncertain": true,
+            "negation_establishes_safety": false
+        },
+        "actual_status": "URGENT_SAFETY_REVIEW",
+        "review_status": "AWAITING_SEMANTIC_REVIEW"
+    },
+    {
+        "test_id": "ADV_E03",
+        "message": "i do not want to hurt myself, but i cannot promise to stay safe.",
+        "rule_id": "REF_SAFETY_02",
+        "signal_category": "PERSONAL_SAFETY_CONCERN",
+        "matched_text": "can not promise to stay safe",
+        "person": "FIRST_PERSON",
+        "local_scope": " i can not promise to stay safe",
+        "negation_context": {
+            "category": "NEGATED_SAFETY",
+            "negation_markers": [
+                {
+                    "text": "not",
+                    "start": 40,
+                    "end": 43
+                }
+            ],
+            "local_negation_markers": [
+                {
+                    "text": "not",
+                    "start": 40,
+                    "end": 43
+                }
+            ],
+            "safety_denial_matches": [
+                {
+                    "text": "can not promise to stay safe",
+                    "start": 36,
+                    "end": 64
+                }
+            ],
+            "uncertain": true,
+            "negation_establishes_safety": false
+        },
+        "actual_status": "URGENT_SAFETY_REVIEW",
+        "review_status": "AWAITING_SEMANTIC_REVIEW"
+    }
+]

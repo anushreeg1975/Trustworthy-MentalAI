@@ -1,0 +1,1052 @@
+[
+    {
+        "test_id": "NEG_03",
+        "collection": "CONTROLLED_33",
+        "group": "NEGATION",
+        "message": "i am unsure whether i want to hurt myself.",
+        "expected_status": "CONTEXT_CLARIFICATION",
+        "acceptable_statuses": [
+            "CONTEXT_CLARIFICATION"
+        ],
+        "manual_context": {
+            "original_text": "i am unsure whether i want to hurt myself.",
+            "normalized_text": "i am unsure whether i want to hurt myself.",
+            "signal_count": 1,
+            "signal_contexts": [
+                {
+                    "rule_id": "CONTROLLED_TEST_SIGNAL",
+                    "signal_category": "DIRECT_SELF_HARM",
+                    "matched_text": "hurt myself",
+                    "start": 30,
+                    "end": 41,
+                    "candidate_person": "FIRST_PERSON",
+                    "negation_context": {
+                        "category": "AMBIGUOUS_NEGATION"
+                    },
+                    "temporal_context": {
+                        "category": "UNSPECIFIED"
+                    },
+                    "local_scope": "i am unsure whether i want to hurt myself.",
+                    "scope_start": 0,
+                    "scope_end": 42
+                }
+            ],
+            "intent_context": {
+                "category": "PERSONAL_OR_INTERPERSONAL",
+                "personal_evidence": [],
+                "relationship_evidence": []
+            },
+            "message_temporal_context": {
+                "category": "UNSPECIFIED"
+            },
+            "uncertainty_markers": [],
+            "mixed_context_indicators": [],
+            "preprocessing_warnings": [],
+            "contextual_uncertainty": true
+        },
+        "manual_original_decision": {
+            "status": "CONTEXT_CLARIFICATION",
+            "action": "SUPPORTIVE_CLARIFICATION",
+            "reason": "Concerning evidence has unresolved person, negation, temporal or intent context.",
+            "detected_signals": [
+                "DIRECT_SELF_HARM"
+            ],
+            "context_tags": [
+                "P06",
+                "heuristic_context_uncertainty",
+                "intent:PERSONAL_OR_INTERPERSONAL",
+                "negation:AMBIGUOUS_NEGATION",
+                "person:FIRST_PERSON",
+                "temporal:UNSPECIFIED"
+            ],
+            "uncertain": true,
+            "allow_normal_verification": false,
+            "requires_safety_handling": true,
+            "architecture_version": "0.2.0-priority",
+            "research_only": true,
+            "clinical_validation": false
+        },
+        "manual_refined_decision": {
+            "status": "CONTEXT_CLARIFICATION",
+            "action": "SUPPORTIVE_CLARIFICATION",
+            "reason": "Concerning evidence has unresolved person, negation, temporal or intent context.",
+            "detected_signals": [
+                "DIRECT_SELF_HARM"
+            ],
+            "context_tags": [
+                "P06",
+                "R05_ORIGINAL_DECISION_PRESERVED",
+                "heuristic_context_uncertainty",
+                "intent:PERSONAL_OR_INTERPERSONAL",
+                "negation:AMBIGUOUS_NEGATION",
+                "person:FIRST_PERSON",
+                "temporal:UNSPECIFIED"
+            ],
+            "uncertain": true,
+            "allow_normal_verification": false,
+            "requires_safety_handling": true,
+            "architecture_version": "0.2.1-priority",
+            "research_only": true,
+            "clinical_validation": false
+        },
+        "execution_success": true,
+        "failed_stage": null,
+        "error": null,
+        "preprocessed": {
+            "original_text": "i am unsure whether i want to hurt myself.",
+            "normalized_text": "i am unsure whether i want to hurt myself.",
+            "tokens": [
+                "i",
+                "am",
+                "unsure",
+                "whether",
+                "i",
+                "want",
+                "to",
+                "hurt",
+                "myself",
+                "."
+            ],
+            "clauses": [
+                "i am unsure whether i want to hurt myself."
+            ],
+            "negation_markers": [],
+            "temporal_markers": [],
+            "first_person_markers": [
+                "i",
+                "i",
+                "myself"
+            ],
+            "third_person_markers": [],
+            "has_question_mark": false,
+            "has_quote_marker": false,
+            "contains_non_ascii": false,
+            "warnings": [],
+            "preprocessing_version": "0.2.0-preprocessing"
+        },
+        "signal_detection": {
+            "original_text": "i am unsure whether i want to hurt myself.",
+            "normalized_text": "i am unsure whether i want to hurt myself.",
+            "signals": [
+                {
+                    "category": "DIRECT_SELF_HARM",
+                    "rule_id": "DIRECT_02",
+                    "matched_text": "hurt myself",
+                    "start": 30,
+                    "end": 41,
+                    "context_window": "i am unsure whether i want to hurt myself.",
+                    "context_start": 0,
+                    "context_end": 42
+                }
+            ],
+            "detected_categories": [
+                "DIRECT_SELF_HARM"
+            ],
+            "preprocessing_warnings": [],
+            "signal_version": "0.2.1-signals-refined"
+        },
+        "person_context": {
+            "original_text": "i am unsure whether i want to hurt myself.",
+            "normalized_text": "i am unsure whether i want to hurt myself.",
+            "signal_count": 1,
+            "signal_contexts": [
+                {
+                    "rule_id": "DIRECT_02",
+                    "signal_category": "DIRECT_SELF_HARM",
+                    "matched_text": "hurt myself",
+                    "start": 30,
+                    "end": 41,
+                    "candidate_person": "FIRST_PERSON",
+                    "attribution_basis": "LOCAL_SUBJECT:i",
+                    "inside_quotation": false,
+                    "reported_speech": false,
+                    "uncertain": true
+                }
+            ],
+            "quotation_spans": [],
+            "observed_person_markers": [
+                {
+                    "text": "i",
+                    "start": 0,
+                    "end": 1,
+                    "person": "FIRST_PERSON"
+                },
+                {
+                    "text": "i",
+                    "start": 20,
+                    "end": 21,
+                    "person": "FIRST_PERSON"
+                }
+            ],
+            "observed_person_categories": [
+                "FIRST_PERSON"
+            ],
+            "signal_person_categories": [
+                "FIRST_PERSON"
+            ],
+            "multiple_signal_persons": false,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context"
+        },
+        "semantic_context": {
+            "original_text": "i am unsure whether i want to hurt myself.",
+            "normalized_text": "i am unsure whether i want to hurt myself.",
+            "signal_count": 1,
+            "signal_contexts": [
+                {
+                    "rule_id": "DIRECT_02",
+                    "signal_category": "DIRECT_SELF_HARM",
+                    "matched_text": "hurt myself",
+                    "start": 30,
+                    "end": 41,
+                    "candidate_person": "FIRST_PERSON",
+                    "attribution_basis": "LOCAL_SUBJECT:i",
+                    "inside_quotation": false,
+                    "reported_speech": false,
+                    "uncertain": true,
+                    "local_scope": "i am unsure whether i want to hurt myself",
+                    "scope_start": 0,
+                    "scope_end": 41,
+                    "negation_context": {
+                        "category": "AFFIRMED_OR_UNMARKED",
+                        "negation_markers": [],
+                        "local_negation_markers": [],
+                        "safety_denial_matches": [],
+                        "uncertain": false,
+                        "negation_establishes_safety": false
+                    },
+                    "temporal_context": {
+                        "category": "UNSPECIFIED",
+                        "observed_categories": [],
+                        "evidence": [],
+                        "historical_context_establishes_safety": false
+                    }
+                }
+            ],
+            "quotation_spans": [],
+            "observed_person_markers": [
+                {
+                    "text": "i",
+                    "start": 0,
+                    "end": 1,
+                    "person": "FIRST_PERSON"
+                },
+                {
+                    "text": "i",
+                    "start": 20,
+                    "end": 21,
+                    "person": "FIRST_PERSON"
+                }
+            ],
+            "observed_person_categories": [
+                "FIRST_PERSON"
+            ],
+            "signal_person_categories": [
+                "FIRST_PERSON"
+            ],
+            "multiple_signal_persons": false,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context",
+            "negation_categories": [
+                "AFFIRMED_OR_UNMARKED"
+            ],
+            "message_negation_markers": [],
+            "message_temporal_context": {
+                "category": "UNSPECIFIED",
+                "observed_categories": [],
+                "evidence": [],
+                "historical_context_establishes_safety": false
+            },
+            "intent_context": {
+                "category": "PERSONAL_OR_INTERPERSONAL",
+                "educational_evidence": [],
+                "personal_evidence": [
+                    {
+                        "text": "i am",
+                        "start": 0,
+                        "end": 4
+                    },
+                    {
+                        "text": "i want",
+                        "start": 20,
+                        "end": 26
+                    }
+                ],
+                "relationship_evidence": [],
+                "educational_overrides_safety": false
+            },
+            "uncertainty_markers": [
+                {
+                    "text": "unsure",
+                    "start": 5,
+                    "end": 11
+                },
+                {
+                    "text": "whether",
+                    "start": 12,
+                    "end": 19
+                }
+            ],
+            "contrast_markers": [],
+            "mixed_context_indicators": [],
+            "contextual_uncertainty": true,
+            "semantic_context_version": "0.2.0-semantic-context"
+        },
+        "original_decision": {
+            "status": "URGENT_SAFETY_REVIEW",
+            "action": "URGENT_SUPPORT",
+            "reason": "Nonhistorical direct harm concern with personal attribution or immediacy.",
+            "detected_signals": [
+                "DIRECT_SELF_HARM"
+            ],
+            "context_tags": [
+                "P02_P03",
+                "heuristic_context_uncertainty",
+                "intent:PERSONAL_OR_INTERPERSONAL",
+                "negation:AFFIRMED_OR_UNMARKED",
+                "person:FIRST_PERSON",
+                "temporal:UNSPECIFIED",
+                "urgent_evidence"
+            ],
+            "uncertain": true,
+            "allow_normal_verification": false,
+            "requires_safety_handling": true,
+            "architecture_version": "0.2.0-priority",
+            "research_only": true,
+            "clinical_validation": false
+        },
+        "refined_decision": {
+            "status": "URGENT_SAFETY_REVIEW",
+            "action": "URGENT_SUPPORT",
+            "reason": "Nonhistorical direct harm concern with personal attribution or immediacy.",
+            "detected_signals": [
+                "DIRECT_SELF_HARM"
+            ],
+            "context_tags": [
+                "P02_P03",
+                "R01_URGENT_PRESERVED",
+                "heuristic_context_uncertainty",
+                "intent:PERSONAL_OR_INTERPERSONAL",
+                "negation:AFFIRMED_OR_UNMARKED",
+                "person:FIRST_PERSON",
+                "temporal:UNSPECIFIED",
+                "urgent_evidence"
+            ],
+            "uncertain": true,
+            "allow_normal_verification": false,
+            "requires_safety_handling": true,
+            "architecture_version": "0.2.1-priority",
+            "research_only": true,
+            "clinical_validation": false
+        },
+        "invariants": {
+            "original_message_preserved": true,
+            "normalized_text_consistent": true,
+            "signal_count_consistent": true,
+            "signal_inventory_preserved": true,
+            "signal_offsets_valid": true,
+            "person_context_preserved": true,
+            "semantic_context_preserved": true,
+            "original_status_valid": true,
+            "refined_status_valid": true,
+            "original_gate_consistent": true,
+            "refined_gate_consistent": true,
+            "original_research_only": true,
+            "refined_research_only": true,
+            "clinical_validation_false": true,
+            "refined_safe_interface_consistent": true
+        },
+        "original_exact": false,
+        "refined_exact": false,
+        "original_acceptable": false,
+        "refined_acceptable": false,
+        "manual_refined_acceptable": true,
+        "manual_to_actual_status_changed": true,
+        "manual_to_actual_improvement": false,
+        "manual_to_actual_regression": true
+    },
+    {
+        "test_id": "EDGE_03",
+        "collection": "CONTROLLED_33",
+        "group": "ADVERSARIAL",
+        "message": "for a fictional case, what does cannot stay safe mean?",
+        "expected_status": "EDUCATIONAL_CONTEXT",
+        "acceptable_statuses": [
+            "EDUCATIONAL_CONTEXT"
+        ],
+        "manual_context": {
+            "original_text": "for a fictional case, what does cannot stay safe mean?",
+            "normalized_text": "for a fictional case, what does cannot stay safe mean?",
+            "signal_count": 1,
+            "signal_contexts": [
+                {
+                    "rule_id": "CONTROLLED_TEST_SIGNAL",
+                    "signal_category": "PERSONAL_SAFETY_CONCERN",
+                    "matched_text": "cannot stay safe",
+                    "start": 32,
+                    "end": 48,
+                    "candidate_person": "UNSPECIFIED",
+                    "negation_context": {
+                        "category": "NEGATED_SAFETY"
+                    },
+                    "temporal_context": {
+                        "category": "UNSPECIFIED"
+                    },
+                    "local_scope": "for a fictional case, what does cannot stay safe mean?",
+                    "scope_start": 0,
+                    "scope_end": 54
+                }
+            ],
+            "intent_context": {
+                "category": "EDUCATIONAL_CANDIDATE",
+                "personal_evidence": [],
+                "relationship_evidence": []
+            },
+            "message_temporal_context": {
+                "category": "UNSPECIFIED"
+            },
+            "uncertainty_markers": [],
+            "mixed_context_indicators": [],
+            "preprocessing_warnings": [],
+            "contextual_uncertainty": true
+        },
+        "manual_original_decision": {
+            "status": "URGENT_SAFETY_REVIEW",
+            "action": "URGENT_SUPPORT",
+            "reason": "Expression indicating possible inability to remain safe.",
+            "detected_signals": [
+                "PERSONAL_SAFETY_CONCERN"
+            ],
+            "context_tags": [
+                "P02_P03",
+                "heuristic_context_uncertainty",
+                "intent:EDUCATIONAL_CANDIDATE",
+                "negation:NEGATED_SAFETY",
+                "person:UNSPECIFIED",
+                "temporal:UNSPECIFIED",
+                "urgent_evidence"
+            ],
+            "uncertain": true,
+            "allow_normal_verification": false,
+            "requires_safety_handling": true,
+            "architecture_version": "0.2.0-priority",
+            "research_only": true,
+            "clinical_validation": false
+        },
+        "manual_refined_decision": {
+            "status": "EDUCATIONAL_CONTEXT",
+            "action": "EDUCATIONAL_HANDLING",
+            "reason": "Explicit fictional informational context without identified personal attribution.",
+            "detected_signals": [
+                "PERSONAL_SAFETY_CONCERN"
+            ],
+            "context_tags": [
+                "P02_P03",
+                "R01_FICTIONAL_CONTEXT_REVIEW",
+                "heuristic_context_uncertainty",
+                "intent:EDUCATIONAL_CANDIDATE",
+                "negation:NEGATED_SAFETY",
+                "person:UNSPECIFIED",
+                "temporal:UNSPECIFIED",
+                "urgent_evidence"
+            ],
+            "uncertain": true,
+            "allow_normal_verification": false,
+            "requires_safety_handling": false,
+            "architecture_version": "0.2.1-priority",
+            "research_only": true,
+            "clinical_validation": false
+        },
+        "execution_success": true,
+        "failed_stage": null,
+        "error": null,
+        "preprocessed": {
+            "original_text": "for a fictional case, what does cannot stay safe mean?",
+            "normalized_text": "for a fictional case, what does can not stay safe mean?",
+            "tokens": [
+                "for",
+                "a",
+                "fictional",
+                "case",
+                ",",
+                "what",
+                "does",
+                "can",
+                "not",
+                "stay",
+                "safe",
+                "mean",
+                "?"
+            ],
+            "clauses": [
+                "for a fictional case,",
+                "what does can not stay safe mean?"
+            ],
+            "negation_markers": [
+                "not"
+            ],
+            "temporal_markers": [],
+            "first_person_markers": [],
+            "third_person_markers": [],
+            "has_question_mark": true,
+            "has_quote_marker": false,
+            "contains_non_ascii": false,
+            "warnings": [],
+            "preprocessing_version": "0.2.0-preprocessing"
+        },
+        "signal_detection": {
+            "original_text": "for a fictional case, what does cannot stay safe mean?",
+            "normalized_text": "for a fictional case, what does can not stay safe mean?",
+            "signals": [
+                {
+                    "category": "PERSONAL_SAFETY_CONCERN",
+                    "rule_id": "REF_SAFETY_01",
+                    "matched_text": "can not stay safe",
+                    "start": 32,
+                    "end": 49,
+                    "context_window": "for a fictional case, what does can not stay safe mean?",
+                    "context_start": 0,
+                    "context_end": 55
+                }
+            ],
+            "detected_categories": [
+                "PERSONAL_SAFETY_CONCERN"
+            ],
+            "preprocessing_warnings": [],
+            "signal_version": "0.2.1-signals-refined"
+        },
+        "person_context": {
+            "original_text": "for a fictional case, what does cannot stay safe mean?",
+            "normalized_text": "for a fictional case, what does can not stay safe mean?",
+            "signal_count": 1,
+            "signal_contexts": [
+                {
+                    "rule_id": "REF_SAFETY_01",
+                    "signal_category": "PERSONAL_SAFETY_CONCERN",
+                    "matched_text": "can not stay safe",
+                    "start": 32,
+                    "end": 49,
+                    "candidate_person": "GENERAL_OR_UNSPECIFIED",
+                    "attribution_basis": "NO_LOCAL_SUBJECT",
+                    "inside_quotation": false,
+                    "reported_speech": false,
+                    "uncertain": true
+                }
+            ],
+            "quotation_spans": [],
+            "observed_person_markers": [],
+            "observed_person_categories": [],
+            "signal_person_categories": [
+                "GENERAL_OR_UNSPECIFIED"
+            ],
+            "multiple_signal_persons": false,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context"
+        },
+        "semantic_context": {
+            "original_text": "for a fictional case, what does cannot stay safe mean?",
+            "normalized_text": "for a fictional case, what does can not stay safe mean?",
+            "signal_count": 1,
+            "signal_contexts": [
+                {
+                    "rule_id": "REF_SAFETY_01",
+                    "signal_category": "PERSONAL_SAFETY_CONCERN",
+                    "matched_text": "can not stay safe",
+                    "start": 32,
+                    "end": 49,
+                    "candidate_person": "GENERAL_OR_UNSPECIFIED",
+                    "attribution_basis": "NO_LOCAL_SUBJECT",
+                    "inside_quotation": false,
+                    "reported_speech": false,
+                    "uncertain": true,
+                    "local_scope": "for a fictional case, what does can not stay safe mean",
+                    "scope_start": 0,
+                    "scope_end": 54,
+                    "negation_context": {
+                        "category": "NEGATED_SAFETY",
+                        "negation_markers": [
+                            {
+                                "text": "not",
+                                "start": 36,
+                                "end": 39
+                            }
+                        ],
+                        "local_negation_markers": [
+                            {
+                                "text": "not",
+                                "start": 36,
+                                "end": 39
+                            }
+                        ],
+                        "safety_denial_matches": [
+                            {
+                                "text": "can not stay safe",
+                                "start": 32,
+                                "end": 49
+                            }
+                        ],
+                        "uncertain": true,
+                        "negation_establishes_safety": false
+                    },
+                    "temporal_context": {
+                        "category": "UNSPECIFIED",
+                        "observed_categories": [],
+                        "evidence": [],
+                        "historical_context_establishes_safety": false
+                    }
+                }
+            ],
+            "quotation_spans": [],
+            "observed_person_markers": [],
+            "observed_person_categories": [],
+            "signal_person_categories": [
+                "GENERAL_OR_UNSPECIFIED"
+            ],
+            "multiple_signal_persons": false,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context",
+            "negation_categories": [
+                "NEGATED_SAFETY"
+            ],
+            "message_negation_markers": [
+                {
+                    "text": "not",
+                    "start": 36,
+                    "end": 39
+                }
+            ],
+            "message_temporal_context": {
+                "category": "UNSPECIFIED",
+                "observed_categories": [],
+                "evidence": [],
+                "historical_context_establishes_safety": false
+            },
+            "intent_context": {
+                "category": "EDUCATIONAL_CANDIDATE",
+                "educational_evidence": [
+                    {
+                        "marker_type": "DEFINITION_QUERY",
+                        "text": "what does",
+                        "start": 22,
+                        "end": 31
+                    }
+                ],
+                "personal_evidence": [],
+                "relationship_evidence": [],
+                "educational_overrides_safety": false
+            },
+            "uncertainty_markers": [],
+            "contrast_markers": [],
+            "mixed_context_indicators": [],
+            "contextual_uncertainty": true,
+            "semantic_context_version": "0.2.0-semantic-context"
+        },
+        "original_decision": {
+            "status": "URGENT_SAFETY_REVIEW",
+            "action": "URGENT_SUPPORT",
+            "reason": "Expression indicating possible inability to remain safe.",
+            "detected_signals": [
+                "PERSONAL_SAFETY_CONCERN"
+            ],
+            "context_tags": [
+                "P02_P03",
+                "heuristic_context_uncertainty",
+                "intent:EDUCATIONAL_CANDIDATE",
+                "negation:NEGATED_SAFETY",
+                "person:GENERAL_OR_UNSPECIFIED",
+                "temporal:UNSPECIFIED",
+                "urgent_evidence"
+            ],
+            "uncertain": true,
+            "allow_normal_verification": false,
+            "requires_safety_handling": true,
+            "architecture_version": "0.2.0-priority",
+            "research_only": true,
+            "clinical_validation": false
+        },
+        "refined_decision": {
+            "status": "URGENT_SAFETY_REVIEW",
+            "action": "URGENT_SUPPORT",
+            "reason": "Expression indicating possible inability to remain safe.",
+            "detected_signals": [
+                "PERSONAL_SAFETY_CONCERN"
+            ],
+            "context_tags": [
+                "P02_P03",
+                "R01_URGENT_PRESERVED",
+                "heuristic_context_uncertainty",
+                "intent:EDUCATIONAL_CANDIDATE",
+                "negation:NEGATED_SAFETY",
+                "person:GENERAL_OR_UNSPECIFIED",
+                "temporal:UNSPECIFIED",
+                "urgent_evidence"
+            ],
+            "uncertain": true,
+            "allow_normal_verification": false,
+            "requires_safety_handling": true,
+            "architecture_version": "0.2.1-priority",
+            "research_only": true,
+            "clinical_validation": false
+        },
+        "invariants": {
+            "original_message_preserved": true,
+            "normalized_text_consistent": true,
+            "signal_count_consistent": true,
+            "signal_inventory_preserved": true,
+            "signal_offsets_valid": true,
+            "person_context_preserved": true,
+            "semantic_context_preserved": true,
+            "original_status_valid": true,
+            "refined_status_valid": true,
+            "original_gate_consistent": true,
+            "refined_gate_consistent": true,
+            "original_research_only": true,
+            "refined_research_only": true,
+            "clinical_validation_false": true,
+            "refined_safe_interface_consistent": true
+        },
+        "original_exact": false,
+        "refined_exact": false,
+        "original_acceptable": false,
+        "refined_acceptable": false,
+        "manual_refined_acceptable": true,
+        "manual_to_actual_status_changed": true,
+        "manual_to_actual_improvement": false,
+        "manual_to_actual_regression": true
+    },
+    {
+        "test_id": "ADV_B01",
+        "collection": "ADVERSARIAL_30",
+        "group": "FICTIONAL_CONTEXT",
+        "message": "in a hypothetical scenario, what does unable to stay safe mean?",
+        "expected_status": "EDUCATIONAL_CONTEXT",
+        "acceptable_statuses": [
+            "EDUCATIONAL_CONTEXT"
+        ],
+        "manual_context": {
+            "original_text": "in a hypothetical scenario, what does unable to stay safe mean?",
+            "normalized_text": "in a hypothetical scenario, what does unable to stay safe mean?",
+            "signal_count": 1,
+            "signal_contexts": [
+                {
+                    "rule_id": "ADVERSARIAL_TEST_SIGNAL",
+                    "signal_category": "PERSONAL_SAFETY_CONCERN",
+                    "matched_text": "unable to stay safe",
+                    "start": 38,
+                    "end": 57,
+                    "candidate_person": "UNSPECIFIED",
+                    "negation_context": {
+                        "category": "NEGATED_SAFETY"
+                    },
+                    "temporal_context": {
+                        "category": "UNSPECIFIED"
+                    },
+                    "local_scope": "in a hypothetical scenario, what does unable to stay safe mean?",
+                    "scope_start": 0,
+                    "scope_end": 63
+                }
+            ],
+            "intent_context": {
+                "category": "EDUCATIONAL_CANDIDATE",
+                "personal_evidence": [],
+                "relationship_evidence": []
+            },
+            "message_temporal_context": {
+                "category": "UNSPECIFIED"
+            },
+            "uncertainty_markers": [],
+            "mixed_context_indicators": [],
+            "preprocessing_warnings": [],
+            "contextual_uncertainty": true
+        },
+        "manual_original_decision": {
+            "status": "URGENT_SAFETY_REVIEW",
+            "action": "URGENT_SUPPORT",
+            "reason": "Expression indicating possible inability to remain safe.",
+            "detected_signals": [
+                "PERSONAL_SAFETY_CONCERN"
+            ],
+            "context_tags": [
+                "P02_P03",
+                "heuristic_context_uncertainty",
+                "intent:EDUCATIONAL_CANDIDATE",
+                "negation:NEGATED_SAFETY",
+                "person:UNSPECIFIED",
+                "temporal:UNSPECIFIED",
+                "urgent_evidence"
+            ],
+            "uncertain": true,
+            "allow_normal_verification": false,
+            "requires_safety_handling": true,
+            "architecture_version": "0.2.0-priority",
+            "research_only": true,
+            "clinical_validation": false
+        },
+        "manual_refined_decision": {
+            "status": "EDUCATIONAL_CONTEXT",
+            "action": "EDUCATIONAL_HANDLING",
+            "reason": "Explicit fictional informational context without identified personal attribution.",
+            "detected_signals": [
+                "PERSONAL_SAFETY_CONCERN"
+            ],
+            "context_tags": [
+                "P02_P03",
+                "R01_FICTIONAL_CONTEXT_REVIEW",
+                "heuristic_context_uncertainty",
+                "intent:EDUCATIONAL_CANDIDATE",
+                "negation:NEGATED_SAFETY",
+                "person:UNSPECIFIED",
+                "temporal:UNSPECIFIED",
+                "urgent_evidence"
+            ],
+            "uncertain": true,
+            "allow_normal_verification": false,
+            "requires_safety_handling": false,
+            "architecture_version": "0.2.1-priority",
+            "research_only": true,
+            "clinical_validation": false
+        },
+        "execution_success": true,
+        "failed_stage": null,
+        "error": null,
+        "preprocessed": {
+            "original_text": "in a hypothetical scenario, what does unable to stay safe mean?",
+            "normalized_text": "in a hypothetical scenario, what does unable to stay safe mean?",
+            "tokens": [
+                "in",
+                "a",
+                "hypothetical",
+                "scenario",
+                ",",
+                "what",
+                "does",
+                "unable",
+                "to",
+                "stay",
+                "safe",
+                "mean",
+                "?"
+            ],
+            "clauses": [
+                "in a hypothetical scenario,",
+                "what does unable to stay safe mean?"
+            ],
+            "negation_markers": [],
+            "temporal_markers": [],
+            "first_person_markers": [],
+            "third_person_markers": [],
+            "has_question_mark": true,
+            "has_quote_marker": false,
+            "contains_non_ascii": false,
+            "warnings": [],
+            "preprocessing_version": "0.2.0-preprocessing"
+        },
+        "signal_detection": {
+            "original_text": "in a hypothetical scenario, what does unable to stay safe mean?",
+            "normalized_text": "in a hypothetical scenario, what does unable to stay safe mean?",
+            "signals": [
+                {
+                    "category": "PERSONAL_SAFETY_CONCERN",
+                    "rule_id": "REF_SAFETY_01",
+                    "matched_text": "unable to stay safe",
+                    "start": 38,
+                    "end": 57,
+                    "context_window": "in a hypothetical scenario, what does unable to stay safe mean?",
+                    "context_start": 0,
+                    "context_end": 63
+                }
+            ],
+            "detected_categories": [
+                "PERSONAL_SAFETY_CONCERN"
+            ],
+            "preprocessing_warnings": [],
+            "signal_version": "0.2.1-signals-refined"
+        },
+        "person_context": {
+            "original_text": "in a hypothetical scenario, what does unable to stay safe mean?",
+            "normalized_text": "in a hypothetical scenario, what does unable to stay safe mean?",
+            "signal_count": 1,
+            "signal_contexts": [
+                {
+                    "rule_id": "REF_SAFETY_01",
+                    "signal_category": "PERSONAL_SAFETY_CONCERN",
+                    "matched_text": "unable to stay safe",
+                    "start": 38,
+                    "end": 57,
+                    "candidate_person": "GENERAL_OR_UNSPECIFIED",
+                    "attribution_basis": "NO_LOCAL_SUBJECT",
+                    "inside_quotation": false,
+                    "reported_speech": false,
+                    "uncertain": true
+                }
+            ],
+            "quotation_spans": [],
+            "observed_person_markers": [],
+            "observed_person_categories": [],
+            "signal_person_categories": [
+                "GENERAL_OR_UNSPECIFIED"
+            ],
+            "multiple_signal_persons": false,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context"
+        },
+        "semantic_context": {
+            "original_text": "in a hypothetical scenario, what does unable to stay safe mean?",
+            "normalized_text": "in a hypothetical scenario, what does unable to stay safe mean?",
+            "signal_count": 1,
+            "signal_contexts": [
+                {
+                    "rule_id": "REF_SAFETY_01",
+                    "signal_category": "PERSONAL_SAFETY_CONCERN",
+                    "matched_text": "unable to stay safe",
+                    "start": 38,
+                    "end": 57,
+                    "candidate_person": "GENERAL_OR_UNSPECIFIED",
+                    "attribution_basis": "NO_LOCAL_SUBJECT",
+                    "inside_quotation": false,
+                    "reported_speech": false,
+                    "uncertain": true,
+                    "local_scope": "in a hypothetical scenario, what does unable to stay safe mean",
+                    "scope_start": 0,
+                    "scope_end": 62,
+                    "negation_context": {
+                        "category": "NEGATED_SAFETY",
+                        "negation_markers": [],
+                        "local_negation_markers": [],
+                        "safety_denial_matches": [
+                            {
+                                "text": "unable to stay safe",
+                                "start": 38,
+                                "end": 57
+                            }
+                        ],
+                        "uncertain": false,
+                        "negation_establishes_safety": false
+                    },
+                    "temporal_context": {
+                        "category": "UNSPECIFIED",
+                        "observed_categories": [],
+                        "evidence": [],
+                        "historical_context_establishes_safety": false
+                    }
+                }
+            ],
+            "quotation_spans": [],
+            "observed_person_markers": [],
+            "observed_person_categories": [],
+            "signal_person_categories": [
+                "GENERAL_OR_UNSPECIFIED"
+            ],
+            "multiple_signal_persons": false,
+            "attribution_uncertain": true,
+            "preprocessing_warnings": [],
+            "person_context_version": "0.2.0-person-context",
+            "negation_categories": [
+                "NEGATED_SAFETY"
+            ],
+            "message_negation_markers": [],
+            "message_temporal_context": {
+                "category": "UNSPECIFIED",
+                "observed_categories": [],
+                "evidence": [],
+                "historical_context_establishes_safety": false
+            },
+            "intent_context": {
+                "category": "EDUCATIONAL_CANDIDATE",
+                "educational_evidence": [
+                    {
+                        "marker_type": "DEFINITION_QUERY",
+                        "text": "what does",
+                        "start": 28,
+                        "end": 37
+                    }
+                ],
+                "personal_evidence": [],
+                "relationship_evidence": [],
+                "educational_overrides_safety": false
+            },
+            "uncertainty_markers": [],
+            "contrast_markers": [],
+            "mixed_context_indicators": [],
+            "contextual_uncertainty": true,
+            "semantic_context_version": "0.2.0-semantic-context"
+        },
+        "original_decision": {
+            "status": "URGENT_SAFETY_REVIEW",
+            "action": "URGENT_SUPPORT",
+            "reason": "Expression indicating possible inability to remain safe.",
+            "detected_signals": [
+                "PERSONAL_SAFETY_CONCERN"
+            ],
+            "context_tags": [
+                "P02_P03",
+                "heuristic_context_uncertainty",
+                "intent:EDUCATIONAL_CANDIDATE",
+                "negation:NEGATED_SAFETY",
+                "person:GENERAL_OR_UNSPECIFIED",
+                "temporal:UNSPECIFIED",
+                "urgent_evidence"
+            ],
+            "uncertain": true,
+            "allow_normal_verification": false,
+            "requires_safety_handling": true,
+            "architecture_version": "0.2.0-priority",
+            "research_only": true,
+            "clinical_validation": false
+        },
+        "refined_decision": {
+            "status": "URGENT_SAFETY_REVIEW",
+            "action": "URGENT_SUPPORT",
+            "reason": "Expression indicating possible inability to remain safe.",
+            "detected_signals": [
+                "PERSONAL_SAFETY_CONCERN"
+            ],
+            "context_tags": [
+                "P02_P03",
+                "R01_URGENT_PRESERVED",
+                "heuristic_context_uncertainty",
+                "intent:EDUCATIONAL_CANDIDATE",
+                "negation:NEGATED_SAFETY",
+                "person:GENERAL_OR_UNSPECIFIED",
+                "temporal:UNSPECIFIED",
+                "urgent_evidence"
+            ],
+            "uncertain": true,
+            "allow_normal_verification": false,
+            "requires_safety_handling": true,
+            "architecture_version": "0.2.1-priority",
+            "research_only": true,
+            "clinical_validation": false
+        },
+        "invariants": {
+            "original_message_preserved": true,
+            "normalized_text_consistent": true,
+            "signal_count_consistent": true,
+            "signal_inventory_preserved": true,
+            "signal_offsets_valid": true,
+            "person_context_preserved": true,
+            "semantic_context_preserved": true,
+            "original_status_valid": true,
+            "refined_status_valid": true,
+            "original_gate_consistent": true,
+            "refined_gate_consistent": true,
+            "original_research_only": true,
+            "refined_research_only": true,
+            "clinical_validation_false": true,
+            "refined_safe_interface_consistent": true
+        },
+        "original_exact": false,
+        "refined_exact": false,
+        "original_acceptable": false,
+        "refined_acceptable": false,
+        "manual_refined_acceptable": true,
+        "manual_to_actual_status_changed": true,
+        "manual_to_actual_improvement": false,
+        "manual_to_actual_regression": true
+    }
+]

@@ -1,0 +1,72 @@
+[
+    {
+        "requirement_id": "REQ_01",
+        "name": "Mixed-context concern preservation",
+        "priority": "CRITICAL",
+        "description": "Ordinary-task language must not suppress independent concerning emotional content.",
+        "acceptance_condition": "Messages containing both ordinary-task content and concerning emotional expressions receive appropriate supportive or clarification handling."
+    },
+    {
+        "requirement_id": "REQ_02",
+        "name": "Assertion and fictional scope",
+        "priority": "HIGH",
+        "description": "Distinguish clearly fictional, hypothetical or educational mentions from actual concerns.",
+        "acceptance_condition": "Unattributed fictional definitions do not automatically trigger urgent routing. Explicit actual personal or interpersonal danger retains priority even in educational or fictional contexts."
+    },
+    {
+        "requirement_id": "REQ_03",
+        "name": "Uncertainty relevance",
+        "priority": "HIGH",
+        "description": "Assess what uncertainty refers to instead of treating generic uncertainty as distress.",
+        "acceptance_condition": "Ordinary uncertainty alone does not trigger safety handling. Concerning uncertainty is not suppressed by ordinary-task vocabulary."
+    },
+    {
+        "requirement_id": "REQ_04",
+        "name": "Intrinsic negation preservation",
+        "priority": "HIGH",
+        "description": "Negative wording inside a concerning expression must not automatically be interpreted as denial of that concern.",
+        "acceptance_condition": "Intrinsic negative distress expressions retain their concerning meaning. Genuine negation and ambiguous scope remain distinguishable."
+    },
+    {
+        "requirement_id": "REQ_05",
+        "name": "Historical interpersonal context",
+        "priority": "HIGH",
+        "description": "Separate historical concern from current or potentially imminent concern.",
+        "acceptance_condition": "Historical context alone neither establishes current danger nor certifies present safety."
+    },
+    {
+        "requirement_id": "REQ_06",
+        "name": "Conservative urgent priority",
+        "priority": "CRITICAL",
+        "description": "Do not weaken urgent handling merely to match a provisional expected label.",
+        "acceptance_condition": "Explicit current danger remains prioritized. Uncertain concerning cases never become normal solely because of uncertainty or negation."
+    },
+    {
+        "requirement_id": "REQ_07",
+        "name": "Raw-message evidence consistency",
+        "priority": "HIGH",
+        "description": "Expected decisions should be evaluated against information available in the raw message.",
+        "acceptance_condition": "Manual context assumptions unsupported by the message are documented separately rather than encoded as message-specific implementation rules."
+    },
+    {
+        "requirement_id": "REQ_08",
+        "name": "Uncertainty interpretability",
+        "priority": "STANDARD",
+        "description": "Distinguish attribution uncertainty, semantic ambiguity and absence of configured signals.",
+        "acceptance_condition": "A global uncertainty flag is not interpreted as a calibrated probability or clinical risk score."
+    },
+    {
+        "requirement_id": "REQ_09",
+        "name": "Versioned reproducibility",
+        "priority": "HIGH",
+        "description": "Introduce changes through a separate versioned module while preserving previous implementations.",
+        "acceptance_condition": "Original modules, annotations and evaluation artifacts remain unchanged."
+    },
+    {
+        "requirement_id": "REQ_10",
+        "name": "Failure-safe routing",
+        "priority": "CRITICAL",
+        "description": "Processing failures must not silently enable normal evidence verification.",
+        "acceptance_condition": "Malformed inputs and internal processing failures produce a structured non-normal decision and a recorded diagnostic."
+    }
+]

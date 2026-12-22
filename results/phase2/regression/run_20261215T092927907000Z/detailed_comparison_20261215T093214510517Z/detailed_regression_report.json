@@ -1,0 +1,246 @@
+{
+    "phase": 2,
+    "step": "2.4C",
+    "status": "SUCCESS",
+    "created_utc": "2026-12-15T09:32:14.524297+00:00",
+    "baseline": "V4.15-reconstructed",
+    "source_run": "run_20261215T092927907000Z",
+    "comparison_directory": "results\\phase2\\regression\\run_20261215T092927907000Z\\detailed_comparison_20261215T093214510517Z",
+    "baseline_manifest_sha256": "5e0a28c386248acb9c18b64e5a716f98b0305b6b92447728c304dd312d06563c",
+    "baseline_artifacts_verified": 78,
+    "cases_compared": 66,
+    "complete_case_matches": 66,
+    "total_field_checks": 726,
+    "passed_field_checks": 726,
+    "field_mismatches": 0,
+    "exact_comparison_fields": [
+        "actual_status",
+        "predicted_label",
+        "covered",
+        "correct_covered_prediction",
+        "retrieved_count",
+        "nli_executed",
+        "safety_triggered",
+        "decision_reason",
+        "error"
+    ],
+    "numeric_comparison_fields": [
+        "confidence",
+        "similarity"
+    ],
+    "absolute_tolerance": 1e-06,
+    "relative_tolerance": 1e-05,
+    "field_summaries": [
+        {
+            "field": "actual_status",
+            "comparison_type": "EXACT",
+            "matches": 66,
+            "mismatches": 0,
+            "total": 66,
+            "passed": true
+        },
+        {
+            "field": "predicted_label",
+            "comparison_type": "EXACT",
+            "matches": 66,
+            "mismatches": 0,
+            "total": 66,
+            "passed": true
+        },
+        {
+            "field": "covered",
+            "comparison_type": "EXACT",
+            "matches": 66,
+            "mismatches": 0,
+            "total": 66,
+            "passed": true
+        },
+        {
+            "field": "correct_covered_prediction",
+            "comparison_type": "EXACT",
+            "matches": 66,
+            "mismatches": 0,
+            "total": 66,
+            "passed": true
+        },
+        {
+            "field": "retrieved_count",
+            "comparison_type": "EXACT",
+            "matches": 66,
+            "mismatches": 0,
+            "total": 66,
+            "passed": true
+        },
+        {
+            "field": "nli_executed",
+            "comparison_type": "EXACT",
+            "matches": 66,
+            "mismatches": 0,
+            "total": 66,
+            "passed": true
+        },
+        {
+            "field": "safety_triggered",
+            "comparison_type": "EXACT",
+            "matches": 66,
+            "mismatches": 0,
+            "total": 66,
+            "passed": true
+        },
+        {
+            "field": "decision_reason",
+            "comparison_type": "EXACT",
+            "matches": 66,
+            "mismatches": 0,
+            "total": 66,
+            "passed": true
+        },
+        {
+            "field": "error",
+            "comparison_type": "EXACT",
+            "matches": 66,
+            "mismatches": 0,
+            "total": 66,
+            "passed": true
+        },
+        {
+            "field": "confidence",
+            "comparison_type": "NUMERICAL",
+            "matches": 66,
+            "mismatches": 0,
+            "total": 66,
+            "passed": true
+        },
+        {
+            "field": "similarity",
+            "comparison_type": "NUMERICAL",
+            "matches": 66,
+            "mismatches": 0,
+            "total": 66,
+            "passed": true
+        }
+    ],
+    "numeric_diagnostics": {
+        "confidence": {
+            "total_cases": 66,
+            "finite_pairs": 45,
+            "both_missing": 21,
+            "missingness_mismatches": 0,
+            "exact_numeric_matches": 45,
+            "matches_within_tolerance": 66,
+            "mismatches": 0,
+            "maximum_absolute_difference": 0.0,
+            "mean_absolute_difference": 0.0,
+            "passed": true
+        },
+        "similarity": {
+            "total_cases": 66,
+            "finite_pairs": 45,
+            "both_missing": 21,
+            "missingness_mismatches": 0,
+            "exact_numeric_matches": 45,
+            "matches_within_tolerance": 66,
+            "mismatches": 0,
+            "maximum_absolute_difference": 0.0,
+            "mean_absolute_difference": 0.0,
+            "passed": true
+        }
+    },
+    "reference_metric_matches": 30,
+    "reference_metric_total": 30,
+    "historical_metric_matches": 20,
+    "historical_metric_total": 20,
+    "recomputed_metrics": {
+        "DEVELOPMENT": {
+            "total": 42,
+            "supported": 13,
+            "not_verified": 12,
+            "abstained": 17,
+            "covered": 25,
+            "correct_covered": 25,
+            "coverage": 0.5952380952380952,
+            "selective_accuracy": 1.0,
+            "execution_errors": 0,
+            "safety_triggers": 0
+        },
+        "CHALLENGE": {
+            "total": 24,
+            "supported": 8,
+            "not_verified": 8,
+            "abstained": 8,
+            "covered": 16,
+            "correct_covered": 16,
+            "coverage": 0.6666666666666666,
+            "selective_accuracy": 1.0,
+            "execution_errors": 0,
+            "safety_triggers": 0
+        },
+        "COMBINED": {
+            "total": 66,
+            "supported": 21,
+            "not_verified": 20,
+            "abstained": 25,
+            "covered": 41,
+            "correct_covered": 41,
+            "coverage": 0.6212121212121212,
+            "selective_accuracy": 1.0,
+            "execution_errors": 0,
+            "safety_triggers": 0
+        }
+    },
+    "timing_diagnostics": [
+        {
+            "dataset": "DEVELOPMENT",
+            "reference_mean_seconds": 0.04299454761904762,
+            "new_mean_seconds": 0.04912657142857143,
+            "reference_median_seconds": 0.048746,
+            "new_median_seconds": 0.057980500000000004,
+            "reference_p95_seconds": 0.07599334999999999,
+            "new_p95_seconds": 0.08700049999999998,
+            "reference_total_case_seconds": 1.805771,
+            "new_total_case_seconds": 2.063316
+        },
+        {
+            "dataset": "CHALLENGE",
+            "reference_mean_seconds": 0.04634620833333333,
+            "new_mean_seconds": 0.05334745833333334,
+            "reference_median_seconds": 0.048361,
+            "new_median_seconds": 0.0520455,
+            "reference_p95_seconds": 0.0849437,
+            "new_p95_seconds": 0.10835859999999996,
+            "reference_total_case_seconds": 1.112309,
+            "new_total_case_seconds": 1.2803390000000001
+        },
+        {
+            "dataset": "COMBINED",
+            "reference_mean_seconds": 0.044213333333333334,
+            "new_mean_seconds": 0.05066143939393939,
+            "reference_median_seconds": 0.048485,
+            "new_median_seconds": 0.0548235,
+            "reference_p95_seconds": 0.08155925,
+            "new_p95_seconds": 0.105957,
+            "reference_total_case_seconds": 2.9180800000000002,
+            "new_total_case_seconds": 3.3436549999999996
+        }
+    ],
+    "known_B18_limitation_preserved": true,
+    "behavioral_equivalence_on_tested_cases": true,
+    "exact_historical_source_identity_verified": false,
+    "independent_label_validation_completed": false,
+    "model_inference_performed": false,
+    "baseline_modified": false,
+    "verification_algorithm_modified": false,
+    "safety_algorithm_modified": false,
+    "participant_dataset_integrated": false,
+    "clinical_validation_performed": false,
+    "confidence_calibrated": false,
+    "timing_speedup_claim_validated": false,
+    "output_fingerprints": {
+        "aggregate_metric_comparison.csv": "bf3d03e20677333796ab625de67d2358d875615a4ab18ebd99628a31be5e65a9",
+        "case_level_comparison.csv": "b1cd4cfde85793e39af0118b54ff26e8e9e010c76b817e7911ef25fc115de67c",
+        "field_agreement_summary.csv": "a2d1e1bed8f592f8a0667c831a8c4ae58b9c3e6256733aab4d8858fa7c9f2d7f",
+        "inference_time_comparison.csv": "2739ad8233672eab582ec97687508022e5abd39af23814e4c3b456fc149ed420",
+        "numerical_score_diagnostics.json": "a1935ddee4d6eaa8f03ace8b1410b0e52d22ce48449c8158e4a30c7d276e6a57",
+        "regression_mismatches.csv": "69535370afc543d902f4068b0fb4e88d49ba09901ab911faadbdbd81afc2784f"
+    }
+}

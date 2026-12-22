@@ -1,0 +1,17 @@
+{
+    "python": "3.13.0 (tags/v3.13.0:60403a5, Oct  7 2024, 09:38:07) [MSC v.1941 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "packages": {
+        "numpy": "2.4.6",
+        "pandas": "3.0.3",
+        "torch": "2.14.0",
+        "transformers": "5.17.0",
+        "sentence-transformers": "6.1.0",
+        "huggingface-hub": "1.32.0",
+        "scikit-learn": "1.9.0",
+        "scipy": "1.17.1",
+        "tokenizers": "0.23.2",
+        "safetensors": "0.8.0"
+    },
+    "historical_environment_identity_verified": false
+}

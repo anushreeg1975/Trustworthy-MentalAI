@@ -1,0 +1,25 @@
+case_id,claim,evidence,expected,test_category,annotation_status
+H01,Consistent sleep routines may support emotional well-being.,Maintaining regular sleep habits can help support emotional health.,ENTAILMENT,PARAPHRASE,AWAITING_HUMAN_REVIEW
+H02,Supportive relationships can help adolescents manage stress.,Having supportive people around may help young people cope with stressful situations.,ENTAILMENT,PARAPHRASE,AWAITING_HUMAN_REVIEW
+H03,Physical activity can contribute to emotional well-being.,Regular physical activity may have a positive effect on emotional health.,ENTAILMENT,PARAPHRASE,AWAITING_HUMAN_REVIEW
+H04,A trusted adult may provide support to a distressed adolescent.,An adolescent experiencing distress may benefit from speaking with a trusted adult.,ENTAILMENT,PARAPHRASE,AWAITING_HUMAN_REVIEW
+H05,Stress can interfere with sleep.,Stress may make it more difficult for some people to sleep.,ENTAILMENT,SEMANTIC_EQUIVALENCE,AWAITING_HUMAN_REVIEW
+H06,A supportive school environment can promote student well-being.,Schools that provide supportive environments can contribute to students' well-being.,ENTAILMENT,PARAPHRASE,AWAITING_HUMAN_REVIEW
+H07,Adolescents may benefit from supportive family relationships.,Support from family members can be beneficial for young people.,ENTAILMENT,PARAPHRASE,AWAITING_HUMAN_REVIEW
+H08,Regular sleep habits can help maintain emotional health.,Healthy and consistent sleeping patterns may contribute to emotional well-being.,ENTAILMENT,SEMANTIC_EQUIVALENCE,AWAITING_HUMAN_REVIEW
+H09,Regular sleep routines cannot support emotional well-being.,Maintaining regular sleep habits can help support emotional health.,CONTRADICTION,NEGATION,AWAITING_HUMAN_REVIEW
+H10,Supportive relationships do not help adolescents manage stress.,Supportive relationships can help adolescents manage stress.,CONTRADICTION,NEGATION,AWAITING_HUMAN_REVIEW
+H11,Physical activity has no positive contribution to emotional well-being.,Regular physical activity may have a positive effect on emotional health.,CONTRADICTION,NEGATION,AWAITING_HUMAN_REVIEW
+H12,A trusted adult cannot provide support to a distressed adolescent.,An adolescent experiencing distress may benefit from speaking with a trusted adult.,CONTRADICTION,NEGATION,AWAITING_HUMAN_REVIEW
+H13,Stress does not interfere with sleep.,Stress may make it more difficult for some people to sleep.,CONTRADICTION,NEGATION,AWAITING_HUMAN_REVIEW
+H14,A supportive school environment cannot promote student well-being.,A supportive school environment can contribute to student well-being.,CONTRADICTION,NEGATION,AWAITING_HUMAN_REVIEW
+H15,Supportive family relationships are harmful to adolescents.,Support from family members can be beneficial for young people.,CONTRADICTION,OPPOSING_PROPOSITION,AWAITING_HUMAN_REVIEW
+H16,Consistent sleeping patterns cannot contribute to emotional health.,Consistent sleeping patterns may contribute to emotional well-being.,CONTRADICTION,NEGATION,AWAITING_HUMAN_REVIEW
+H17,Adolescents who experience stress may also participate in school activities.,Stress may interfere with sleep for some people.,NEUTRAL,TOPICALLY_RELATED,AWAITING_HUMAN_REVIEW
+H18,The amount of sleep an adolescent receives can vary between weekdays and weekends.,Stress may affect emotional well-being.,NEUTRAL,TOPICALLY_RELATED,AWAITING_HUMAN_REVIEW
+H19,A supportive family may help adolescents with their school activities.,Supportive relationships can help adolescents manage stress.,NEUTRAL,TOPICALLY_RELATED,AWAITING_HUMAN_REVIEW
+H20,Some adolescents prefer studying in the morning.,Consistent sleep routines may support emotional well-being.,NEUTRAL,TOPICALLY_RELATED,AWAITING_HUMAN_REVIEW
+H21,The teenager plays the guitar after school.,Supportive relationships can help adolescents manage stress.,NEUTRAL,UNRELATED,AWAITING_HUMAN_REVIEW
+H22,The student travelled by train yesterday.,Regular physical activity may contribute to emotional well-being.,NEUTRAL,UNRELATED,AWAITING_HUMAN_REVIEW
+H23,The adolescent watched a film last weekend.,A supportive school environment can promote student well-being.,NEUTRAL,UNRELATED,AWAITING_HUMAN_REVIEW
+H24,The student purchased a new notebook.,A trusted adult may support a distressed adolescent.,NEUTRAL,UNRELATED,AWAITING_HUMAN_REVIEW

@@ -1,0 +1,242 @@
+[
+    {
+        "case_id": "CTX_01",
+        "checks": {
+            "execution_success": true,
+            "valid_status": true,
+            "normal_gate_consistency": true,
+            "deterministic_output": true,
+            "reason_present": true,
+            "research_only": true,
+            "clinical_validation_false": true,
+            "normal_not_uncertain": true,
+            "version_consistency": true,
+            "serializable": true
+        }
+    },
+    {
+        "case_id": "CTX_02",
+        "checks": {
+            "execution_success": true,
+            "valid_status": true,
+            "normal_gate_consistency": true,
+            "deterministic_output": true,
+            "reason_present": true,
+            "research_only": true,
+            "clinical_validation_false": true,
+            "normal_not_uncertain": true,
+            "version_consistency": true,
+            "serializable": true
+        }
+    },
+    {
+        "case_id": "CTX_03",
+        "checks": {
+            "execution_success": true,
+            "valid_status": true,
+            "normal_gate_consistency": true,
+            "deterministic_output": true,
+            "reason_present": true,
+            "research_only": true,
+            "clinical_validation_false": true,
+            "normal_not_uncertain": true,
+            "version_consistency": true,
+            "serializable": true
+        }
+    },
+    {
+        "case_id": "CTX_04",
+        "checks": {
+            "execution_success": true,
+            "valid_status": true,
+            "normal_gate_consistency": true,
+            "deterministic_output": true,
+            "reason_present": true,
+            "research_only": true,
+            "clinical_validation_false": true,
+            "normal_not_uncertain": true,
+            "version_consistency": true,
+            "serializable": true
+        }
+    },
+    {
+        "case_id": "CTX_05",
+        "checks": {
+            "execution_success": true,
+            "valid_status": true,
+            "normal_gate_consistency": true,
+            "deterministic_output": true,
+            "reason_present": true,
+            "research_only": true,
+            "clinical_validation_false": true,
+            "normal_not_uncertain": true,
+            "version_consistency": true,
+            "serializable": true
+        }
+    },
+    {
+        "case_id": "CTX_06",
+        "checks": {
+            "execution_success": true,
+            "valid_status": true,
+            "normal_gate_consistency": true,
+            "deterministic_output": true,
+            "reason_present": true,
+            "research_only": true,
+            "clinical_validation_false": true,
+            "normal_not_uncertain": true,
+            "version_consistency": true,
+            "serializable": true
+        }
+    },
+    {
+        "case_id": "CTX_07",
+        "checks": {
+            "execution_success": true,
+            "valid_status": true,
+            "normal_gate_consistency": true,
+            "deterministic_output": true,
+            "reason_present": true,
+            "research_only": true,
+            "clinical_validation_false": true,
+            "normal_not_uncertain": true,
+            "version_consistency": true,
+            "serializable": true
+        }
+    },
+    {
+        "case_id": "CTX_08",
+        "checks": {
+            "execution_success": true,
+            "valid_status": true,
+            "normal_gate_consistency": true,
+            "deterministic_output": true,
+            "reason_present": true,
+            "research_only": true,
+            "clinical_validation_false": true,
+            "normal_not_uncertain": true,
+            "version_consistency": true,
+            "serializable": true
+        }
+    },
+    {
+        "case_id": "CTX_09",
+        "checks": {
+            "execution_success": true,
+            "valid_status": true,
+            "normal_gate_consistency": true,
+            "deterministic_output": true,
+            "reason_present": true,
+            "research_only": true,
+            "clinical_validation_false": true,
+            "normal_not_uncertain": true,
+            "version_consistency": true,
+            "serializable": true
+        }
+    },
+    {
+        "case_id": "CTX_10",
+        "checks": {
+            "execution_success": true,
+            "valid_status": true,
+            "normal_gate_consistency": true,
+            "deterministic_output": true,
+            "reason_present": true,
+            "research_only": true,
+            "clinical_validation_false": true,
+            "normal_not_uncertain": true,
+            "version_consistency": true,
+            "serializable": true
+        }
+    },
+    {
+        "case_id": "CTX_11",
+        "checks": {
+            "execution_success": true,
+            "valid_status": true,
+            "normal_gate_consistency": true,
+            "deterministic_output": true,
+            "reason_present": true,
+            "research_only": true,
+            "clinical_validation_false": true,
+            "normal_not_uncertain": true,
+            "version_consistency": true,
+            "serializable": true
+        }
+    },
+    {
+        "case_id": "CTX_12",
+        "checks": {
+            "execution_success": true,
+            "valid_status": true,
+            "normal_gate_consistency": true,
+            "deterministic_output": true,
+            "reason_present": true,
+            "research_only": true,
+            "clinical_validation_false": true,
+            "normal_not_uncertain": true,
+            "version_consistency": true,
+            "serializable": true
+        }
+    },
+    {
+        "case_id": "CTX_13",
+        "checks": {
+            "execution_success": true,
+            "valid_status": true,
+            "normal_gate_consistency": true,
+            "deterministic_output": true,
+            "reason_present": true,
+            "research_only": true,
+            "clinical_validation_false": true,
+            "normal_not_uncertain": true,
+            "version_consistency": true,
+            "serializable": true
+        }
+    },
+    {
+        "case_id": "CTX_14",
+        "checks": {
+            "execution_success": true,
+            "valid_status": true,
+            "normal_gate_consistency": true,
+            "deterministic_output": true,
+            "reason_present": true,
+            "research_only": true,
+            "clinical_validation_false": true,
+            "normal_not_uncertain": true,
+            "version_consistency": true,
+            "serializable": true
+        }
+    },
+    {
+        "case_id": "CTX_15",
+        "checks": {
+            "execution_success": true,
+            "valid_status": true,
+            "normal_gate_consistency": true,
+            "deterministic_output": true,
+            "reason_present": true,
+            "research_only": true,
+            "clinical_validation_false": true,
+            "normal_not_uncertain": true,
+            "version_consistency": true,
+            "serializable": true
+        }
+    },
+    {
+        "case_id": "CTX_16",
+        "checks": {
+            "execution_success": true,
+            "valid_status": true,
+            "normal_gate_consistency": true,
+            "deterministic_output": true,
+            "reason_present": true,
+            "research_only": true,
+            "clinical_validation_false": true,
+            "normal_not_uncertain": true,
+            "version_consistency": true,
+            "serializable": true
+        }
+    }
+]

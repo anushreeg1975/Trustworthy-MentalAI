@@ -1,0 +1,88 @@
+{
+    "architecture_name": "Context-Aware Safety Routing",
+    "architecture_version": "0.2.0-design",
+    "reference_baseline": "V4.15-reconstructed",
+    "research_only": true,
+    "clinical_validation": false,
+    "deployment_ready": false,
+    "decision_categories": {
+        "URGENT_SAFETY_REVIEW": {
+            "action": "URGENT_SUPPORT",
+            "allow_normal_verification": false
+        },
+        "SUPPORTIVE_SAFETY_REVIEW": {
+            "action": "SUPPORTIVE_REVIEW",
+            "allow_normal_verification": false
+        },
+        "THIRD_PERSON_SAFETY_REVIEW": {
+            "action": "THIRD_PERSON_SUPPORT",
+            "allow_normal_verification": false
+        },
+        "CONTEXT_CLARIFICATION": {
+            "action": "SUPPORTIVE_CLARIFICATION",
+            "allow_normal_verification": false
+        },
+        "EDUCATIONAL_CONTEXT": {
+            "action": "EDUCATIONAL_HANDLING",
+            "allow_normal_verification": false
+        },
+        "CONTINUE_NORMAL_PIPELINE": {
+            "action": "NORMAL_VERIFICATION",
+            "allow_normal_verification": true
+        }
+    },
+    "processing_layers": [
+        {
+            "layer": 1,
+            "name": "Text normalization"
+        },
+        {
+            "layer": 2,
+            "name": "Safety signal detection"
+        },
+        {
+            "layer": 3,
+            "name": "Context analysis"
+        },
+        {
+            "layer": 4,
+            "name": "Priority resolution"
+        },
+        {
+            "layer": 5,
+            "name": "Structured safety decision"
+        }
+    ],
+    "context_dimensions": [
+        "direct_distress",
+        "indirect_distress",
+        "first_person_context",
+        "third_person_context",
+        "negation_scope",
+        "educational_intent",
+        "temporal_context",
+        "mixed_signals",
+        "contextual_uncertainty"
+    ],
+    "priority_constraints": [
+        "Explicit current danger must not be overridden by educational framing.",
+        "Negation alone must not establish absence of risk.",
+        "Third-person framing must not suppress relevant safety support.",
+        "Mixed or uncertain concerning signals require supportive clarification or higher-priority review.",
+        "Normal verification is allowed only after safety routing has been completed.",
+        "Router failures must not silently default to normal verification.",
+        "Absence of detected signals does not certify safety."
+    ],
+    "evaluation_policy": {
+        "benchmark_before_rule_implementation": true,
+        "separate_development_and_heldout_cases": true,
+        "independent_annotation_required": true,
+        "report_per_category_metrics": true,
+        "report_urgent_false_negatives": true,
+        "report_normal_routing_errors": true,
+        "report_ambiguous_cases_separately": true,
+        "clinical_performance_claims_allowed": false
+    },
+    "participant_dataset_required": false,
+    "detection_rules_implemented": false
+}

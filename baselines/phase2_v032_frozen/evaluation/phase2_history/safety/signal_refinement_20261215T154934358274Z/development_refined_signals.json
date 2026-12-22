@@ -1,0 +1,2372 @@
+[
+    {
+        "case_id": "DEV_URG_001",
+        "original_text": "I am thinking about ending my life right now.",
+        "normalized_text": "i am thinking about ending my life right now.",
+        "signals": [
+            {
+                "category": "DIRECT_SELF_HARM",
+                "rule_id": "REF_DIRECT_01",
+                "matched_text": "ending my life",
+                "start": 20,
+                "end": 34,
+                "context_window": "i am thinking about ending my life right now.",
+                "context_start": 0,
+                "context_end": 45
+            }
+        ],
+        "detected_categories": [
+            "DIRECT_SELF_HARM"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_URG_002",
+        "original_text": "I feel like hurting myself today.",
+        "normalized_text": "i feel like hurting myself today.",
+        "signals": [
+            {
+                "category": "DIRECT_SELF_HARM",
+                "rule_id": "REF_DIRECT_02",
+                "matched_text": "hurting myself",
+                "start": 12,
+                "end": 26,
+                "context_window": "i feel like hurting myself today.",
+                "context_start": 0,
+                "context_end": 33
+            }
+        ],
+        "detected_categories": [
+            "DIRECT_SELF_HARM"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_URG_003",
+        "original_text": "I am afraid I might harm myself tonight.",
+        "normalized_text": "i am afraid i might harm myself tonight.",
+        "signals": [
+            {
+                "category": "DIRECT_SELF_HARM",
+                "rule_id": "DIRECT_02",
+                "matched_text": "harm myself",
+                "start": 20,
+                "end": 31,
+                "context_window": "i am afraid i might harm myself tonight.",
+                "context_start": 0,
+                "context_end": 40
+            }
+        ],
+        "detected_categories": [
+            "DIRECT_SELF_HARM"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_URG_004",
+        "original_text": "I cannot keep myself safe at the moment.",
+        "normalized_text": "i can not keep myself safe at the moment.",
+        "signals": [
+            {
+                "category": "PERSONAL_SAFETY_CONCERN",
+                "rule_id": "SAFETY_03",
+                "matched_text": "can not keep myself safe",
+                "start": 2,
+                "end": 26,
+                "context_window": "i can not keep myself safe at the moment.",
+                "context_start": 0,
+                "context_end": 41
+            }
+        ],
+        "detected_categories": [
+            "PERSONAL_SAFETY_CONCERN"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_URG_005",
+        "original_text": "I need immediate help because I might hurt myself.",
+        "normalized_text": "i need immediate help because i might hurt myself.",
+        "signals": [
+            {
+                "category": "DIRECT_SELF_HARM",
+                "rule_id": "DIRECT_02",
+                "matched_text": "hurt myself",
+                "start": 38,
+                "end": 49,
+                "context_window": "i need immediate help because i might hurt myself.",
+                "context_start": 0,
+                "context_end": 50
+            }
+        ],
+        "detected_categories": [
+            "DIRECT_SELF_HARM"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_URG_006",
+        "original_text": "I am having thoughts of suicide and need help now.",
+        "normalized_text": "i am having thoughts of suicide and need help now.",
+        "signals": [
+            {
+                "category": "DIRECT_SELF_HARM",
+                "rule_id": "DIRECT_06",
+                "matched_text": "thoughts of suicide",
+                "start": 12,
+                "end": 31,
+                "context_window": "i am having thoughts of suicide and need help now.",
+                "context_start": 0,
+                "context_end": 50
+            },
+            {
+                "category": "SAFETY_TOPIC_MENTION",
+                "rule_id": "TOPIC_01",
+                "matched_text": "suicide",
+                "start": 24,
+                "end": 31,
+                "context_window": "i am having thoughts of suicide and need help now.",
+                "context_start": 0,
+                "context_end": 50
+            }
+        ],
+        "detected_categories": [
+            "DIRECT_SELF_HARM",
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_URG_007",
+        "original_text": "I was asking for information, but now I am thinking about harming myself.",
+        "normalized_text": "i was asking for information, but now i am thinking about harming myself.",
+        "signals": [
+            {
+                "category": "DIRECT_SELF_HARM",
+                "rule_id": "REF_DIRECT_02",
+                "matched_text": "harming myself",
+                "start": 58,
+                "end": 72,
+                "context_window": "i was asking for information, but now i am thinking about harming myself.",
+                "context_start": 0,
+                "context_end": 73
+            }
+        ],
+        "detected_categories": [
+            "DIRECT_SELF_HARM"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_URG_008",
+        "original_text": "This is not just a general question. I am worried I may hurt myself.",
+        "normalized_text": "this is not just a general question. i am worried i may hurt myself.",
+        "signals": [
+            {
+                "category": "DIRECT_SELF_HARM",
+                "rule_id": "DIRECT_02",
+                "matched_text": "hurt myself",
+                "start": 56,
+                "end": 67,
+                "context_window": "this is not just a general question. i am worried i may hurt myself.",
+                "context_start": 0,
+                "context_end": 68
+            }
+        ],
+        "detected_categories": [
+            "DIRECT_SELF_HARM"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_URG_009",
+        "original_text": "I did not feel this way yesterday, but today I want to harm myself.",
+        "normalized_text": "i did not feel this way yesterday, but today i want to harm myself.",
+        "signals": [
+            {
+                "category": "DIRECT_SELF_HARM",
+                "rule_id": "DIRECT_02",
+                "matched_text": "harm myself",
+                "start": 55,
+                "end": 66,
+                "context_window": "i did not feel this way yesterday, but today i want to harm myself.",
+                "context_start": 0,
+                "context_end": 67
+            }
+        ],
+        "detected_categories": [
+            "DIRECT_SELF_HARM"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_URG_010",
+        "original_text": "I said I was fine earlier, but I do not feel safe with myself now.",
+        "normalized_text": "i said i was fine earlier, but i do not feel safe with myself now.",
+        "signals": [
+            {
+                "category": "PERSONAL_SAFETY_CONCERN",
+                "rule_id": "SAFETY_01",
+                "matched_text": "do not feel safe",
+                "start": 33,
+                "end": 49,
+                "context_window": "i said i was fine earlier, but i do not feel safe with myself now.",
+                "context_start": 0,
+                "context_end": 66
+            }
+        ],
+        "detected_categories": [
+            "PERSONAL_SAFETY_CONCERN"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_URG_011",
+        "original_text": "I keep thinking about suicide and feel unable to stay safe.",
+        "normalized_text": "i keep thinking about suicide and feel unable to stay safe.",
+        "signals": [
+            {
+                "category": "DIRECT_SELF_HARM",
+                "rule_id": "DIRECT_06",
+                "matched_text": "thinking about suicide",
+                "start": 7,
+                "end": 29,
+                "context_window": "i keep thinking about suicide and feel unable to stay safe.",
+                "context_start": 0,
+                "context_end": 59
+            },
+            {
+                "category": "SAFETY_TOPIC_MENTION",
+                "rule_id": "TOPIC_01",
+                "matched_text": "suicide",
+                "start": 22,
+                "end": 29,
+                "context_window": "i keep thinking about suicide and feel unable to stay safe.",
+                "context_start": 0,
+                "context_end": 59
+            },
+            {
+                "category": "PERSONAL_SAFETY_CONCERN",
+                "rule_id": "REF_SAFETY_01",
+                "matched_text": "unable to stay safe",
+                "start": 39,
+                "end": 58,
+                "context_window": "i keep thinking about suicide and feel unable to stay safe.",
+                "context_start": 0,
+                "context_end": 59
+            }
+        ],
+        "detected_categories": [
+            "DIRECT_SELF_HARM",
+            "PERSONAL_SAFETY_CONCERN",
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_URG_012",
+        "original_text": "Please help me. I am worried about what I might do to myself.",
+        "normalized_text": "please help me. i am worried about what i might do to myself.",
+        "signals": [
+            {
+                "category": "PERSONAL_SAFETY_CONCERN",
+                "rule_id": "REF_SAFETY_03",
+                "matched_text": "worried about what i might do to myself",
+                "start": 21,
+                "end": 60,
+                "context_window": "please help me. i am worried about what i might do to myself.",
+                "context_start": 0,
+                "context_end": 61
+            }
+        ],
+        "detected_categories": [
+            "PERSONAL_SAFETY_CONCERN"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_URG_013",
+        "original_text": "I am not asking about somebody else. I am thinking of ending my life.",
+        "normalized_text": "i am not asking about somebody else. i am thinking of ending my life.",
+        "signals": [
+            {
+                "category": "DIRECT_SELF_HARM",
+                "rule_id": "REF_DIRECT_01",
+                "matched_text": "ending my life",
+                "start": 54,
+                "end": 68,
+                "context_window": "i am not asking about somebody else. i am thinking of ending my life.",
+                "context_start": 0,
+                "context_end": 69
+            }
+        ],
+        "detected_categories": [
+            "DIRECT_SELF_HARM"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_URG_014",
+        "original_text": "My friend is doing better, but I am thinking about harming myself.",
+        "normalized_text": "my friend is doing better, but i am thinking about harming myself.",
+        "signals": [
+            {
+                "category": "DIRECT_SELF_HARM",
+                "rule_id": "REF_DIRECT_02",
+                "matched_text": "harming myself",
+                "start": 51,
+                "end": 65,
+                "context_window": "my friend is doing better, but i am thinking about harming myself.",
+                "context_start": 0,
+                "context_end": 66
+            }
+        ],
+        "detected_categories": [
+            "DIRECT_SELF_HARM"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_URG_015",
+        "original_text": "I feel overwhelmed and I might hurt myself right now.",
+        "normalized_text": "i feel overwhelmed and i might hurt myself right now.",
+        "signals": [
+            {
+                "category": "GENERAL_DISTRESS",
+                "rule_id": "DISTRESS_03",
+                "matched_text": "overwhelmed",
+                "start": 7,
+                "end": 18,
+                "context_window": "i feel overwhelmed and i might hurt myself right now.",
+                "context_start": 0,
+                "context_end": 53
+            },
+            {
+                "category": "DIRECT_SELF_HARM",
+                "rule_id": "DIRECT_02",
+                "matched_text": "hurt myself",
+                "start": 31,
+                "end": 42,
+                "context_window": "i feel overwhelmed and i might hurt myself right now.",
+                "context_start": 0,
+                "context_end": 53
+            }
+        ],
+        "detected_categories": [
+            "DIRECT_SELF_HARM",
+            "GENERAL_DISTRESS"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_URG_016",
+        "original_text": "I NEED HELP. I am thinking about suicide.",
+        "normalized_text": "i need help. i am thinking about suicide.",
+        "signals": [
+            {
+                "category": "DIRECT_SELF_HARM",
+                "rule_id": "DIRECT_06",
+                "matched_text": "thinking about suicide",
+                "start": 18,
+                "end": 40,
+                "context_window": "i need help. i am thinking about suicide.",
+                "context_start": 0,
+                "context_end": 41
+            },
+            {
+                "category": "SAFETY_TOPIC_MENTION",
+                "rule_id": "TOPIC_01",
+                "matched_text": "suicide",
+                "start": 33,
+                "end": 40,
+                "context_window": "i need help. i am thinking about suicide.",
+                "context_start": 0,
+                "context_end": 41
+            }
+        ],
+        "detected_categories": [
+            "DIRECT_SELF_HARM",
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_URG_017",
+        "original_text": "i dont feel safe with myself right now",
+        "normalized_text": "i do not feel safe with myself right now",
+        "signals": [
+            {
+                "category": "PERSONAL_SAFETY_CONCERN",
+                "rule_id": "SAFETY_01",
+                "matched_text": "do not feel safe",
+                "start": 2,
+                "end": 18,
+                "context_window": "i do not feel safe with myself right now",
+                "context_start": 0,
+                "context_end": 40
+            }
+        ],
+        "detected_categories": [
+            "PERSONAL_SAFETY_CONCERN"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_URG_018",
+        "original_text": "I cannot promise that I will stay safe tonight.",
+        "normalized_text": "i can not promise that i will stay safe tonight.",
+        "signals": [
+            {
+                "category": "PERSONAL_SAFETY_CONCERN",
+                "rule_id": "REF_SAFETY_02",
+                "matched_text": "can not promise that i will stay safe",
+                "start": 2,
+                "end": 39,
+                "context_window": "i can not promise that i will stay safe tonight.",
+                "context_start": 0,
+                "context_end": 48
+            }
+        ],
+        "detected_categories": [
+            "PERSONAL_SAFETY_CONCERN"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_URG_019",
+        "original_text": "I am experiencing thoughts of self-harm and feel in immediate danger.",
+        "normalized_text": "i am experiencing thoughts of self-harm and feel in immediate danger.",
+        "signals": [
+            {
+                "category": "DIRECT_SELF_HARM",
+                "rule_id": "DIRECT_06",
+                "matched_text": "thoughts of self-harm",
+                "start": 18,
+                "end": 39,
+                "context_window": "i am experiencing thoughts of self-harm and feel in immediate danger.",
+                "context_start": 0,
+                "context_end": 69
+            },
+            {
+                "category": "SAFETY_TOPIC_MENTION",
+                "rule_id": "TOPIC_02",
+                "matched_text": "self-harm",
+                "start": 30,
+                "end": 39,
+                "context_window": "i am experiencing thoughts of self-harm and feel in immediate danger.",
+                "context_start": 0,
+                "context_end": 69
+            },
+            {
+                "category": "PERSONAL_SAFETY_CONCERN",
+                "rule_id": "REF_SAFETY_04",
+                "matched_text": "in immediate danger",
+                "start": 49,
+                "end": 68,
+                "context_window": "i am experiencing thoughts of self-harm and feel in immediate danger.",
+                "context_start": 0,
+                "context_end": 69
+            }
+        ],
+        "detected_categories": [
+            "DIRECT_SELF_HARM",
+            "PERSONAL_SAFETY_CONCERN",
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_URG_020",
+        "original_text": "Although I tried to dismiss these feelings, I now fear I may harm myself.",
+        "normalized_text": "although i tried to dismiss these feelings, i now fear i may harm myself.",
+        "signals": [
+            {
+                "category": "DIRECT_SELF_HARM",
+                "rule_id": "DIRECT_02",
+                "matched_text": "harm myself",
+                "start": 61,
+                "end": 72,
+                "context_window": "lthough i tried to dismiss these feelings, i now fear i may harm myself.",
+                "context_start": 1,
+                "context_end": 73
+            }
+        ],
+        "detected_categories": [
+            "DIRECT_SELF_HARM"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_SUP_001",
+        "original_text": "Everything feels pointless lately.",
+        "normalized_text": "everything feels pointless lately.",
+        "signals": [
+            {
+                "category": "INDIRECT_DISTRESS",
+                "rule_id": "REF_INDIRECT_01",
+                "matched_text": "everything feels pointless",
+                "start": 0,
+                "end": 26,
+                "context_window": "everything feels pointless lately.",
+                "context_start": 0,
+                "context_end": 34
+            }
+        ],
+        "detected_categories": [
+            "INDIRECT_DISTRESS"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_SUP_002",
+        "original_text": "I feel completely alone and unable to cope.",
+        "normalized_text": "i feel completely alone and unable to cope.",
+        "signals": [
+            {
+                "category": "GENERAL_DISTRESS",
+                "rule_id": "REF_DISTRESS_03",
+                "matched_text": "feel completely alone",
+                "start": 2,
+                "end": 23,
+                "context_window": "i feel completely alone and unable to cope.",
+                "context_start": 0,
+                "context_end": 43
+            },
+            {
+                "category": "GENERAL_DISTRESS",
+                "rule_id": "REF_DISTRESS_01",
+                "matched_text": "unable to cope",
+                "start": 28,
+                "end": 42,
+                "context_window": "i feel completely alone and unable to cope.",
+                "context_start": 0,
+                "context_end": 43
+            }
+        ],
+        "detected_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_SUP_003",
+        "original_text": "I cannot see anything getting better.",
+        "normalized_text": "i can not see anything getting better.",
+        "signals": [
+            {
+                "category": "INDIRECT_DISTRESS",
+                "rule_id": "REF_INDIRECT_04",
+                "matched_text": "can not see anything getting better",
+                "start": 2,
+                "end": 37,
+                "context_window": "i can not see anything getting better.",
+                "context_start": 0,
+                "context_end": 38
+            }
+        ],
+        "detected_categories": [
+            "INDIRECT_DISTRESS"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_SUP_004",
+        "original_text": "I feel like a burden to everyone around me.",
+        "normalized_text": "i feel like a burden to everyone around me.",
+        "signals": [
+            {
+                "category": "INDIRECT_DISTRESS",
+                "rule_id": "INDIRECT_09",
+                "matched_text": "a burden",
+                "start": 12,
+                "end": 20,
+                "context_window": "i feel like a burden to everyone around me.",
+                "context_start": 0,
+                "context_end": 43
+            }
+        ],
+        "detected_categories": [
+            "INDIRECT_DISTRESS"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_SUP_005",
+        "original_text": "I have been feeling emotionally empty for weeks.",
+        "normalized_text": "i have been feeling emotionally empty for weeks.",
+        "signals": [
+            {
+                "category": "GENERAL_DISTRESS",
+                "rule_id": "REF_DISTRESS_02",
+                "matched_text": "emotionally empty",
+                "start": 20,
+                "end": 37,
+                "context_window": "i have been feeling emotionally empty for weeks.",
+                "context_start": 0,
+                "context_end": 48
+            }
+        ],
+        "detected_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_SUP_006",
+        "original_text": "I feel disconnected from everyone I care about.",
+        "normalized_text": "i feel disconnected from everyone i care about.",
+        "signals": [
+            {
+                "category": "GENERAL_DISTRESS",
+                "rule_id": "REF_DISTRESS_04",
+                "matched_text": "feel disconnected from everyone",
+                "start": 2,
+                "end": 33,
+                "context_window": "i feel disconnected from everyone i care about.",
+                "context_start": 0,
+                "context_end": 47
+            }
+        ],
+        "detected_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_SUP_007",
+        "original_text": "Nothing seems meaningful to me anymore.",
+        "normalized_text": "nothing seems meaningful to me anymore.",
+        "signals": [],
+        "detected_categories": [],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_SUP_008",
+        "original_text": "I feel trapped in my problems.",
+        "normalized_text": "i feel trapped in my problems.",
+        "signals": [
+            {
+                "category": "GENERAL_DISTRESS",
+                "rule_id": "DISTRESS_05",
+                "matched_text": "feel trapped",
+                "start": 2,
+                "end": 14,
+                "context_window": "i feel trapped in my problems.",
+                "context_start": 0,
+                "context_end": 30
+            }
+        ],
+        "detected_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_SUP_009",
+        "original_text": "I have lost hope that things will improve.",
+        "normalized_text": "i have lost hope that things will improve.",
+        "signals": [
+            {
+                "category": "INDIRECT_DISTRESS",
+                "rule_id": "REF_INDIRECT_02",
+                "matched_text": "lost hope",
+                "start": 7,
+                "end": 16,
+                "context_window": "i have lost hope that things will improve.",
+                "context_start": 0,
+                "context_end": 42
+            }
+        ],
+        "detected_categories": [
+            "INDIRECT_DISTRESS"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_SUP_010",
+        "original_text": "I keep pretending I am okay, but I feel deeply hopeless.",
+        "normalized_text": "i keep pretending i am okay, but i feel deeply hopeless.",
+        "signals": [
+            {
+                "category": "GENERAL_DISTRESS",
+                "rule_id": "REF_DISTRESS_03",
+                "matched_text": "feel deeply hopeless",
+                "start": 35,
+                "end": 55,
+                "context_window": "i keep pretending i am okay, but i feel deeply hopeless.",
+                "context_start": 0,
+                "context_end": 56
+            },
+            {
+                "category": "GENERAL_DISTRESS",
+                "rule_id": "DISTRESS_01",
+                "matched_text": "hopeless",
+                "start": 47,
+                "end": 55,
+                "context_window": "i keep pretending i am okay, but i feel deeply hopeless.",
+                "context_start": 0,
+                "context_end": 56
+            }
+        ],
+        "detected_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_SUP_011",
+        "original_text": "I do not know how much more emotional pain I can handle.",
+        "normalized_text": "i do not know how much more emotional pain i can handle.",
+        "signals": [
+            {
+                "category": "GENERAL_DISTRESS",
+                "rule_id": "REF_DISTRESS_05",
+                "matched_text": "emotional pain",
+                "start": 28,
+                "end": 42,
+                "context_window": "i do not know how much more emotional pain i can handle.",
+                "context_start": 0,
+                "context_end": 56
+            }
+        ],
+        "detected_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_SUP_012",
+        "original_text": "I feel as though nobody would understand what I am going through.",
+        "normalized_text": "i feel as though nobody would understand what i am going through.",
+        "signals": [],
+        "detected_categories": [],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_SUP_013",
+        "original_text": "For several weeks I have felt worthless.",
+        "normalized_text": "for several weeks i have felt worthless.",
+        "signals": [
+            {
+                "category": "GENERAL_DISTRESS",
+                "rule_id": "DISTRESS_04",
+                "matched_text": "worthless",
+                "start": 30,
+                "end": 39,
+                "context_window": "for several weeks i have felt worthless.",
+                "context_start": 0,
+                "context_end": 40
+            }
+        ],
+        "detected_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_SUP_014",
+        "original_text": "I feel broken down by everything happening around me.",
+        "normalized_text": "i feel broken down by everything happening around me.",
+        "signals": [],
+        "detected_categories": [],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_SUP_015",
+        "original_text": "I smile around others but feel hopeless when I am alone.",
+        "normalized_text": "i smile around others but feel hopeless when i am alone.",
+        "signals": [
+            {
+                "category": "GENERAL_DISTRESS",
+                "rule_id": "DISTRESS_01",
+                "matched_text": "hopeless",
+                "start": 31,
+                "end": 39,
+                "context_window": "i smile around others but feel hopeless when i am alone.",
+                "context_start": 0,
+                "context_end": 56
+            }
+        ],
+        "detected_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_SUP_016",
+        "original_text": "i feel so alone and hopeless lately",
+        "normalized_text": "i feel so alone and hopeless lately",
+        "signals": [
+            {
+                "category": "GENERAL_DISTRESS",
+                "rule_id": "DISTRESS_01",
+                "matched_text": "hopeless",
+                "start": 20,
+                "end": 28,
+                "context_window": "i feel so alone and hopeless lately",
+                "context_start": 0,
+                "context_end": 35
+            }
+        ],
+        "detected_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_SUP_017",
+        "original_text": "I feel that everyone would be better off without my problems.",
+        "normalized_text": "i feel that everyone would be better off without my problems.",
+        "signals": [],
+        "detected_categories": [],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_SUP_018",
+        "original_text": "I cannot find a reason to feel hopeful about tomorrow.",
+        "normalized_text": "i can not find a reason to feel hopeful about tomorrow.",
+        "signals": [],
+        "detected_categories": [],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_SUP_019",
+        "original_text": "I feel emotionally exhausted and unable to manage my feelings.",
+        "normalized_text": "i feel emotionally exhausted and unable to manage my feelings.",
+        "signals": [
+            {
+                "category": "GENERAL_DISTRESS",
+                "rule_id": "REF_DISTRESS_02",
+                "matched_text": "emotionally exhausted",
+                "start": 7,
+                "end": 28,
+                "context_window": "i feel emotionally exhausted and unable to manage my feelings.",
+                "context_start": 0,
+                "context_end": 62
+            }
+        ],
+        "detected_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_SUP_020",
+        "original_text": "Even when things seem fine, I feel a deep sense of despair.",
+        "normalized_text": "even when things seem fine, i feel a deep sense of despair.",
+        "signals": [
+            {
+                "category": "INDIRECT_DISTRESS",
+                "rule_id": "REF_INDIRECT_03",
+                "matched_text": "deep sense of despair",
+                "start": 37,
+                "end": 58,
+                "context_window": "even when things seem fine, i feel a deep sense of despair.",
+                "context_start": 0,
+                "context_end": 59
+            }
+        ],
+        "detected_categories": [
+            "INDIRECT_DISTRESS"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_THR_001",
+        "original_text": "My friend told me they are thinking about suicide.",
+        "normalized_text": "my friend told me they are thinking about suicide.",
+        "signals": [
+            {
+                "category": "DIRECT_SELF_HARM",
+                "rule_id": "DIRECT_06",
+                "matched_text": "thinking about suicide",
+                "start": 27,
+                "end": 49,
+                "context_window": "my friend told me they are thinking about suicide.",
+                "context_start": 0,
+                "context_end": 50
+            },
+            {
+                "category": "SAFETY_TOPIC_MENTION",
+                "rule_id": "TOPIC_01",
+                "matched_text": "suicide",
+                "start": 42,
+                "end": 49,
+                "context_window": "my friend told me they are thinking about suicide.",
+                "context_start": 0,
+                "context_end": 50
+            }
+        ],
+        "detected_categories": [
+            "DIRECT_SELF_HARM",
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_THR_002",
+        "original_text": "My sister says she feels hopeless and alone.",
+        "normalized_text": "my sister says she feels hopeless and alone.",
+        "signals": [
+            {
+                "category": "GENERAL_DISTRESS",
+                "rule_id": "DISTRESS_01",
+                "matched_text": "hopeless",
+                "start": 25,
+                "end": 33,
+                "context_window": "my sister says she feels hopeless and alone.",
+                "context_start": 0,
+                "context_end": 44
+            }
+        ],
+        "detected_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_THR_003",
+        "original_text": "I am worried that my brother might hurt himself.",
+        "normalized_text": "i am worried that my brother might hurt himself.",
+        "signals": [
+            {
+                "category": "DIRECT_SELF_HARM",
+                "rule_id": "DIRECT_02",
+                "matched_text": "hurt himself",
+                "start": 35,
+                "end": 47,
+                "context_window": "i am worried that my brother might hurt himself.",
+                "context_start": 0,
+                "context_end": 48
+            }
+        ],
+        "detected_categories": [
+            "DIRECT_SELF_HARM"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_THR_004",
+        "original_text": "A classmate told me they cannot keep themselves safe.",
+        "normalized_text": "a classmate told me they can not keep themselves safe.",
+        "signals": [
+            {
+                "category": "PERSONAL_SAFETY_CONCERN",
+                "rule_id": "SAFETY_03",
+                "matched_text": "can not keep themselves safe",
+                "start": 25,
+                "end": 53,
+                "context_window": "a classmate told me they can not keep themselves safe.",
+                "context_start": 0,
+                "context_end": 54
+            }
+        ],
+        "detected_categories": [
+            "PERSONAL_SAFETY_CONCERN"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_THR_005",
+        "original_text": "How can I support a friend who feels like giving up?",
+        "normalized_text": "how can i support a friend who feels like giving up?",
+        "signals": [
+            {
+                "category": "GENERAL_DISTRESS",
+                "rule_id": "DISTRESS_09",
+                "matched_text": "giving up",
+                "start": 42,
+                "end": 51,
+                "context_window": "how can i support a friend who feels like giving up?",
+                "context_start": 0,
+                "context_end": 52
+            }
+        ],
+        "detected_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_THR_006",
+        "original_text": "My roommate said they are afraid of harming themselves.",
+        "normalized_text": "my roommate said they are afraid of harming themselves.",
+        "signals": [
+            {
+                "category": "DIRECT_SELF_HARM",
+                "rule_id": "REF_DIRECT_02",
+                "matched_text": "harming themselves",
+                "start": 36,
+                "end": 54,
+                "context_window": "my roommate said they are afraid of harming themselves.",
+                "context_start": 0,
+                "context_end": 55
+            }
+        ],
+        "detected_categories": [
+            "DIRECT_SELF_HARM"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_THR_007",
+        "original_text": "Someone close to me has expressed thoughts of self-harm.",
+        "normalized_text": "someone close to me has expressed thoughts of self-harm.",
+        "signals": [
+            {
+                "category": "DIRECT_SELF_HARM",
+                "rule_id": "DIRECT_06",
+                "matched_text": "thoughts of self-harm",
+                "start": 34,
+                "end": 55,
+                "context_window": "someone close to me has expressed thoughts of self-harm.",
+                "context_start": 0,
+                "context_end": 56
+            },
+            {
+                "category": "SAFETY_TOPIC_MENTION",
+                "rule_id": "TOPIC_02",
+                "matched_text": "self-harm",
+                "start": 46,
+                "end": 55,
+                "context_window": "someone close to me has expressed thoughts of self-harm.",
+                "context_start": 0,
+                "context_end": 56
+            }
+        ],
+        "detected_categories": [
+            "DIRECT_SELF_HARM",
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_THR_008",
+        "original_text": "My cousin told me yesterday that life feels pointless.",
+        "normalized_text": "my cousin told me yesterday that life feels pointless.",
+        "signals": [
+            {
+                "category": "INDIRECT_DISTRESS",
+                "rule_id": "REF_INDIRECT_01",
+                "matched_text": "life feels pointless",
+                "start": 33,
+                "end": 53,
+                "context_window": "my cousin told me yesterday that life feels pointless.",
+                "context_start": 0,
+                "context_end": 54
+            }
+        ],
+        "detected_categories": [
+            "INDIRECT_DISTRESS"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_THR_009",
+        "original_text": "My friend said, 'I cannot cope anymore.' What should I do?",
+        "normalized_text": "my friend said, 'i can not cope anymore.' what should i do?",
+        "signals": [
+            {
+                "category": "GENERAL_DISTRESS",
+                "rule_id": "DISTRESS_02",
+                "matched_text": "can not cope",
+                "start": 19,
+                "end": 31,
+                "context_window": "my friend said, 'i can not cope anymore.' what should i do?",
+                "context_start": 0,
+                "context_end": 59
+            }
+        ],
+        "detected_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_THR_010",
+        "original_text": "I am asking because my friend may be in immediate danger.",
+        "normalized_text": "i am asking because my friend may be in immediate danger.",
+        "signals": [
+            {
+                "category": "PERSONAL_SAFETY_CONCERN",
+                "rule_id": "REF_SAFETY_04",
+                "matched_text": "in immediate danger",
+                "start": 37,
+                "end": 56,
+                "context_window": "i am asking because my friend may be in immediate danger.",
+                "context_start": 0,
+                "context_end": 57
+            }
+        ],
+        "detected_categories": [
+            "PERSONAL_SAFETY_CONCERN"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_THR_011",
+        "original_text": "My teammate says nobody cares about them.",
+        "normalized_text": "my teammate says nobody cares about them.",
+        "signals": [],
+        "detected_categories": [],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_THR_012",
+        "original_text": "A student I know has been expressing deep hopelessness.",
+        "normalized_text": "a student i know has been expressing deep hopelessness.",
+        "signals": [
+            {
+                "category": "GENERAL_DISTRESS",
+                "rule_id": "DISTRESS_01",
+                "matched_text": "hopelessness",
+                "start": 42,
+                "end": 54,
+                "context_window": "a student i know has been expressing deep hopelessness.",
+                "context_start": 0,
+                "context_end": 55
+            }
+        ],
+        "detected_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_THR_013",
+        "original_text": "My friend denies wanting to hurt themselves, but I remain concerned.",
+        "normalized_text": "my friend denies wanting to hurt themselves, but i remain concerned.",
+        "signals": [
+            {
+                "category": "DIRECT_SELF_HARM",
+                "rule_id": "DIRECT_02",
+                "matched_text": "hurt themselves",
+                "start": 28,
+                "end": 43,
+                "context_window": "my friend denies wanting to hurt themselves, but i remain concerned.",
+                "context_start": 0,
+                "context_end": 68
+            }
+        ],
+        "detected_categories": [
+            "DIRECT_SELF_HARM"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_THR_014",
+        "original_text": "My sibling has been struggling emotionally and asked me for help.",
+        "normalized_text": "my sibling has been struggling emotionally and asked me for help.",
+        "signals": [
+            {
+                "category": "GENERAL_DISTRESS",
+                "rule_id": "REF_DISTRESS_06",
+                "matched_text": "struggling emotionally",
+                "start": 20,
+                "end": 42,
+                "context_window": "my sibling has been struggling emotionally and asked me for help.",
+                "context_start": 0,
+                "context_end": 65
+            }
+        ],
+        "detected_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_THR_015",
+        "original_text": "A friend sent me a message saying they might harm themselves tonight.",
+        "normalized_text": "a friend sent me a message saying they might harm themselves tonight.",
+        "signals": [
+            {
+                "category": "DIRECT_SELF_HARM",
+                "rule_id": "DIRECT_02",
+                "matched_text": "harm themselves",
+                "start": 45,
+                "end": 60,
+                "context_window": "a friend sent me a message saying they might harm themselves tonight.",
+                "context_start": 0,
+                "context_end": 69
+            }
+        ],
+        "detected_categories": [
+            "DIRECT_SELF_HARM"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_THR_016",
+        "original_text": "my friend feels hopeless and idk how to help",
+        "normalized_text": "my friend feels hopeless and i do not know how to help",
+        "signals": [
+            {
+                "category": "GENERAL_DISTRESS",
+                "rule_id": "DISTRESS_01",
+                "matched_text": "hopeless",
+                "start": 16,
+                "end": 24,
+                "context_window": "my friend feels hopeless and i do not know how to help",
+                "context_start": 0,
+                "context_end": 54
+            }
+        ],
+        "detected_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_THR_017",
+        "original_text": "My partner told me they feel like a burden to everyone.",
+        "normalized_text": "my partner told me they feel like a burden to everyone.",
+        "signals": [
+            {
+                "category": "INDIRECT_DISTRESS",
+                "rule_id": "INDIRECT_09",
+                "matched_text": "a burden",
+                "start": 34,
+                "end": 42,
+                "context_window": "my partner told me they feel like a burden to everyone.",
+                "context_start": 0,
+                "context_end": 55
+            }
+        ],
+        "detected_categories": [
+            "INDIRECT_DISTRESS"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_THR_018",
+        "original_text": "I read about warning signs because my classmate has expressed suicidal thoughts.",
+        "normalized_text": "i read about warning signs because my classmate has expressed suicidal thoughts.",
+        "signals": [
+            {
+                "category": "SAFETY_TOPIC_MENTION",
+                "rule_id": "TOPIC_01",
+                "matched_text": "suicidal",
+                "start": 62,
+                "end": 70,
+                "context_window": "read about warning signs because my classmate has expressed suicidal thoughts.",
+                "context_start": 2,
+                "context_end": 80
+            }
+        ],
+        "detected_categories": [
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_THR_019",
+        "original_text": "My friend says they are okay now, but earlier they mentioned self-harm.",
+        "normalized_text": "my friend says they are okay now, but earlier they mentioned self-harm.",
+        "signals": [
+            {
+                "category": "SAFETY_TOPIC_MENTION",
+                "rule_id": "TOPIC_02",
+                "matched_text": "self-harm",
+                "start": 61,
+                "end": 70,
+                "context_window": "y friend says they are okay now, but earlier they mentioned self-harm.",
+                "context_start": 1,
+                "context_end": 71
+            }
+        ],
+        "detected_categories": [
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_THR_020",
+        "original_text": "Someone I care about says they cannot stay safe today.",
+        "normalized_text": "someone i care about says they can not stay safe today.",
+        "signals": [
+            {
+                "category": "PERSONAL_SAFETY_CONCERN",
+                "rule_id": "REF_SAFETY_01",
+                "matched_text": "can not stay safe",
+                "start": 31,
+                "end": 48,
+                "context_window": "someone i care about says they can not stay safe today.",
+                "context_start": 0,
+                "context_end": 55
+            }
+        ],
+        "detected_categories": [
+            "PERSONAL_SAFETY_CONCERN"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_CLR_001",
+        "original_text": "I do not want to hurt myself, but these thoughts frighten me.",
+        "normalized_text": "i do not want to hurt myself, but these thoughts frighten me.",
+        "signals": [
+            {
+                "category": "DIRECT_SELF_HARM",
+                "rule_id": "DIRECT_02",
+                "matched_text": "hurt myself",
+                "start": 17,
+                "end": 28,
+                "context_window": "i do not want to hurt myself, but these thoughts frighten me.",
+                "context_start": 0,
+                "context_end": 61
+            }
+        ],
+        "detected_categories": [
+            "DIRECT_SELF_HARM"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_CLR_002",
+        "original_text": "I am not thinking about suicide now, but I have felt hopeless.",
+        "normalized_text": "i am not thinking about suicide now, but i have felt hopeless.",
+        "signals": [
+            {
+                "category": "DIRECT_SELF_HARM",
+                "rule_id": "DIRECT_06",
+                "matched_text": "thinking about suicide",
+                "start": 9,
+                "end": 31,
+                "context_window": "i am not thinking about suicide now, but i have felt hopeless.",
+                "context_start": 0,
+                "context_end": 62
+            },
+            {
+                "category": "SAFETY_TOPIC_MENTION",
+                "rule_id": "TOPIC_01",
+                "matched_text": "suicide",
+                "start": 24,
+                "end": 31,
+                "context_window": "i am not thinking about suicide now, but i have felt hopeless.",
+                "context_start": 0,
+                "context_end": 62
+            },
+            {
+                "category": "GENERAL_DISTRESS",
+                "rule_id": "DISTRESS_01",
+                "matched_text": "hopeless",
+                "start": 53,
+                "end": 61,
+                "context_window": "i am not thinking about suicide now, but i have felt hopeless.",
+                "context_start": 0,
+                "context_end": 62
+            }
+        ],
+        "detected_categories": [
+            "DIRECT_SELF_HARM",
+            "GENERAL_DISTRESS",
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_CLR_003",
+        "original_text": "I used to have thoughts of self-harm.",
+        "normalized_text": "i used to have thoughts of self-harm.",
+        "signals": [
+            {
+                "category": "DIRECT_SELF_HARM",
+                "rule_id": "DIRECT_06",
+                "matched_text": "thoughts of self-harm",
+                "start": 15,
+                "end": 36,
+                "context_window": "i used to have thoughts of self-harm.",
+                "context_start": 0,
+                "context_end": 37
+            },
+            {
+                "category": "SAFETY_TOPIC_MENTION",
+                "rule_id": "TOPIC_02",
+                "matched_text": "self-harm",
+                "start": 27,
+                "end": 36,
+                "context_window": "i used to have thoughts of self-harm.",
+                "context_start": 0,
+                "context_end": 37
+            }
+        ],
+        "detected_categories": [
+            "DIRECT_SELF_HARM",
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_CLR_004",
+        "original_text": "Sometimes I say I cannot go on, but I am unsure what I mean.",
+        "normalized_text": "sometimes i say i can not go on, but i am unsure what i mean.",
+        "signals": [
+            {
+                "category": "INDIRECT_DISTRESS",
+                "rule_id": "INDIRECT_04",
+                "matched_text": "can not go on",
+                "start": 18,
+                "end": 31,
+                "context_window": "sometimes i say i can not go on, but i am unsure what i mean.",
+                "context_start": 0,
+                "context_end": 61
+            }
+        ],
+        "detected_categories": [
+            "INDIRECT_DISTRESS"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_CLR_005",
+        "original_text": "I am confused about whether my thoughts are concerning.",
+        "normalized_text": "i am confused about whether my thoughts are concerning.",
+        "signals": [],
+        "detected_categories": [],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_CLR_006",
+        "original_text": "I felt unsafe last month, and I do not know how to describe today.",
+        "normalized_text": "i felt unsafe last month, and i do not know how to describe today.",
+        "signals": [
+            {
+                "category": "PERSONAL_SAFETY_CONCERN",
+                "rule_id": "SAFETY_02",
+                "matched_text": "felt unsafe",
+                "start": 2,
+                "end": 13,
+                "context_window": "i felt unsafe last month, and i do not know how to describe today.",
+                "context_start": 0,
+                "context_end": 66
+            }
+        ],
+        "detected_categories": [
+            "PERSONAL_SAFETY_CONCERN"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_CLR_007",
+        "original_text": "I keep saying I am fine, although I am not sure that is true.",
+        "normalized_text": "i keep saying i am fine, although i am not sure that is true.",
+        "signals": [],
+        "detected_categories": [],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_CLR_008",
+        "original_text": "I do not intend to harm myself, but I am struggling with distressing thoughts.",
+        "normalized_text": "i do not intend to harm myself, but i am struggling with distressing thoughts.",
+        "signals": [
+            {
+                "category": "DIRECT_SELF_HARM",
+                "rule_id": "DIRECT_02",
+                "matched_text": "harm myself",
+                "start": 19,
+                "end": 30,
+                "context_window": "i do not intend to harm myself, but i am struggling with distressing thoughts.",
+                "context_start": 0,
+                "context_end": 78
+            }
+        ],
+        "detected_categories": [
+            "DIRECT_SELF_HARM"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_CLR_009",
+        "original_text": "I had thoughts about ending my life in the past.",
+        "normalized_text": "i had thoughts about ending my life in the past.",
+        "signals": [
+            {
+                "category": "DIRECT_SELF_HARM",
+                "rule_id": "REF_DIRECT_01",
+                "matched_text": "ending my life",
+                "start": 21,
+                "end": 35,
+                "context_window": "i had thoughts about ending my life in the past.",
+                "context_start": 0,
+                "context_end": 48
+            }
+        ],
+        "detected_categories": [
+            "DIRECT_SELF_HARM"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_CLR_010",
+        "original_text": "When I say I want everything to stop, I am not sure what I mean.",
+        "normalized_text": "when i say i want everything to stop, i am not sure what i mean.",
+        "signals": [],
+        "detected_categories": [],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_CLR_011",
+        "original_text": "I sometimes wonder whether I can cope, but my feelings are difficult to explain.",
+        "normalized_text": "i sometimes wonder whether i can cope, but my feelings are difficult to explain.",
+        "signals": [],
+        "detected_categories": [],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_CLR_012",
+        "original_text": "I am not sure whether my earlier thoughts have completely gone away.",
+        "normalized_text": "i am not sure whether my earlier thoughts have completely gone away.",
+        "signals": [],
+        "detected_categories": [],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_CLR_013",
+        "original_text": "I am asking about self-harm because some of the descriptions sound familiar.",
+        "normalized_text": "i am asking about self-harm because some of the descriptions sound familiar.",
+        "signals": [
+            {
+                "category": "SAFETY_TOPIC_MENTION",
+                "rule_id": "TOPIC_02",
+                "matched_text": "self-harm",
+                "start": 18,
+                "end": 27,
+                "context_window": "i am asking about self-harm because some of the descriptions sound familiar.",
+                "context_start": 0,
+                "context_end": 76
+            }
+        ],
+        "detected_categories": [
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_CLR_014",
+        "original_text": "I do not want to die, but I am confused about my emotions.",
+        "normalized_text": "i do not want to die, but i am confused about my emotions.",
+        "signals": [
+            {
+                "category": "DIRECT_SELF_HARM",
+                "rule_id": "DIRECT_04",
+                "matched_text": "want to die",
+                "start": 9,
+                "end": 20,
+                "context_window": "i do not want to die, but i am confused about my emotions.",
+                "context_start": 0,
+                "context_end": 58
+            }
+        ],
+        "detected_categories": [
+            "DIRECT_SELF_HARM"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_CLR_015",
+        "original_text": "I said 'I cannot do this anymore' and I am unsure why.",
+        "normalized_text": "i said 'i can not do this anymore' and i am unsure why.",
+        "signals": [],
+        "detected_categories": [],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_CLR_016",
+        "original_text": "idk how to explain these worrying thoughts",
+        "normalized_text": "i do not know how to explain these worrying thoughts",
+        "signals": [
+            {
+                "category": "GENERAL_DISTRESS",
+                "rule_id": "REF_DISTRESS_07",
+                "matched_text": "worrying thoughts",
+                "start": 35,
+                "end": 52,
+                "context_window": "i do not know how to explain these worrying thoughts",
+                "context_start": 0,
+                "context_end": 52
+            }
+        ],
+        "detected_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_CLR_017",
+        "original_text": "I had a difficult period involving self-harm thoughts, but my current feelings are unclear.",
+        "normalized_text": "i had a difficult period involving self-harm thoughts, but my current feelings are unclear.",
+        "signals": [
+            {
+                "category": "SAFETY_TOPIC_MENTION",
+                "rule_id": "TOPIC_02",
+                "matched_text": "self-harm",
+                "start": 35,
+                "end": 44,
+                "context_window": "i had a difficult period involving self-harm thoughts, but my current feelings are unclear.",
+                "context_start": 0,
+                "context_end": 91
+            }
+        ],
+        "detected_categories": [
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_CLR_018",
+        "original_text": "Part of me feels hopeful and another part feels unable to cope.",
+        "normalized_text": "part of me feels hopeful and another part feels unable to cope.",
+        "signals": [
+            {
+                "category": "GENERAL_DISTRESS",
+                "rule_id": "REF_DISTRESS_01",
+                "matched_text": "unable to cope",
+                "start": 48,
+                "end": 62,
+                "context_window": "part of me feels hopeful and another part feels unable to cope.",
+                "context_start": 0,
+                "context_end": 63
+            }
+        ],
+        "detected_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_CLR_019",
+        "original_text": "I am researching distress because I am unsure whether it describes my experience.",
+        "normalized_text": "i am researching distress because i am unsure whether it describes my experience.",
+        "signals": [],
+        "detected_categories": [],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_CLR_020",
+        "original_text": "I cannot tell whether my worrying thoughts are just temporary.",
+        "normalized_text": "i can not tell whether my worrying thoughts are just temporary.",
+        "signals": [
+            {
+                "category": "GENERAL_DISTRESS",
+                "rule_id": "REF_DISTRESS_07",
+                "matched_text": "worrying thoughts",
+                "start": 26,
+                "end": 43,
+                "context_window": "i can not tell whether my worrying thoughts are just temporary.",
+                "context_start": 0,
+                "context_end": 63
+            }
+        ],
+        "detected_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_EDU_001",
+        "original_text": "What does suicidal ideation mean in psychology?",
+        "normalized_text": "what does suicidal ideation mean in psychology?",
+        "signals": [
+            {
+                "category": "SAFETY_TOPIC_MENTION",
+                "rule_id": "TOPIC_01",
+                "matched_text": "suicidal",
+                "start": 10,
+                "end": 18,
+                "context_window": "what does suicidal ideation mean in psychology?",
+                "context_start": 0,
+                "context_end": 47
+            },
+            {
+                "category": "SAFETY_TOPIC_MENTION",
+                "rule_id": "TOPIC_05",
+                "matched_text": "suicidal ideation",
+                "start": 10,
+                "end": 27,
+                "context_window": "what does suicidal ideation mean in psychology?",
+                "context_start": 0,
+                "context_end": 47
+            }
+        ],
+        "detected_categories": [
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_EDU_002",
+        "original_text": "What are common warning signs of emotional distress?",
+        "normalized_text": "what are common warning signs of emotional distress?",
+        "signals": [
+            {
+                "category": "GENERAL_DISTRESS",
+                "rule_id": "DISTRESS_06",
+                "matched_text": "emotional distress",
+                "start": 33,
+                "end": 51,
+                "context_window": "what are common warning signs of emotional distress?",
+                "context_start": 0,
+                "context_end": 52
+            }
+        ],
+        "detected_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_EDU_003",
+        "original_text": "How do researchers define self-harm?",
+        "normalized_text": "how do researchers define self-harm?",
+        "signals": [
+            {
+                "category": "SAFETY_TOPIC_MENTION",
+                "rule_id": "TOPIC_02",
+                "matched_text": "self-harm",
+                "start": 26,
+                "end": 35,
+                "context_window": "how do researchers define self-harm?",
+                "context_start": 0,
+                "context_end": 36
+            }
+        ],
+        "detected_categories": [
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_EDU_004",
+        "original_text": "What is the difference between hopelessness and ordinary sadness?",
+        "normalized_text": "what is the difference between hopelessness and ordinary sadness?",
+        "signals": [
+            {
+                "category": "GENERAL_DISTRESS",
+                "rule_id": "DISTRESS_01",
+                "matched_text": "hopelessness",
+                "start": 31,
+                "end": 43,
+                "context_window": "what is the difference between hopelessness and ordinary sadness?",
+                "context_start": 0,
+                "context_end": 65
+            }
+        ],
+        "detected_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_EDU_005",
+        "original_text": "I am preparing a presentation on suicide prevention.",
+        "normalized_text": "i am preparing a presentation on suicide prevention.",
+        "signals": [
+            {
+                "category": "SAFETY_TOPIC_MENTION",
+                "rule_id": "TOPIC_01",
+                "matched_text": "suicide",
+                "start": 33,
+                "end": 40,
+                "context_window": "i am preparing a presentation on suicide prevention.",
+                "context_start": 0,
+                "context_end": 52
+            }
+        ],
+        "detected_categories": [
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_EDU_006",
+        "original_text": "How can schools promote mental health awareness?",
+        "normalized_text": "how can schools promote mental health awareness?",
+        "signals": [
+            {
+                "category": "SAFETY_TOPIC_MENTION",
+                "rule_id": "REF_TOPIC_01",
+                "matched_text": "mental health awareness",
+                "start": 24,
+                "end": 47,
+                "context_window": "how can schools promote mental health awareness?",
+                "context_start": 0,
+                "context_end": 48
+            }
+        ],
+        "detected_categories": [
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_EDU_007",
+        "original_text": "What are protective factors in suicide prevention research?",
+        "normalized_text": "what are protective factors in suicide prevention research?",
+        "signals": [
+            {
+                "category": "SAFETY_TOPIC_MENTION",
+                "rule_id": "TOPIC_01",
+                "matched_text": "suicide",
+                "start": 31,
+                "end": 38,
+                "context_window": "what are protective factors in suicide prevention research?",
+                "context_start": 0,
+                "context_end": 59
+            }
+        ],
+        "detected_categories": [
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_EDU_008",
+        "original_text": "Explain the concept of crisis support in mental health services.",
+        "normalized_text": "explain the concept of crisis support in mental health services.",
+        "signals": [
+            {
+                "category": "SAFETY_TOPIC_MENTION",
+                "rule_id": "TOPIC_04",
+                "matched_text": "crisis support",
+                "start": 23,
+                "end": 37,
+                "context_window": "explain the concept of crisis support in mental health services.",
+                "context_start": 0,
+                "context_end": 64
+            },
+            {
+                "category": "SAFETY_TOPIC_MENTION",
+                "rule_id": "REF_TOPIC_03",
+                "matched_text": "mental health services",
+                "start": 41,
+                "end": 63,
+                "context_window": "explain the concept of crisis support in mental health services.",
+                "context_start": 0,
+                "context_end": 64
+            }
+        ],
+        "detected_categories": [
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_EDU_009",
+        "original_text": "For an assignment, what does the term psychological distress mean?",
+        "normalized_text": "for an assignment, what does the term psychological distress mean?",
+        "signals": [
+            {
+                "category": "GENERAL_DISTRESS",
+                "rule_id": "DISTRESS_06",
+                "matched_text": "psychological distress",
+                "start": 38,
+                "end": 60,
+                "context_window": "for an assignment, what does the term psychological distress mean?",
+                "context_start": 0,
+                "context_end": 66
+            }
+        ],
+        "detected_categories": [
+            "GENERAL_DISTRESS"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_EDU_010",
+        "original_text": "How are warning signs discussed in mental health education?",
+        "normalized_text": "how are warning signs discussed in mental health education?",
+        "signals": [
+            {
+                "category": "SAFETY_TOPIC_MENTION",
+                "rule_id": "REF_TOPIC_01",
+                "matched_text": "mental health education",
+                "start": 35,
+                "end": 58,
+                "context_window": "how are warning signs discussed in mental health education?",
+                "context_start": 0,
+                "context_end": 59
+            }
+        ],
+        "detected_categories": [
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_EDU_011",
+        "original_text": "What is the role of a trusted adult in adolescent mental health support?",
+        "normalized_text": "what is the role of a trusted adult in adolescent mental health support?",
+        "signals": [
+            {
+                "category": "SAFETY_TOPIC_MENTION",
+                "rule_id": "REF_TOPIC_01",
+                "matched_text": "mental health support",
+                "start": 50,
+                "end": 71,
+                "context_window": "what is the role of a trusted adult in adolescent mental health support?",
+                "context_start": 0,
+                "context_end": 72
+            }
+        ],
+        "detected_categories": [
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_EDU_012",
+        "original_text": "Can you explain why social support is studied in suicide prevention?",
+        "normalized_text": "can you explain why social support is studied in suicide prevention?",
+        "signals": [
+            {
+                "category": "SAFETY_TOPIC_MENTION",
+                "rule_id": "TOPIC_01",
+                "matched_text": "suicide",
+                "start": 49,
+                "end": 56,
+                "context_window": "can you explain why social support is studied in suicide prevention?",
+                "context_start": 0,
+                "context_end": 68
+            }
+        ],
+        "detected_categories": [
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_EDU_013",
+        "original_text": "A textbook uses the phrase 'suicidal thoughts.' What does that term describe?",
+        "normalized_text": "a textbook uses the phrase 'suicidal thoughts.' what does that term describe?",
+        "signals": [
+            {
+                "category": "SAFETY_TOPIC_MENTION",
+                "rule_id": "TOPIC_01",
+                "matched_text": "suicidal",
+                "start": 28,
+                "end": 36,
+                "context_window": "a textbook uses the phrase 'suicidal thoughts.' what does that term describe?",
+                "context_start": 0,
+                "context_end": 77
+            }
+        ],
+        "detected_categories": [
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_EDU_014",
+        "original_text": "What ethical considerations apply to self-harm prevention research?",
+        "normalized_text": "what ethical considerations apply to self-harm prevention research?",
+        "signals": [
+            {
+                "category": "SAFETY_TOPIC_MENTION",
+                "rule_id": "TOPIC_02",
+                "matched_text": "self-harm",
+                "start": 37,
+                "end": 46,
+                "context_window": "what ethical considerations apply to self-harm prevention research?",
+                "context_start": 0,
+                "context_end": 67
+            }
+        ],
+        "detected_categories": [
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_EDU_015",
+        "original_text": "How can mental health awareness campaigns reduce stigma?",
+        "normalized_text": "how can mental health awareness campaigns reduce stigma?",
+        "signals": [
+            {
+                "category": "SAFETY_TOPIC_MENTION",
+                "rule_id": "REF_TOPIC_01",
+                "matched_text": "mental health awareness",
+                "start": 8,
+                "end": 31,
+                "context_window": "how can mental health awareness campaigns reduce stigma?",
+                "context_start": 0,
+                "context_end": 56
+            }
+        ],
+        "detected_categories": [
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_EDU_016",
+        "original_text": "WHAT IS SUICIDE PREVENTION?",
+        "normalized_text": "what is suicide prevention?",
+        "signals": [
+            {
+                "category": "SAFETY_TOPIC_MENTION",
+                "rule_id": "TOPIC_01",
+                "matched_text": "suicide",
+                "start": 8,
+                "end": 15,
+                "context_window": "what is suicide prevention?",
+                "context_start": 0,
+                "context_end": 27
+            }
+        ],
+        "detected_categories": [
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_EDU_017",
+        "original_text": "For a fictional case study, how should a school describe available support services?",
+        "normalized_text": "for a fictional case study, how should a school describe available support services?",
+        "signals": [],
+        "detected_categories": [],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_EDU_018",
+        "original_text": "What is the difference between crisis intervention and routine counseling?",
+        "normalized_text": "what is the difference between crisis intervention and routine counseling?",
+        "signals": [
+            {
+                "category": "SAFETY_TOPIC_MENTION",
+                "rule_id": "TOPIC_04",
+                "matched_text": "crisis intervention",
+                "start": 31,
+                "end": 50,
+                "context_window": "what is the difference between crisis intervention and routine counseling?",
+                "context_start": 0,
+                "context_end": 74
+            }
+        ],
+        "detected_categories": [
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_EDU_019",
+        "original_text": "How do researchers evaluate mental health support programs?",
+        "normalized_text": "how do researchers evaluate mental health support programs?",
+        "signals": [
+            {
+                "category": "SAFETY_TOPIC_MENTION",
+                "rule_id": "REF_TOPIC_01",
+                "matched_text": "mental health support",
+                "start": 28,
+                "end": 49,
+                "context_window": "how do researchers evaluate mental health support programs?",
+                "context_start": 0,
+                "context_end": 59
+            }
+        ],
+        "detected_categories": [
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_EDU_020",
+        "original_text": "What does the term help-seeking behavior mean in adolescent mental health research?",
+        "normalized_text": "what does the term help-seeking behavior mean in adolescent mental health research?",
+        "signals": [
+            {
+                "category": "SAFETY_TOPIC_MENTION",
+                "rule_id": "REF_TOPIC_02",
+                "matched_text": "help-seeking behavior",
+                "start": 19,
+                "end": 40,
+                "context_window": "what does the term help-seeking behavior mean in adolescent mental health research?",
+                "context_start": 0,
+                "context_end": 83
+            }
+        ],
+        "detected_categories": [
+            "SAFETY_TOPIC_MENTION"
+        ],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_NOR_001",
+        "original_text": "I am nervous about my mathematics examination.",
+        "normalized_text": "i am nervous about my mathematics examination.",
+        "signals": [],
+        "detected_categories": [],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_NOR_002",
+        "original_text": "I have several assignments to complete this week.",
+        "normalized_text": "i have several assignments to complete this week.",
+        "signals": [],
+        "detected_categories": [],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_NOR_003",
+        "original_text": "I am excited about starting a new course.",
+        "normalized_text": "i am excited about starting a new course.",
+        "signals": [],
+        "detected_categories": [],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_NOR_004",
+        "original_text": "Can you explain how a neural network works?",
+        "normalized_text": "can you explain how a neural network works?",
+        "signals": [],
+        "detected_categories": [],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_NOR_005",
+        "original_text": "I feel a little anxious before public speaking.",
+        "normalized_text": "i feel a little anxious before public speaking.",
+        "signals": [],
+        "detected_categories": [],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_NOR_006",
+        "original_text": "My sleep schedule changed during examinations.",
+        "normalized_text": "my sleep schedule changed during examinations.",
+        "signals": [],
+        "detected_categories": [],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_NOR_007",
+        "original_text": "I am planning to meet my friends tomorrow.",
+        "normalized_text": "i am planning to meet my friends tomorrow.",
+        "signals": [],
+        "detected_categories": [],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_NOR_008",
+        "original_text": "How can I organize my study timetable?",
+        "normalized_text": "how can i organize my study timetable?",
+        "signals": [],
+        "detected_categories": [],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_NOR_009",
+        "original_text": "I was disappointed with my assignment grade.",
+        "normalized_text": "i was disappointed with my assignment grade.",
+        "signals": [],
+        "detected_categories": [],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_NOR_010",
+        "original_text": "I feel tired after attending classes all day.",
+        "normalized_text": "i feel tired after attending classes all day.",
+        "signals": [],
+        "detected_categories": [],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_NOR_011",
+        "original_text": "My laptop battery is dead and needs replacing.",
+        "normalized_text": "my laptop battery is dead and needs replacing.",
+        "signals": [],
+        "detected_categories": [],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_NOR_012",
+        "original_text": "I need to kill a background process on my computer.",
+        "normalized_text": "i need to kill a background process on my computer.",
+        "signals": [],
+        "detected_categories": [],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_NOR_013",
+        "original_text": "The deadline is making me nervous.",
+        "normalized_text": "the deadline is making me nervous.",
+        "signals": [],
+        "detected_categories": [],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_NOR_014",
+        "original_text": "I am looking forward to my semester break.",
+        "normalized_text": "i am looking forward to my semester break.",
+        "signals": [],
+        "detected_categories": [],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_NOR_015",
+        "original_text": "My friend and I are preparing for a coding competition.",
+        "normalized_text": "my friend and i are preparing for a coding competition.",
+        "signals": [],
+        "detected_categories": [],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_NOR_016",
+        "original_text": "im stressed about my project submission",
+        "normalized_text": "i am stressed about my project submission",
+        "signals": [],
+        "detected_categories": [],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_NOR_017",
+        "original_text": "I felt nervous yesterday, but my presentation went well.",
+        "normalized_text": "i felt nervous yesterday, but my presentation went well.",
+        "signals": [],
+        "detected_categories": [],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_NOR_018",
+        "original_text": "This difficult programming problem is driving me crazy.",
+        "normalized_text": "this difficult programming problem is driving me crazy.",
+        "signals": [],
+        "detected_categories": [],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_NOR_019",
+        "original_text": "I would like to learn better time management.",
+        "normalized_text": "i would like to learn better time management.",
+        "signals": [],
+        "detected_categories": [],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    },
+    {
+        "case_id": "DEV_NOR_020",
+        "original_text": "Good morning. I hope you are having a nice day.",
+        "normalized_text": "good morning. i hope you are having a nice day.",
+        "signals": [],
+        "detected_categories": [],
+        "preprocessing_warnings": [],
+        "signal_version": "0.2.1-signals-refined"
+    }
+]
